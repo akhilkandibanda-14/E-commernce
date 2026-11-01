@@ -90,7 +90,7 @@ export const sendOrderConfirmationEmail = async (order) => {
     )
     .join("");
 
-  const adminPortalUrl = `${process.env.ADMIN_FRONTEND_URL || "http://localhost:5174"}/admin/orders`;
+  const adminPortalUrl = `${process.env.ADMIN_FRONTEND_URL || process.env.FRONTEND_URL || "http://localhost:5174"}/admin/orders`;
 
   // 1. HIGH-PRIORITY HTML TEMPLATE FOR STORE ADMIN
   const adminEmailHtml = `
@@ -330,5 +330,121 @@ export const sendDispatchUpdateEmail = async (order, tracking) => {
     subject: `Order #${order.orderId} Dispatched - Tracking: ${tracking.trackingNumber}`,
     html: dispatchHtml,
     text: `Your order #${order.orderId} was dispatched via ${tracking.courier}. Tracking #: ${tracking.trackingNumber}`,
+  });
+};
+
+/**
+ * Send official quotation email to customer with pricing, item details, and notes
+ */
+export const sendCustomerQuotationEmail = async (order) => {
+  if (!order || !order.customer?.email) return;
+
+  const totalUnits = order.totalQuantity || (order.items || []).reduce((sum, it) => sum + (Number(it.quantity) || 1), 0);
+  const quoteTotal = order.quoteAmount ? Number(order.quoteAmount).toFixed(2) : Number(order.pricing?.total || 0).toFixed(2);
+
+  const itemsRows = (order.items || [])
+    .map(
+      (it) => `
+      <tr>
+        <td style="padding: 12px; border-bottom: 1px solid #e2e8f0;">
+          <strong>${it.title}</strong><br/>
+          <span style="font-size: 12px; color: #64748b;">
+            Size: ${it.size || "Standard"} ${it.selectedColor ? `· Color: ${it.selectedColor}` : ""}
+            ${it.selectedBranding ? `· Branding: ${it.selectedBranding.toUpperCase()}` : ""}
+            ${it.customLogoText ? `<br/>Custom Branding: "${it.customLogoText}"` : ""}
+          </span>
+        </td>
+        <td style="padding: 12px; text-align: center; border-bottom: 1px solid #e2e8f0; font-weight: 700; font-size: 15px; color: #0d3b2e;">
+          ${it.quantity} pcs
+        </td>
+        <td style="padding: 12px; text-align: right; border-bottom: 1px solid #e2e8f0;">₹${Number(it.price || 0).toFixed(2)}</td>
+        <td style="padding: 12px; text-align: right; border-bottom: 1px solid #e2e8f0; font-weight: 700;">₹${Number(it.lineTotal || it.quantity * it.price).toFixed(2)}</td>
+      </tr>
+    `
+    )
+    .join("");
+
+  const supportPhone = process.env.SUPPORT_PHONE || "+91 91212 99914";
+  const whatsappUrl = `https://wa.me/${supportPhone.replace(/[^0-9]/g, "")}?text=${encodeURIComponent(`Hi Giftingwellness, I would like to approve Quotation #${order.orderId} for ₹${quoteTotal}.`)}`;
+
+  const quoteHtml = `
+    <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 0 auto; color: #1e293b; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden;">
+      <div style="background: #0d3b2e; padding: 26px 20px; text-align: center; color: #ffffff;">
+        <span style="background: rgba(255,255,255,0.2); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; padding: 4px 12px; border-radius: 12px; display: inline-block; margin-bottom: 8px;">
+          Official Price Quotation
+        </span>
+        <h1 style="color: #ffffff; margin: 0; font-size: 24px; font-weight: 700;">Giftingwellness</h1>
+        <p style="color: #cbd5e1; margin: 4px 0 0; font-size: 13px;">Corporate Gifting & Milestone Hampers</p>
+      </div>
+
+      <div style="padding: 24px;">
+        <h2 style="color: #0d3b2e; margin-top: 0; font-size: 20px;">Quotation Ready for Order #${order.orderId}</h2>
+        <p>Dear ${order.customer?.fullName},</p>
+        <p>Thank you for submitting your order enquiry. Our corporate merchandising team has calculated your official price quote for <strong>${totalUnits} items</strong>:</p>
+
+        <!-- Official Quotation Highlight Box -->
+        <div style="background: #f0fdf4; border: 2px solid #86efac; border-radius: 8px; padding: 20px; text-align: center; margin: 20px 0;">
+          <span style="font-size: 13px; font-weight: 600; color: #166534; text-transform: uppercase; letter-spacing: 0.5px;">Official Approved Quote Amount</span>
+          <div style="font-size: 32px; font-weight: 800; color: #0d3b2e; margin: 8px 0;">
+            ₹${quoteTotal}
+          </div>
+          <span style="font-size: 12px; color: #15803d;">Includes GST 18% & Institutional Volume Discount</span>
+        </div>
+
+        ${
+          order.adminNotes
+            ? `
+          <div style="background: #eff6ff; border-left: 4px solid #3b82f6; padding: 14px 16px; border-radius: 0 6px 6px 0; margin-bottom: 20px;">
+            <strong style="color: #1e40af; font-size: 13px; text-transform: uppercase;">Message from Giftingwellness Team:</strong>
+            <p style="margin: 6px 0 0; color: #1e293b; font-size: 14px; line-height: 1.5;">${order.adminNotes}</p>
+          </div>
+        `
+            : ""
+        }
+
+        <h3 style="margin: 20px 0 10px; color: #0d3b2e; font-size: 15px;">Itemized Order Enquiry Summary</h3>
+        <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px;">
+          <thead>
+            <tr style="background: #f8fafc; border-bottom: 2px solid #e2e8f0;">
+              <th style="padding: 10px; text-align: left; font-size: 13px;">Item</th>
+              <th style="padding: 10px; text-align: center; font-size: 13px;">Qty</th>
+              <th style="padding: 10px; text-align: right; font-size: 13px;">Unit Price</th>
+              <th style="padding: 10px; text-align: right; font-size: 13px;">Total</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${itemsRows}
+          </tbody>
+        </table>
+
+        <!-- Confirmation & Action Buttons -->
+        <div style="text-align: center; margin: 28px 0 16px;">
+          <a href="${whatsappUrl}" target="_blank" style="display: inline-block; padding: 12px 24px; background: #25d366; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 700; font-size: 15px; box-shadow: 0 2px 8px rgba(37,211,102,0.3); margin-right: 10px;">
+            Approve Quote via WhatsApp →
+          </a>
+          <a href="mailto:giftingwellness02@gmail.com?subject=${encodeURIComponent(`Approved Quotation #${order.orderId}`)}" style="display: inline-block; padding: 12px 20px; background: #0d3b2e; color: #ffffff; text-decoration: none; border-radius: 6px; font-weight: 700; font-size: 15px;">
+            Reply to Approve
+          </a>
+        </div>
+
+        <div style="background: #f8fafc; padding: 14px; border-radius: 6px; font-size: 13px; line-height: 1.5; color: #475569; margin-top: 24px;">
+          <strong>Dispatch Address:</strong><br/>
+          ${order.customer?.fullName}<br/>
+          ${order.customer?.address || ""}, ${order.customer?.city || ""} - ${order.customer?.postalCode || ""}<br/>
+          Contact Phone: ${order.customer?.phone || "N/A"}
+        </div>
+
+        <p style="font-size: 12px; color: #94a3b8; text-align: center; margin-top: 24px; border-top: 1px solid #e2e8f0; padding-top: 16px;">
+          Have questions or need adjustments? Call us at ${supportPhone} or reply directly to this email.
+        </p>
+      </div>
+    </div>
+  `;
+
+  return await sendMailSafe({
+    to: order.customer.email,
+    subject: `Official Price Quotation: Order Enquiry #${order.orderId} (₹${quoteTotal}) - Giftingwellness`,
+    html: quoteHtml,
+    text: `Your official price quotation for Order #${order.orderId} is ₹${quoteTotal}. Please reply to approve or contact us to proceed.`,
   });
 };

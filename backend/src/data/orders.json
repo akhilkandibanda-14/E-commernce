@@ -28703,13 +28703,3085 @@
     },
     "paymentMethod": "order_enquiry (no online payment)",
     "paymentStatus": "pending",
-    "adminNotes": "15% discount",
+    "adminNotes": "Thank you for your enquiry. We have approved your volume quote at ₹1,100 including GST 18% and precision branding.",
     "quoteAmount": 1100,
     "tracking": {
       "courier": "Delhivery",
       "trackingNumber": "Dedkk",
       "trackingUrl": "https://google.com"
     },
-    "updatedAt": "2026-10-29T08:48:29.090Z"
+    "updatedAt": "2026-10-29T08:58:30.194Z"
+  },
+  {
+    "orderId": "SHOP-ENQ-678905",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T08:59:34.747Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-606735",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T08:59:34.773Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-233002",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T08:59:34.783Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-183499",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T08:59:34.793Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-373130",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T08:59:34.803Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-240807",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T08:59:34.812Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-692086",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T08:59:34.822Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-945034",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T08:59:34.833Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-271565",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T08:59:34.844Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-932340",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T08:59:34.855Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-266177",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T08:59:34.867Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-973484",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T08:59:34.876Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-367479",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T08:59:34.886Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-133777",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T08:59:34.897Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-390287",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T08:59:34.906Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-871870",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T08:59:34.917Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-458936",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T08:59:34.929Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-653895",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T08:59:34.941Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-285621",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T08:59:34.950Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-745521",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T08:59:34.960Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-276304",
+    "orderType": "order_enquiry",
+    "totalQuantity": 2,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T08:59:38.476Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "Corporate Buyer",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "Business Park Tower 4",
+      "city": "Bengaluru",
+      "postalCode": "560001",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1120681,
+        "title": "Custom Steel Flask 750ml",
+        "price": 1250,
+        "quantity": 2,
+        "size": "M",
+        "selectedColor": null,
+        "image": null,
+        "category": "drinkware",
+        "lineTotal": 2500
+      }
+    ],
+    "pricing": {
+      "subtotal": 2500,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 2515,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-156428",
+    "orderType": "order_enquiry",
+    "totalQuantity": 3,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T08:59:50.291Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "Alex Morgan",
+      "email": "alex@example.com",
+      "phone": "",
+      "company": "",
+      "address": "456 Avenue, Suite 10",
+      "city": "San Francisco",
+      "postalCode": "94107",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 2,
+        "size": "L",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 240
+      },
+      {
+        "id": 2,
+        "title": "Skinny Fit Jeans",
+        "price": 240,
+        "quantity": 1,
+        "size": "M",
+        "selectedColor": {
+          "name": "Dark Indigo",
+          "hex": "#1e293b"
+        },
+        "image": "https://images.unsplash.com/photo-1542272604-780c96856592?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 240
+      }
+    ],
+    "pricing": {
+      "subtotal": 480,
+      "discount": 96,
+      "discountPercent": 20,
+      "deliveryFee": 15,
+      "total": 399,
+      "promoCode": "SHOP20"
+    },
+    "paymentMethod": "card",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-143628",
+    "orderType": "order_enquiry",
+    "totalQuantity": 3,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T08:59:50.341Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "Attacker",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "123 Nowhere",
+      "city": "Metropolis",
+      "postalCode": "00000",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 3,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 360
+      }
+    ],
+    "pricing": {
+      "subtotal": 360,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 375,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-508912",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T08:59:50.438Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "Alex",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "Street 1",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "M",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-341573",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T08:59:50.573Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "Customer A",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "Road A",
+      "city": "Town A",
+      "postalCode": "11111",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-313667",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T13:05:08.229Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-140183",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T13:05:08.256Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-706847",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T13:05:08.263Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-944176",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T13:05:08.269Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-443137",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T13:05:08.276Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-782171",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T13:05:08.283Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-176484",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T13:05:08.290Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-836214",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T13:05:08.297Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-590372",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T13:05:08.304Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-552749",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T13:05:08.313Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-498295",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T13:05:08.320Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-583321",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T13:05:08.327Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-216973",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T13:05:08.334Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-491875",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T13:05:08.341Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-463286",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T13:05:08.349Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-242141",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T13:05:08.356Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-944875",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T13:05:08.363Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-180682",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T13:05:08.369Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-789071",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T13:05:08.377Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-558052",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T13:05:08.386Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "User",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "St",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-997601",
+    "orderType": "order_enquiry",
+    "totalQuantity": 2,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T13:05:11.460Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "Corporate Buyer",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "Business Park Tower 4",
+      "city": "Bengaluru",
+      "postalCode": "560001",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1120681,
+        "title": "Custom Steel Flask 750ml",
+        "price": 1250,
+        "quantity": 2,
+        "size": "M",
+        "selectedColor": null,
+        "image": null,
+        "category": "drinkware",
+        "lineTotal": 2500
+      }
+    ],
+    "pricing": {
+      "subtotal": 2500,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 2515,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-835999",
+    "orderType": "order_enquiry",
+    "totalQuantity": 3,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T13:05:27.471Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "Alex Morgan",
+      "email": "alex@example.com",
+      "phone": "",
+      "company": "",
+      "address": "456 Avenue, Suite 10",
+      "city": "San Francisco",
+      "postalCode": "94107",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 2,
+        "size": "L",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 240
+      },
+      {
+        "id": 2,
+        "title": "Skinny Fit Jeans",
+        "price": 240,
+        "quantity": 1,
+        "size": "M",
+        "selectedColor": {
+          "name": "Dark Indigo",
+          "hex": "#1e293b"
+        },
+        "image": "https://images.unsplash.com/photo-1542272604-780c96856592?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 240
+      }
+    ],
+    "pricing": {
+      "subtotal": 480,
+      "discount": 96,
+      "discountPercent": 20,
+      "deliveryFee": 15,
+      "total": 399,
+      "promoCode": "SHOP20"
+    },
+    "paymentMethod": "card",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-617885",
+    "orderType": "order_enquiry",
+    "totalQuantity": 3,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T13:05:27.503Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "Attacker",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "123 Nowhere",
+      "city": "Metropolis",
+      "postalCode": "00000",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 3,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 360
+      }
+    ],
+    "pricing": {
+      "subtotal": 360,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 375,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-445574",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T13:05:27.559Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "Alex",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "Street 1",
+      "city": "City",
+      "postalCode": "12345",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "M",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
+  },
+  {
+    "orderId": "SHOP-ENQ-784511",
+    "orderType": "order_enquiry",
+    "totalQuantity": 1,
+    "notes": "",
+    "userId": "usr_user_01",
+    "user": {
+      "id": "usr_user_01",
+      "name": "Alex Morgan",
+      "email": "user@shop.co"
+    },
+    "status": "pending",
+    "createdAt": "2026-10-29T13:05:27.651Z",
+    "estimatedDelivery": "Nov 2, 2026",
+    "customer": {
+      "fullName": "Customer A",
+      "email": "user@shop.co",
+      "phone": "",
+      "company": "",
+      "address": "Road A",
+      "city": "Town A",
+      "postalCode": "11111",
+      "gstin": "",
+      "notes": ""
+    },
+    "gifting": {
+      "isGift": false,
+      "senderName": "",
+      "recipientName": "",
+      "giftMessage": "",
+      "giftWrap": false,
+      "giftWrapType": "Standard",
+      "hidePricingOnSlip": false
+    },
+    "items": [
+      {
+        "id": 1,
+        "title": "T-shirt with Tape Details",
+        "price": 120,
+        "quantity": 1,
+        "size": "S",
+        "selectedColor": {
+          "name": "Olive",
+          "hex": "#4F4631"
+        },
+        "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=800&q=80",
+        "category": "men's clothing",
+        "lineTotal": 120
+      }
+    ],
+    "pricing": {
+      "subtotal": 120,
+      "discount": 0,
+      "discountPercent": 0,
+      "deliveryFee": 15,
+      "total": 135,
+      "promoCode": null
+    },
+    "paymentMethod": "order_enquiry (no online payment)",
+    "paymentStatus": "pending"
   }
 ]

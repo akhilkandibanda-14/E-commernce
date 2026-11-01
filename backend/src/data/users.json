@@ -3,35 +3,33 @@
     "id": "usr_admin_01",
     "name": "Store Administrator",
     "email": "admin@shop.co",
-    "passwordHash": "$2b$10$xjK/Wipr1PSPvohyUra.Se58tC3jryC1dzr1FmDFZhs.8kCiELpn.",
+    "passwordHash": "$2b$10$2hRRLQ8gdxwWAM5PdRVsU.xP05tO7owpjxUAEbdDBP2dR.lRnm9cG",
     "role": "admin",
-    "createdAt": "2026-10-29T08:22:36.282Z",
-    "lastLoginAt": "2026-10-29T08:43:09.998Z"
+    "createdAt": "2026-10-29T13:05:32.489Z"
   },
   {
     "id": "usr_admin_02",
     "name": "Store Administrator",
     "email": "admin@giftingwellness.com",
-    "passwordHash": "$2b$10$JWPvT6Ho3C/MxTvjPlwcqukpU1QHgVx7eKpP69qiT0HtBZgUoezQu",
+    "passwordHash": "$2b$10$ELLwFC9pamKzaRtpXm4AO..r9250yKaC6TsZLW8XkPiard6hc9T0a",
     "role": "admin",
-    "createdAt": "2026-10-29T08:22:36.342Z",
-    "lastLoginAt": "2026-10-29T08:42:55.137Z"
+    "createdAt": "2026-10-29T13:05:32.562Z"
   },
   {
     "id": "usr_user_01",
     "name": "Alex Morgan",
     "email": "user@shop.co",
-    "passwordHash": "$2b$10$b866DvBKBWNkrrfxKMpaKuyA7XQpNx4NVL9MdhF8rEfiH.P4vTmYO",
+    "passwordHash": "$2b$10$2NDbLGzCFMYP07fmy69DCeNgt6e6ulv.GV9I.AN/WAMHgmSkZkZuO",
     "role": "user",
-    "createdAt": "2026-10-29T08:22:36.404Z"
+    "createdAt": "2026-10-29T13:05:32.641Z"
   },
   {
     "id": "usr_user_02",
     "name": "Corporate Client",
     "email": "user@giftingwellness.com",
-    "passwordHash": "$2b$10$Z23M.XG0jS6sLNq.jBdELOcaxdUdKAKZjoCnW48pSkrNur9bkReOm",
+    "passwordHash": "$2b$10$Wm10ub.NkCp3J/86cdNbbeWDs48YFdoZDbOFJ3acv1WF.Ns7cK9Ey",
     "role": "user",
-    "createdAt": "2026-10-29T08:22:36.463Z"
+    "createdAt": "2026-10-29T13:05:32.725Z"
   },
   {
     "id": "usr_1792782378733_863",
@@ -1522,5 +1520,145 @@
     "company": "",
     "phone": "",
     "createdAt": "2026-10-29T08:21:47.896Z"
+  },
+  {
+    "id": "usr_1793264390467_435",
+    "name": "Customer B",
+    "email": "cust_b_1793264390467@test.com",
+    "passwordHash": "$2b$10$mYPaEc3CA32G2lKHY1zyHO6ploOYifkSeFJPmNkjfC2lBCL4t.bry",
+    "role": "user",
+    "company": "",
+    "phone": "",
+    "createdAt": "2026-10-29T08:59:50.558Z"
+  },
+  {
+    "id": "usr_1793264396838_140",
+    "name": "Privilege Escalation Attacker",
+    "email": "attacker_1793264396832@test.com",
+    "passwordHash": "$2b$10$vWZqQZIjM4V63ixFBAVeLuv8iEfEFAHT/GHIWaXBv7lLxclTRKZMC",
+    "role": "user",
+    "company": "",
+    "phone": "",
+    "createdAt": "2026-10-29T08:59:56.906Z"
+  },
+  {
+    "id": "usr_1793264397708_466",
+    "name": "User 0",
+    "email": "reg_limit_1793264397705_0@test.com",
+    "passwordHash": "$2b$10$ZBBDy4wAr0IPVYiIuYRhwedRe6NW8cCXY4bbNG30eCLoUCq3uQ0d6",
+    "role": "user",
+    "company": "",
+    "phone": "",
+    "createdAt": "2026-10-29T08:59:57.775Z"
+  },
+  {
+    "id": "usr_1793264397780_714",
+    "name": "User 1",
+    "email": "reg_limit_1793264397778_1@test.com",
+    "passwordHash": "$2b$10$ojczhgGg8XQ2GP9Sv/8yjeeyTJYuxHYKVr1eJuN5JmB6SaBThLQFG",
+    "role": "user",
+    "company": "",
+    "phone": "",
+    "createdAt": "2026-10-29T08:59:57.844Z"
+  },
+  {
+    "id": "usr_1793264397849_708",
+    "name": "User 2",
+    "email": "reg_limit_1793264397848_2@test.com",
+    "passwordHash": "$2b$10$sVohA297tRHdxZgdf9wTluCqjRbgifPB98zfe8fMqqL4xZrHLS5ny",
+    "role": "user",
+    "company": "",
+    "phone": "",
+    "createdAt": "2026-10-29T08:59:57.967Z"
+  },
+  {
+    "id": "usr_1793264397976_419",
+    "name": "User 3",
+    "email": "reg_limit_1793264397974_3@test.com",
+    "passwordHash": "$2b$10$aoi9Gz6D/pg0Wp8b9CK6.uA.7oca/vgkBad5G95cNyj1MuvrrUY9W",
+    "role": "user",
+    "company": "",
+    "phone": "",
+    "createdAt": "2026-10-29T08:59:58.124Z"
+  },
+  {
+    "id": "usr_1793264398131_355",
+    "name": "User 4",
+    "email": "reg_limit_1793264398130_4@test.com",
+    "passwordHash": "$2b$10$fFHiOuQ7U4RvpoXKgJpp4e61hs6f0zo8xpNHEQDqk00ch5AhjVqC2",
+    "role": "user",
+    "company": "",
+    "phone": "",
+    "createdAt": "2026-10-29T08:59:58.209Z"
+  },
+  {
+    "id": "usr_1793279127571_400",
+    "name": "Customer B",
+    "email": "cust_b_1793279127571@test.com",
+    "passwordHash": "$2b$10$72Bkc.nPBtgs/UG2Nj81q.Gb15VZHYmjCLjhtRE4PlcrIBmoIEuIG",
+    "role": "user",
+    "company": "",
+    "phone": "",
+    "createdAt": "2026-10-29T13:05:27.645Z"
+  },
+  {
+    "id": "usr_1793279133353_766",
+    "name": "Privilege Escalation Attacker",
+    "email": "attacker_1793279133349@test.com",
+    "passwordHash": "$2b$10$BYMNBBEE6JLLuO0SmvkJ6e0DnwTEtqQtprEZX5v85IT55xEKEzqEO",
+    "role": "user",
+    "company": "",
+    "phone": "",
+    "createdAt": "2026-10-29T13:05:33.426Z"
+  },
+  {
+    "id": "usr_1793279134166_114",
+    "name": "User 0",
+    "email": "reg_limit_1793279134162_0@test.com",
+    "passwordHash": "$2b$10$ndNHaGInvl89IFjPbgRTN.BwZNaOCGlgjNIsjZw5/aaoS.2Eb4oIG",
+    "role": "user",
+    "company": "",
+    "phone": "",
+    "createdAt": "2026-10-29T13:05:34.239Z"
+  },
+  {
+    "id": "usr_1793279134244_524",
+    "name": "User 1",
+    "email": "reg_limit_1793279134242_1@test.com",
+    "passwordHash": "$2b$10$i7jsFsjxODqSEdW4jLWjhuF44bpCwgljY3mKoWDlfqheKfnFToxTy",
+    "role": "user",
+    "company": "",
+    "phone": "",
+    "createdAt": "2026-10-29T13:05:34.315Z"
+  },
+  {
+    "id": "usr_1793279134319_573",
+    "name": "User 2",
+    "email": "reg_limit_1793279134318_2@test.com",
+    "passwordHash": "$2b$10$ia2zRc.sZWeNeUuct9sCCums.LxfJ0DTafT50WgOf1BfBidES8dSa",
+    "role": "user",
+    "company": "",
+    "phone": "",
+    "createdAt": "2026-10-29T13:05:34.384Z"
+  },
+  {
+    "id": "usr_1793279134391_352",
+    "name": "User 3",
+    "email": "reg_limit_1793279134391_3@test.com",
+    "passwordHash": "$2b$10$6tzjW3UA/uCjP81z1N4H1.Am2a3KvUqiN0nPEKh6pEtbBQqEoTlMe",
+    "role": "user",
+    "company": "",
+    "phone": "",
+    "createdAt": "2026-10-29T13:05:34.466Z"
+  },
+  {
+    "id": "usr_1793279134474_42",
+    "name": "User 4",
+    "email": "reg_limit_1793279134472_4@test.com",
+    "passwordHash": "$2b$10$z120Grjb.AHIxxIeEq5qKu2tCm4/kbfP8N3/R29CRdbKKnlE1Uolq",
+    "role": "user",
+    "company": "",
+    "phone": "",
+    "createdAt": "2026-10-29T13:05:34.569Z"
   }
 ]

@@ -11,6 +11,7 @@ import {
 import {
   sendOrderConfirmationEmail,
   sendDispatchUpdateEmail,
+  sendCustomerQuotationEmail,
 } from "../services/emailService.js";
 
 const router = express.Router();
@@ -524,6 +525,9 @@ router.patch("/:orderId/status", authenticateToken, async (req, res) => {
     const updated = await persistOrderStatus(orderId, { status, tracking, adminNotes, quoteAmount });
     if (updated) {
       ordersStore.set(orderId, updated);
+      if (status === "quote_sent") {
+        sendCustomerQuotationEmail(updated).catch((e) => console.warn("Quote email notice:", e.message));
+      }
       if (status === "dispatched" && tracking?.trackingNumber) {
         sendDispatchUpdateEmail(updated, tracking).catch((e) => console.warn("Dispatch email notice:", e.message));
       }
