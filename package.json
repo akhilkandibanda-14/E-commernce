@@ -12,7 +12,8 @@
     "dev:admin": "npm --prefix frontend run dev:admin",
     "test": "npm --prefix backend test",
     "start": "npm --prefix backend start",
-    "build": "npm --prefix frontend run build",
-    "preview": "npm --prefix frontend run preview"
+    "build": "npm --prefix frontend install && npm --prefix frontend run build && npm --prefix backend install",
+    "preview": "npm --prefix frontend run preview",
+    "build:frontend": "npm --prefix frontend install && npm --prefix frontend run build"
   }
 }

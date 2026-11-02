@@ -1,13 +1,12 @@
 services:
   # -----------------------------------------------------------
-  # Giftingwellness Backend Web Service (Render.com)
+  # Giftingwellness Full-Stack Unified Service (Frontend + Backend)
   # -----------------------------------------------------------
   - type: web
-    name: giftingwellness-api
+    name: giftingwellness
     env: node
-    rootDir: backend
     plan: free
-    buildCommand: npm install
+    buildCommand: npm run build
     startCommand: npm start
     healthCheckPath: /api/health
     envVars:
@@ -17,8 +16,6 @@ services:
         generateValue: true
       - key: MONGODB_URI
         sync: false
-      - key: FRONTEND_URL
-        value: https://giftingwellness.vercel.app
       - key: ADMIN_ALERT_EMAIL
         value: sales@giftingwellness.com
       - key: EMAIL_FROM
