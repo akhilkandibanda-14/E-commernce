@@ -518,6 +518,15 @@ export const startServers = () => {
         }
         res.sendFile(path.join(frontendDist, "index.html"));
       });
+    } else {
+      adminApp.get("/", (req, res) => {
+        res.json({
+          status: "healthy",
+          service: "Giftingwellness API",
+          message: "Backend API is online and running! Access API endpoints under /api/*",
+          healthCheck: "/api/health",
+        });
+      });
     }
 
     const prodServer = adminApp.listen(PORT, () => {
