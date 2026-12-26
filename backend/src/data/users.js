@@ -1,4 +1,5 @@
 import bcrypt from "bcryptjs";
+import crypto from "crypto";
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
@@ -8,13 +9,32 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const USERS_FILE = path.join(__dirname, "users.json");
 
+const IS_LIVE = process.env.NODE_ENV === "production" || Boolean(process.env.VERCEL);
+const MIN_ADMIN_PASSWORD_LENGTH = 12;
+
+/**
+ * Password for the built-in admin account. ADMIN_PASSWORD always wins. The public demo
+ * password works only in local development: on a live site without a valid ADMIN_PASSWORD
+ * the account gets a random password, so nobody can sign in to it.
+ */
+const getAdminPassword = () => {
+  const configured = (process.env.ADMIN_PASSWORD || "").trim();
+  if (configured.length >= MIN_ADMIN_PASSWORD_LENGTH) return configured;
+  if (configured) {
+    console.warn(`[UsersStore] ADMIN_PASSWORD is ignored: use at least ${MIN_ADMIN_PASSWORD_LENGTH} characters.`);
+  }
+  if (!IS_LIVE) return "admin123";
+  console.warn("[UsersStore] Admin email sign-in is off: set ADMIN_PASSWORD to turn it on.");
+  return crypto.randomBytes(32).toString("hex");
+};
+
 // Initial pre-configured seed users
 export const INITIAL_USERS = [
   {
     id: "usr_admin_02",
     name: "Store Administrator",
     email: "admin@giftingwellness.com",
-    passwordHash: bcrypt.hashSync("admin123", 10),
+    passwordHash: bcrypt.hashSync(getAdminPassword(), 10),
     role: "admin",
     createdAt: new Date().toISOString(),
   },

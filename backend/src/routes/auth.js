@@ -2,7 +2,7 @@ import express from "express";
 import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
 import { findUserByEmail, createUser, recordLogin } from "../data/users.js";
-import { authenticateToken, getJwtSecret, JWT_ALGORITHM } from "../middleware/auth.js";
+import { authenticateToken, getJwtSecret, isEmailAdmin, JWT_ALGORITHM } from "../middleware/auth.js";
 import { authLoginLimiter, authRegisterLimiter } from "../middleware/rateLimiter.js";
 
 const router = express.Router();
@@ -109,6 +109,14 @@ router.post("/register", authRegisterLimiter, (req, res) => {
       return res.status(400).json({
         success: false,
         message: "Please provide a valid email address.",
+      });
+    }
+
+    // Sign-up does not prove who owns an email, so admin addresses can never be claimed here.
+    if (isEmailAdmin(trimmedEmail)) {
+      return res.status(403).json({
+        success: false,
+        message: "This email address can't be used to create an account.",
       });
     }
 

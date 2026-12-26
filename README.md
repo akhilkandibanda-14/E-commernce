@@ -51,6 +51,7 @@ npm --prefix frontend install
 | Setting | Needed? | Purpose |
 | :--- | :--- | :--- |
 | `JWT_SECRET` | **Yes** | Signs login sessions. Use a random string of at least 32 characters |
+| `ADMIN_PASSWORD` | On a live site | Password for `admin@giftingwellness.com`, at least 12 characters |
 | `MONGODB_URI` | No | MongoDB Atlas connection. Leave empty to use only the JSON files |
 | `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS` | No | Sends order and enquiry emails. Leave empty to turn email off |
 | `EMAIL_FROM`, `ADMIN_ALERT_EMAIL`, `SUPPORT_PHONE` | No | Sender, alert address and phone number used in emails |
@@ -81,6 +82,8 @@ To start them separately, use `npm run dev:backend` and `npm run dev:frontend`.
 
 ## Demo accounts
 
+For local development:
+
 | Role | Email | Password |
 | :--- | :--- | :--- |
 | Administrator | `admin@giftingwellness.com` | `admin123` |
@@ -88,7 +91,7 @@ To start them separately, use `npm run dev:backend` and `npm run dev:frontend`.
 
 The one-click demo sign-in buttons appear only in local development.
 
-> **Before going live:** these passwords are public. Change them in `backend/src/data/users.js` and `backend/src/data/users.json`, and keep real customer data out of a public repository.
+> **On a live site** `admin123` never works. Set `ADMIN_PASSWORD` in the hosting provider's settings; until you do, admin email sign-in is off. The customer demo account still works there. Keep real customer data out of a public repository.
 
 ## Pages
 
@@ -215,4 +218,4 @@ The tests write to `backend/src/data/`. Run them on a copy of the project, or di
 
 In production the backend serves the built frontend and the API together on one port. `render.yaml` holds the Render setup and `vercel.json` the Vercel setup.
 
-Set `JWT_SECRET`, `MONGODB_URI` and any email or Clerk keys in the hosting provider's settings, not in the repository.
+Set `JWT_SECRET`, `ADMIN_PASSWORD`, `MONGODB_URI` and any email or Clerk keys in the hosting provider's settings, not in the repository.

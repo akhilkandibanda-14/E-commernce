@@ -278,12 +278,9 @@ export const optionalAuth = async (req, res, next) => {
 // Middleware to strictly enforce Admin role (Returns 403 Forbidden for non-admins)
 export const requireAdmin = (req, res, next) => {
   authenticateToken(req, res, () => {
-    const isUserAdmin =
-      req.user && (req.user.role === "admin" || isEmailAdmin(req.user.email));
-    if (isUserAdmin) {
-      if (req.user && req.user.role !== "admin") {
-        req.user.role = "admin";
-      }
+    // The admin email list only counts for Google (Clerk) sign-ins, where the email is verified;
+    // verifyClerkToken has already turned it into a role. Email accounts need the stored role.
+    if (req.user?.role === "admin") {
       next();
     } else {
       return res.status(403).json({
