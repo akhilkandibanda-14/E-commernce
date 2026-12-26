@@ -171,13 +171,13 @@ router.get("/demo-accounts", (req, res) => {
     isDevelopmentMode: process.env.NODE_ENV !== "production",
     accounts: {
       admin: {
-        email: "admin@shop.co",
+        email: "admin@giftingwellness.com",
         password: "admin123",
         role: "admin",
         label: "Store Administrator (Demo)",
       },
       user: {
-        email: "user@shop.co",
+        email: "user@giftingwellness.com",
         password: "user123",
         role: "user",
         label: "Regular Customer (Demo)",

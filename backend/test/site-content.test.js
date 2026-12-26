@@ -64,7 +64,7 @@ const makeRequest = async (app, method, url, { body, headers = {} } = {}) => {
 const getAdminToken = () => {
   const secret = getJwtSecret();
   return jwt.sign(
-    { id: "usr_admin_01", email: "admin@shop.co", role: "admin" },
+    { id: "usr_admin_02", email: "admin@giftingwellness.com", role: "admin" },
     secret,
     { algorithm: JWT_ALGORITHM, expiresIn: "1h" }
   );
@@ -73,7 +73,7 @@ const getAdminToken = () => {
 const getCustomerToken = () => {
   const secret = getJwtSecret();
   return jwt.sign(
-    { id: "usr_user_01", email: "user@shop.co", role: "user" },
+    { id: "usr_user_02", email: "user@giftingwellness.com", role: "user" },
     secret,
     { algorithm: JWT_ALGORITHM, expiresIn: "1h" }
   );

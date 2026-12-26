@@ -27,13 +27,13 @@ const closeServer = (server) => {
 };
 
 const adminToken = jwt.sign(
-  { id: "usr_admin_01", email: "admin@shop.co", role: "admin" },
+  { id: "usr_admin_02", email: "admin@giftingwellness.com", role: "admin" },
   process.env.JWT_SECRET || "c7f92e4b8a1d035629c48b1a5e7f3d9204b68e1a3c7d5e9f2b4a8c1d3e5f7a9b",
   { expiresIn: "1h" }
 );
 
 const customerToken = jwt.sign(
-  { id: "usr_user_01", email: "user@shop.co", role: "user" },
+  { id: "usr_user_02", email: "user@giftingwellness.com", role: "user" },
   process.env.JWT_SECRET || "c7f92e4b8a1d035629c48b1a5e7f3d9204b68e1a3c7d5e9f2b4a8c1d3e5f7a9b",
   { expiresIn: "1h" }
 );

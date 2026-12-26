@@ -390,7 +390,7 @@ router.post("/", requireAdmin, validateProductCreatePayload, async (req, res) =>
     const newProduct = {
       id: newId,
       sku: typeof sku === "string" && sku.trim() ? sku.trim().slice(0, 50) : `PRD-${newId.toString().slice(-6)}`,
-      brand: typeof brand === "string" && brand.trim() ? brand.trim().slice(0, 50) : "SHOP.CO",
+      brand: typeof brand === "string" && brand.trim() ? brand.trim().slice(0, 50) : "Giftingwellness",
       title: title.trim().slice(0, 200),
       price: numericPrice,
       originalPrice: numericOriginalPrice,
@@ -411,7 +411,7 @@ router.post("/", requireAdmin, validateProductCreatePayload, async (req, res) =>
           : `${title.trim()} crafted with premium attention to detail. Perfect addition to your collection.`,
       features: parsedFeatures,
       specs: specs || {
-        Brand: typeof brand === "string" && brand.trim() ? brand.trim().slice(0, 50) : "SHOP.CO",
+        Brand: typeof brand === "string" && brand.trim() ? brand.trim().slice(0, 50) : "Giftingwellness",
         Category: cleanCategory,
         Subcategory: cleanSubcategory || "Standard",
         Style: style || "Corporate",
@@ -822,7 +822,7 @@ router.post(
         const newProd = {
           id: assignedId,
           sku: assignedSku,
-          brand: r.item.brand ? String(r.item.brand).trim().slice(0, 50) : "SHOP.CO",
+          brand: r.item.brand ? String(r.item.brand).trim().slice(0, 50) : "Giftingwellness",
           title: String(r.item.title).trim().slice(0, 200),
           price: numPrice,
           originalPrice: numOrig,
@@ -853,7 +853,7 @@ router.post(
             r.item.specs && typeof r.item.specs === "object"
               ? r.item.specs
               : {
-                  Brand: r.item.brand || "SHOP.CO",
+                  Brand: r.item.brand || "Giftingwellness",
                   Category: r.item.category,
                   Style: r.item.style || "Casual",
                 },

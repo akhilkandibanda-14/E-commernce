@@ -35,7 +35,6 @@ export const JWT_ALGORITHM = "HS256";
 // Known administrator email addresses with permanent admin access
 export const ADMIN_EMAILS = [
   "admin@giftingwellness.com",
-  "admin@shop.co",
   "22273cm046@gmail.com",
   ...(process.env.ADMIN_EMAILS
     ? process.env.ADMIN_EMAILS.split(",").map((e) => e.trim().toLowerCase())

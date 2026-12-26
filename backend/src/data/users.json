@@ -1,35 +1,20 @@
 [
   {
-    "id": "usr_admin_01",
-    "name": "Store Administrator",
-    "email": "admin@shop.co",
-    "passwordHash": "$2b$10$2hRRLQ8gdxwWAM5PdRVsU.xP05tO7owpjxUAEbdDBP2dR.lRnm9cG",
-    "role": "admin",
-    "createdAt": "2026-10-29T13:05:32.489Z"
-  },
-  {
     "id": "usr_admin_02",
     "name": "Store Administrator",
     "email": "admin@giftingwellness.com",
-    "passwordHash": "$2b$10$ELLwFC9pamKzaRtpXm4AO..r9250yKaC6TsZLW8XkPiard6hc9T0a",
+    "passwordHash": "$2b$10$OUigpwfUHmbapLqQFSIgTOuhfGbF86rA3ufsv.UB1.tiN4JVNkDGK",
     "role": "admin",
-    "createdAt": "2026-10-29T13:05:32.562Z"
-  },
-  {
-    "id": "usr_user_01",
-    "name": "Alex Morgan",
-    "email": "user@shop.co",
-    "passwordHash": "$2b$10$2NDbLGzCFMYP07fmy69DCeNgt6e6ulv.GV9I.AN/WAMHgmSkZkZuO",
-    "role": "user",
-    "createdAt": "2026-10-29T13:05:32.641Z"
+    "createdAt": "2026-12-22T07:53:33.211Z",
+    "lastLoginAt": "2026-12-22T07:54:26.465Z"
   },
   {
     "id": "usr_user_02",
     "name": "Corporate Client",
     "email": "user@giftingwellness.com",
-    "passwordHash": "$2b$10$Wm10ub.NkCp3J/86cdNbbeWDs48YFdoZDbOFJ3acv1WF.Ns7cK9Ey",
+    "passwordHash": "$2b$10$3bFbuStqMeO8faxnNo6DeeM8nHliJii2QTsrj/XUz5ZIBHPh7bCMW",
     "role": "user",
-    "createdAt": "2026-10-29T13:05:32.725Z"
+    "createdAt": "2026-12-22T07:53:33.695Z"
   },
   {
     "id": "usr_1792782378733_863",

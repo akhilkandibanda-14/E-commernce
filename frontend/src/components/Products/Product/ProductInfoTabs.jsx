@@ -164,7 +164,7 @@ const ProductInfoTabs = ({ details }) => {
                   <li><strong>Category:</strong> {details.category || "General"}</li>
                   <li><strong>Origin:</strong> Premium Crafted Goods</li>
                   <li><strong>Warranty:</strong> 1 Year Manufacturer Warranty</li>
-                  <li><strong>SKU:</strong> SHOP-CO-{details.id || 101}</li>
+                  <li><strong>SKU:</strong> {details.sku || `GW-${details.id || 101}`}</li>
                 </ul>
               )}
             </div>

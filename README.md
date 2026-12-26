@@ -1,296 +1,218 @@
-# SHOP.CO — Full-Stack E-Commerce & Store Management Platform
+# Giftingwellness — Corporate Gifting Platform
 
-A modern, production-grade full-stack e-commerce clothing and lifestyle store inspired by the **SHOP.CO** design system. Featuring complete **Customer Authentication**, **Role-Based Admin Control**, an interactive **Admin Dashboard**, and a **Live Product Creation Suite** with real-time storefront card preview.
+The website and admin portal for **Giftingwellness**, a corporate gifting business. Customers browse gifts, ask for quotes and send order enquiries. The team manages products, page content and enquiries from a separate admin portal.
 
-Built with a **React 18 + Vite** frontend and an **Express.js (Node.js)** REST API backend.
+- **Frontend:** React 18 + Vite
+- **Backend:** Node.js + Express REST API
+- **Storage:** JSON files in `backend/src/data/`, with optional MongoDB Atlas sync
 
----
+## Contents
 
-## 📑 Table of Contents
-1. [Key Features](#-key-features)
-2. [Default Credentials & Quick Logins](#-default-credentials--quick-logins)
-3. [How to Run the Application](#-how-to-run-the-application)
-4. [Application URLs & Routes](#-application-urls--routes)
-5. [Authentication & Roles (RBAC)](#-authentication--roles-rbac)
-6. [Admin Portal & Product Addition](#-admin-portal--product-addition)
-7. [REST API Documentation](#-rest-api-documentation)
-8. [Project Architecture & Directory Structure](#-project-architecture--directory-structure)
-9. [Git & Deployment](#-git--deployment)
+1. [Features](#features)
+2. [Getting started](#getting-started)
+3. [Demo accounts](#demo-accounts)
+4. [Pages](#pages)
+5. [Managing products](#managing-products)
+6. [API](#api)
+7. [Project structure](#project-structure)
+8. [Tests and checks](#tests-and-checks)
+9. [Deployment](#deployment)
 
----
+## Features
 
-## ✨ Key Features
+### Store
+- Catalogue with categories and subcategories, search, filters, sorting and paging
+- Categories such as Gift Sets, Bottles, Mugs, Pens, Diaries, Bags, Mobile Stands and Electrical Gadgets
+- Product pages with specifications and a bulk quote form
+- Bag, saved items and order enquiries. There is no online payment: the team replies with a quote
+- Catalogue requests and bulk enquiries
+- Sign-in by email, or with Google when Clerk is configured
 
-### 🛍️ Customer Experience
-* **Customer Authentication**: Sign in with an existing account or register a new profile.
-* **Instant 1-Click Demo Login**: Sign in as a test customer with a single click.
-* **Dynamic Header & Profile Drawer**: Displays personalized user greeting, avatar initials, and customer account badge.
-* **Live Catalog & Filtering**: Search products in real time, filter by price range, style (Casual, Formal, Party, Gym, Corporate), and sort by newest or rating.
-* **Interactive Cart & Checkout**: Add items with size selection, apply discount coupons (`SHOP20`, `FREESHIP`), and simulate order placement with receipt confirmation.
-* **Mobile-Responsive Drawer**: Accessible mobile navigation drawer with direct Customer and Admin login buttons.
+### Admin portal
+- Add, edit and delete products, and upload images
+- Import products in bulk, with import history and rollback
+- Edit the home page, menus, categories, brands, services and contact details
+- Manage orders, quotes, enquiries and catalogue requests
+- See registered users and visitor counts
 
-### 🛡️ Store Administration & Management
-* **Role-Based Access Control (RBAC)**: Protected `/admin` routes and backend endpoints guarded by JWT verification.
-* **Admin Dashboard (`/admin`)**:
-  * Real-time inventory KPI summary cards (Total Products, Active Categories, Drinkware, Apparel).
-  * Catalog table with search filter and category selector.
-  * Live storefront shortcut links and permanent product deletion.
-* **Add New Product Suite (`/admin/add-product`)**:
-  * **1-Click Starter Presets**: Instant form population for Ceramic Mugs, Heavyweight Hoodies, Oxford Shirts, Stainless Steel Flasks, and Oversized Tees.
-  * **Comprehensive Product Fields**: Title, Brand, SKU, Category, Style, Selling Price, Original M.R.P. (auto-computes discount %), MOQ, Estimated Delivery, Media URL, Features, and Sizes.
-  * **Live Storefront Card Preview**: Side-by-side sticky preview displaying exactly how shoppers will see the product on the site in real time.
-  * **Instant Catalog Publishing**: Direct integration with `POST /api/products`, prepending new items so they immediately appear in customer searches and category filters.
+## Getting started
 
----
+You need [Node.js](https://nodejs.org/) 20.19 or newer, and npm.
 
-## 🔑 Default Credentials & Quick Logins
+**1. Install the packages** from the project root:
 
-Pre-configured accounts with `bcryptjs` password hashing are provided for instant testing:
-
-| Role | Email | Password | Permissions & Capabilities |
-| :--- | :--- | :--- | :--- |
-| **Store Administrator** | `admin@shop.co` | `admin123` | Full access to `/admin`, `/admin/add-product`, and product creation/edit/delete APIs |
-| **Customer Account** | `user@shop.co` | `user123` | Browsing, cart management, checkout, order tracking (restricted from admin tools) |
-
-> ⚡ **Quick Access**: Click the **"Customer Login"** button or profile icon in the header, then click **`1-Click Customer Login`** or **`⚡ 1-Click Admin Login`** for instant zero-typing authentication!
-
----
-
-## 🚀 How to Run the Application
-
-### Prerequisites
-* **Node.js**: v18.0.0 or higher ([Download Node.js](https://nodejs.org/))
-* **npm**: v9.0.0 or higher
-
-Verify installation:
 ```bash
-node -v
-npm -v
+npm --prefix backend install
+npm --prefix frontend install
 ```
 
----
+**2. Create `backend/.env`** by copying `backend/.env.example`, then edit it:
 
-### Step 1: Install Dependencies
-
-Run this from the project root directory:
-```bash
-# Install frontend packages
-cd frontend
-npm install
-cd ..
-
-# Install backend packages
-cd backend
-npm install
-cd ..
-```
-
----
-
-### Step 2: Start the Servers
-
-You can run both servers simultaneously using either method:
-
-#### Method A: From the Root Directory (Easiest)
-Open two separate terminal windows in the project root:
-
-* **Terminal 1 (Frontend):**
-  ```bash
-  npm run dev:frontend
-  ```
-  *(Starts Vite dev server on **`http://localhost:5173`**)*
-
-* **Terminal 2 (Backend):**
-  ```bash
-  npm run dev:backend
-  ```
-  *(Starts Express API on **`http://localhost:5000`**)*
-
----
-
-#### Method B: Direct Directory Commands
-
-* **Terminal 1 (Frontend):**
-  ```bash
-  cd frontend
-  npm run dev
-  ```
-* **Terminal 2 (Backend):**
-  ```bash
-  cd backend
-  npm run dev
-  ```
-
----
-
-## 🌐 Application URLs & Routes
-
-### Frontend Routes
-| Route | Access | Description |
+| Setting | Needed? | Purpose |
 | :--- | :--- | :--- |
-| **`/`** | Public | Storefront homepage with hero banner, categories, and customer reviews |
-| **`/products`** | Public | Full product catalog with search, filters, and sorting |
-| **`/products/:category/:id`** | Public | Dedicated product view with photo gallery, specs, and add-to-cart |
-| **`/cart`** | Public | Shopping cart, coupon discounts, and order checkout |
-| **`/login`** | Public | Full-page Customer Sign In and Admin Portal |
-| **`/admin`** | **Admin Only** | Admin inventory table, KPI statistics, and product management |
-| **`/admin/add-product`** | **Admin Only** | Product creation form with starter presets and live card preview |
+| `JWT_SECRET` | **Yes** | Signs login sessions. Use a random string of at least 32 characters |
+| `MONGODB_URI` | No | MongoDB Atlas connection. Leave empty to use only the JSON files |
+| `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS` | No | Sends order and enquiry emails. Leave empty to turn email off |
+| `EMAIL_FROM`, `ADMIN_ALERT_EMAIL`, `SUPPORT_PHONE` | No | Sender, alert address and phone number used in emails |
+| `CLERK_SECRET_KEY` | No | Google sign-in. The frontend also needs `VITE_CLERK_PUBLISHABLE_KEY` |
 
-### Backend Endpoints
-| URL | Description |
+Replace or empty every placeholder value you don't use. To create a `JWT_SECRET`:
+
+```bash
+node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
+```
+
+Never commit `.env` files.
+
+**3. Start everything** from the project root:
+
+```bash
+npm run dev
+```
+
+| Service | Address |
 | :--- | :--- |
-| **`http://localhost:5000/api/health`** | Server health status check and uptime monitor |
-| **`http://localhost:5000/api/products`** | Dynamic products catalog (filters, search, pagination) |
-| **`http://localhost:5000/api/auth/login`** | JWT login endpoint for users and administrators |
+| Store | http://localhost:5173 |
+| Admin portal | http://localhost:5174 |
+| Store API | http://localhost:5000 |
+| Admin API | http://localhost:5001 |
 
-> 🔄 **Vite Reverse Proxy**: The frontend proxies all requests starting with `/api` to `http://localhost:5000`, eliminating CORS issues during development.
+To start them separately, use `npm run dev:backend` and `npm run dev:frontend`.
 
----
+## Demo accounts
 
-## 🔒 Authentication & Roles (RBAC)
-
-Authentication is handled securely via **JSON Web Tokens (JWT)** and **bcryptjs**:
-1. When a user or administrator logs in via `/api/auth/login`, the backend verifies the hashed password and issues a signed JWT token containing `{ id, email, role, name }`.
-2. The frontend (`AuthContext.jsx`) stores the token and user state in `localStorage` (`shop_auth_token`, `shop_auth_user`).
-3. Administrative routes (`/admin`, `/admin/add-product`) are protected by the `<AdminRoute>` guard. Unauthenticated visitors or non-admin customers are redirected with a permissions notice and 1-click admin login option.
-4. Administrative API endpoints (`POST /api/products`, `DELETE`, `PUT`) require `Authorization: Bearer <token>` and verify that `req.user.role === 'admin'`. Non-admins receive `403 Forbidden`.
-
----
-
-## 📦 Admin Portal & Product Addition
-
-### How to Add a New Product
-1. Sign in as Admin (`admin@shop.co` / `admin123`) or click **"1-Click Admin Login"**.
-2. Click the profile avatar in the header and select **"Admin Dashboard"** or go to **`http://localhost:5173/admin/add-product`**.
-3. Choose a **1-Click Starter Preset** (e.g. *Ceramic Coffee Mug*, *Heavyweight Hoodie*, *Oxford Shirt*) or enter custom product details:
-   * Title, Brand, Model SKU
-   * Category (Drinkware, Men's Clothing, Women's Clothing, Accessories, Tech)
-   * Style (Corporate Gifting, Casual, Formal, Party, Gym)
-   * Selling Price & Original M.R.P. (discount % calculates automatically)
-   * Minimum Order Quantity (MOQ) & Delivery Days
-   * Image URL (supports direct web image links)
-   * Description, Bullet Highlights, and Sizing options
-4. Review the **Live Storefront Preview Card** on the right side to inspect exactly how the product will appear to buyers.
-5. Click **"Publish Product to Catalog"**.
-6. The product is immediately prepended to the catalog and is instantly searchable across the store!
-
----
-
-## 🔌 REST API Documentation
-
-### Authentication Routes (`/api/auth`)
-| Method | Endpoint | Access | Body / Params | Description |
-| :--- | :--- | :--- | :--- | :--- |
-| `POST` | `/api/auth/login` | Public | `{ email, password, roleHint }` | Authenticates user/admin, returns JWT token & user object |
-| `POST` | `/api/auth/register` | Public | `{ name, email, password, role }` | Registers a new account and returns token |
-| `GET` | `/api/auth/me` | Protected | Header: `Authorization: Bearer <token>` | Returns verified user session data |
-| `GET` | `/api/auth/demo-accounts`| Public | None | Returns sample login credentials |
-
-### Product Routes (`/api/products`)
-| Method | Endpoint | Access | Body / Params | Description |
-| :--- | :--- | :--- | :--- | :--- |
-| `GET` | `/api/products` | Public | Query: `search`, `category`, `style`, `minPrice`, `maxPrice`, `sort`, `page` | Returns filtered & paginated product catalog |
-| `GET` | `/api/products/:id` | Public | `:id` | Returns single product details and related products |
-| `GET` | `/api/products/featured/new-arrivals` | Public | Query: `limit` | Returns newest arrival items |
-| `GET` | `/api/products/featured/best-sellers` | Public | Query: `limit` | Returns top-selling items |
-| `GET` | `/api/products/meta/categories` | Public | None | Returns category list with item counts |
-| `GET` | `/api/products/meta/styles` | Public | None | Returns styles (Casual, Formal, etc.) with item counts |
-| `POST` | `/api/products` | **Admin Only** | `{ title, price, originalPrice, category, style, brand, image, ... }` | Creates and publishes a new product to the catalog |
-| `PUT` | `/api/products/:id` | **Admin Only** | `{ price, title, ... }` | Updates an existing product |
-| `DELETE` | `/api/products/:id` | **Admin Only** | `:id` | Permanently deletes a product from the catalog |
-
-### Order & Coupon Routes (`/api/orders`, `/api/coupons`)
-| Method | Endpoint | Access | Description |
-| :--- | :--- | :--- | :--- |
-| `POST` | `/api/coupons/validate` | Public | Validates coupon codes (`SHOP20`, `SAVE30`, `FREESHIP`) |
-| `POST` | `/api/orders` | Public | Creates an order and generates order receipt |
-| `GET` | `/api/orders/:orderId` | Public | Retrieves confirmed order by ID |
-| `POST` | `/api/quote` | Public | Corporate bulk quotation inquiries |
-
----
-
-## 📁 Project Architecture & Directory Structure
-
-```
-E-commernce/
-├── .gitignore                   # Root gitignore (excludes node_modules and .env)
-├── README.md                    # Project documentation
-├── package.json                 # Unified npm workspace scripts
-│
-├── frontend/                    # React 18 + Vite Frontend Application
-│   ├── index.html               # Main HTML entry with FontAwesome and Satoshi
-│   ├── vite.config.js           # Vite dev server configuration and /api proxy
-│   ├── package.json             # Frontend dependencies
-│   ├── public/                  # Static brand assets, icons, and hero photography
-│   └── src/
-│       ├── main.jsx             # React DOM root wrapped with <AuthProvider>
-│       ├── App.jsx              # Router configuration, layout shell, and toast provider
-│       ├── index.css            # Global CSS layer imports
-│       ├── context/
-│       │   └── AuthContext.jsx  # Global auth state, JWT handling, and user/admin methods
-│       ├── components/
-│       │   ├── Auth/
-│       │   │   ├── AuthModal.jsx# Popup login/signup modal with 1-click demo buttons
-│       │   │   └── LoginPage.jsx# Full-page authentication route (/login)
-│       │   ├── Admin/
-│       │   │   ├── AdminRoute.jsx     # Role-based route guard for administrators
-│       │   │   ├── AdminHeader.jsx    # Administrative control navigation bar
-│       │   │   ├── AdminDashboard.jsx # Inventory overview, KPI cards, catalog table
-│       │   │   └── AddProduct.jsx     # Product creation form & live card preview
-│       │   ├── Header/          # Header, SearchBar, ProfileBtn, Categories, Mobile menu
-│       │   ├── Home/            # Hero section, reviews carousel, category grid
-│       │   ├── Products/        # Catalog grid, filter sidebar, pagination
-│       │   │   └── Product/     # Single product gallery, tabs, and bulk quote modal
-│       │   ├── Cart/            # Shopping cart, coupon verification, order modal
-│       │   └── Footer/          # Newsletter subscription and footer links
-│       └── styles/
-│           ├── auth-admin.css   # Styles for auth modal, admin dashboard, add-product
-│           └── enhanced.css     # Luxury styling, Satoshi typography, micro-animations
-│
-└── backend/                     # Node.js + Express REST API Backend
-    ├── .env.example             # Example environment configuration
-    ├── .gitignore               # Backend gitignore
-    ├── package.json             # Backend dependencies (express, cors, jwt, bcryptjs)
-    └── src/
-        ├── server.js            # Express server entry with automatic port recovery
-        ├── middleware/
-        │   └── auth.js          # JWT token verification and requireAdmin guard
-        ├── routes/
-        │   ├── auth.js          # Login, registration, and me endpoints
-        │   ├── products.js      # Product catalog, admin CRUD endpoints
-        │   ├── orders.js        # Checkout and order receipts
-        │   └── coupons.js       # Promo code discounts
-        └── data/
-            ├── users.js         # User storage with pre-hashed credentials
-            └── products.js      # Seed catalog items
-```
-
----
-
-## 🛠️ Useful Commands
-
-| Action | Command | Where to Run |
+| Role | Email | Password |
 | :--- | :--- | :--- |
-| **Run Frontend** | `npm run dev` | `frontend` or root directory |
-| **Run Backend** | `npm run dev` | `backend` (or `npm run dev:backend` from root) |
-| **Build Frontend** | `npm run build` | `frontend` or root directory |
-| **Check Backend Health** | `Invoke-RestMethod http://localhost:5000/api/health` | PowerShell Terminal |
-| **Push Updates to GitHub**| `git push origin main` | Project root |
+| Administrator | `admin@giftingwellness.com` | `admin123` |
+| Customer | `user@giftingwellness.com` | `user123` |
 
----
+The one-click demo sign-in buttons appear only in local development.
 
-## 🚀 Git & Deployment
+> **Before going live:** these passwords are public. Change them in `backend/src/data/users.js` and `backend/src/data/users.json`, and keep real customer data out of a public repository.
 
-* **GitHub Repository**: [https://github.com/akhilkandibanda-14/E-commernce](https://github.com/akhilkandibanda-14/E-commernce)
-* **Default Branch**: `main`
+## Pages
 
-To push updates:
-```bash
-git add .
-git commit -m "docs: comprehensive full-stack documentation and guides"
-git push origin main
+### Store
+
+| Route | Page |
+| :--- | :--- |
+| `/` | Home |
+| `/products`, `/products/:category` | Catalogue |
+| `/products/:category/:id` | Product |
+| `/cart` | Bag and order enquiry |
+| `/orders` | Order history |
+| `/about` | About us |
+| `/login` | Sign in |
+| `/terms`, `/privacy`, `/refund-policy`, `/shipping-policy` | Policies |
+
+### Admin (administrators only)
+
+| Route | Page |
+| :--- | :--- |
+| `/admin` | Product list |
+| `/admin/add-product`, `/admin/edit-product/:id` | Add or edit a product |
+| `/admin/import` | Bulk import |
+| `/admin/orders` | Orders |
+| `/admin/quotes` | Quotes and enquiries |
+| `/admin/catalogue-requests` | Catalogue requests |
+| `/admin/users` | Users and visitors |
+| `/admin/site-content` | Page content, menus and categories |
+
+## Managing products
+
+- **Add one:** open **Add Product** in the admin portal, fill in the form, check the preview and publish.
+- **Add many:** use **Import** with a CSV or JSON file. An import can be rolled back.
+- **Set a price later:** the products from the Jay Ambe Gifts catalogue (SKUs `JA-001` to `JA-263`) are priced at 0 and show "Contact us for pricing". Search `JA-` in the admin product list to set real prices.
+- **No brand entered:** the product is saved with the brand "Giftingwellness".
+
+Changes are saved to `backend/src/data/catalog.json`, and to MongoDB when it is connected.
+
+## API
+
+Protected routes need an `Authorization: Bearer <token>` header. In local development, products, page content and images can be changed only through the admin API on port 5001.
+
+### Accounts
+
+| Method | Endpoint | Access |
+| :--- | :--- | :--- |
+| `POST` | `/api/auth/login` | Public |
+| `POST` | `/api/auth/register` | Public |
+| `GET` | `/api/auth/me` | Signed in |
+
+### Products
+
+| Method | Endpoint | Access |
+| :--- | :--- | :--- |
+| `GET` | `/api/products` (up to 100 per page) | Public |
+| `GET` | `/api/products/:id` | Public |
+| `GET` | `/api/products/featured/new-arrivals`, `/featured/best-sellers` | Public |
+| `GET` | `/api/products/meta/categories`, `/meta/styles` | Public |
+| `POST` | `/api/products` | Admin |
+| `PUT`, `DELETE` | `/api/products/:id` | Admin |
+| `POST` | `/api/products/bulk-import`, `/bulk-import/rollback` | Admin |
+| `GET` | `/api/products/bulk-import/history` | Admin |
+| `POST` | `/api/upload` | Admin |
+
+### Orders and enquiries
+
+| Method | Endpoint | Access |
+| :--- | :--- | :--- |
+| `POST` | `/api/orders` | Signed in |
+| `POST` | `/api/orders/enquiry` | Public |
+| `GET` | `/api/orders`, `/api/orders/:orderId` | Signed in |
+| `PATCH` | `/api/orders/:orderId/status` | Admin |
+| `POST` | `/api/quote`, `/api/enquiries`, `/api/catalogue-requests` | Public |
+| `POST` | `/api/coupons/validate` | Public |
+
+### Site
+
+| Method | Endpoint | Access |
+| :--- | :--- | :--- |
+| `GET` | `/api/health` | Public |
+| `GET` | `/api/site-content` | Public |
+| `PUT` | `/api/site-content` | Admin |
+| `GET` | `/api/admin/analytics`, `/api/admin/users` | Admin |
+
+## Project structure
+
+```
+├── backend/
+│   ├── src/
+│   │   ├── server.js        # Store and admin servers
+│   │   ├── routes/          # API routes
+│   │   ├── middleware/      # Sign-in, validation and rate limits
+│   │   ├── services/        # Emails
+│   │   ├── models/          # MongoDB models
+│   │   └── data/            # Catalogue, users, orders and page content
+│   ├── test/                # Backend tests
+│   └── uploads/             # Images uploaded from the admin portal
+├── frontend/
+│   ├── public/              # Logo, icons and product photos
+│   ├── src/
+│   │   ├── components/      # Store and admin pages
+│   │   ├── context/         # Sign-in, page content and saved items
+│   │   ├── utils/           # Shared helpers
+│   │   └── styles/
+│   └── e2e/                 # Browser tests
+├── import_staging/          # Prepared catalogue import files
+├── scripts/dev-all.js       # Starts everything for development
+├── render.yaml              # Render setup
+└── vercel.json              # Vercel setup
 ```
 
----
+## Tests and checks
 
-*Crafted with precision for SHOP.CO E-Commerce Platform.*
+| Check | Command (from the project root) |
+| :--- | :--- |
+| Backend tests | `npm test` |
+| Lint | `npm --prefix frontend run lint` |
+| Production build | `npm --prefix frontend run build` |
+| Browser tests | `npm --prefix frontend run test:e2e` |
+
+The tests write to `backend/src/data/`. Run them on a copy of the project, or discard those data changes afterwards.
+
+## Deployment
+
+In production the backend serves the built frontend and the API together on one port. `render.yaml` holds the Render setup and `vercel.json` the Vercel setup.
+
+Set `JWT_SECRET`, `MONGODB_URI` and any email or Clerk keys in the hosting provider's settings, not in the repository.

@@ -3,7 +3,7 @@ export const PRODUCTS_DATA = [
   {
     "id": 1792842552000,
     "sku": "PRD-552000",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -28,7 +28,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Subcategory": "Standard",
       "Style": "Corporate",
@@ -50,14 +50,14 @@ export const PRODUCTS_DATA = [
       "/introImageCompressed.jfif"
     ],
     "createdAt": "2026-10-24T11:49:12.000Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-24T11:49:12.014Z",
-    "updatedBy": "admin@shop.co"
+    "updatedBy": "admin@giftingwellness.com"
   },
   {
     "id": 1792841980519,
     "sku": "PRD-980519",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -82,7 +82,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Subcategory": "Standard",
       "Style": "Corporate",
@@ -104,14 +104,14 @@ export const PRODUCTS_DATA = [
       "/introImageCompressed.jfif"
     ],
     "createdAt": "2026-10-24T11:39:40.519Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-24T11:39:40.532Z",
-    "updatedBy": "admin@shop.co"
+    "updatedBy": "admin@giftingwellness.com"
   },
   {
     "id": 1792841127957,
     "sku": "PRD-127957",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -136,7 +136,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Subcategory": "Standard",
       "Style": "Corporate",
@@ -158,14 +158,14 @@ export const PRODUCTS_DATA = [
       "/introImageCompressed.jfif"
     ],
     "createdAt": "2026-10-24T11:25:27.957Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-24T11:25:27.972Z",
-    "updatedBy": "admin@shop.co"
+    "updatedBy": "admin@giftingwellness.com"
   },
   {
     "id": 1792833164547,
     "sku": "PRD-164547",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -190,7 +190,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Subcategory": "Standard",
       "Style": "Corporate",
@@ -212,14 +212,14 @@ export const PRODUCTS_DATA = [
       "/introImageCompressed.jfif"
     ],
     "createdAt": "2026-10-24T09:12:44.547Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-24T09:12:44.559Z",
-    "updatedBy": "admin@shop.co"
+    "updatedBy": "admin@giftingwellness.com"
   },
   {
     "id": 1792831654935,
     "sku": "PRD-654935",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -244,7 +244,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Subcategory": "Standard",
       "Style": "Corporate",
@@ -266,14 +266,14 @@ export const PRODUCTS_DATA = [
       "/introImageCompressed.jfif"
     ],
     "createdAt": "2026-10-24T08:47:34.935Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-24T08:47:34.947Z",
-    "updatedBy": "admin@shop.co"
+    "updatedBy": "admin@giftingwellness.com"
   },
   {
     "id": 1792828500131,
     "sku": "PRD-500131",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -298,7 +298,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Subcategory": "Standard",
       "Style": "Corporate",
@@ -320,14 +320,14 @@ export const PRODUCTS_DATA = [
       "/introImageCompressed.jfif"
     ],
     "createdAt": "2026-10-24T07:55:00.131Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-24T07:55:00.143Z",
-    "updatedBy": "admin@shop.co"
+    "updatedBy": "admin@giftingwellness.com"
   },
   {
     "id": 1792828282041,
     "sku": "PRD-282041",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -352,7 +352,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Subcategory": "Standard",
       "Style": "Corporate",
@@ -374,9 +374,9 @@ export const PRODUCTS_DATA = [
       "/introImageCompressed.jfif"
     ],
     "createdAt": "2026-10-24T07:51:22.041Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-24T07:51:22.055Z",
-    "updatedBy": "admin@shop.co"
+    "updatedBy": "admin@giftingwellness.com"
   },
   {
     "id": 1792746334325,
@@ -425,12 +425,12 @@ export const PRODUCTS_DATA = [
       "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&auto=format&fit=crop&q=80"
     ],
     "createdAt": "2026-10-23T09:05:34.325Z",
-    "createdBy": "admin@shop.co"
+    "createdBy": "admin@giftingwellness.com"
   },
   {
     "id": 1792745587835,
     "sku": "PRD-587835",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -455,7 +455,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Subcategory": "Standard",
       "Style": "Corporate",
@@ -477,9 +477,9 @@ export const PRODUCTS_DATA = [
       "/introImageCompressed.jfif"
     ],
     "createdAt": "2026-10-23T08:53:07.835Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-23T08:53:07.842Z",
-    "updatedBy": "admin@shop.co"
+    "updatedBy": "admin@giftingwellness.com"
   },
   {
     "id": 1120680,
@@ -535,12 +535,12 @@ export const PRODUCTS_DATA = [
       "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=800&q=80"
     ],
     "createdAt": "2026-10-23T08:30:00.000Z",
-    "createdBy": "admin@shop.co"
+    "createdBy": "admin@giftingwellness.com"
   },
   {
     "id": 1792743780890,
     "sku": "PRD-780890",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -564,7 +564,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Style": "Casual",
       "Warranty": "1 Year Official Guarantee"
@@ -585,14 +585,14 @@ export const PRODUCTS_DATA = [
       "/introImageCompressed.jfif"
     ],
     "createdAt": "2026-10-23T08:23:00.890Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-23T08:23:00.898Z",
-    "updatedBy": "admin@shop.co"
+    "updatedBy": "admin@giftingwellness.com"
   },
   {
     "id": 1792742282200,
     "sku": "PRD-282200",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -616,7 +616,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Style": "Casual",
       "Warranty": "1 Year Official Guarantee"
@@ -637,14 +637,14 @@ export const PRODUCTS_DATA = [
       "/introImageCompressed.jfif"
     ],
     "createdAt": "2026-10-23T07:58:02.200Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-23T07:58:02.208Z",
-    "updatedBy": "admin@shop.co"
+    "updatedBy": "admin@giftingwellness.com"
   },
   {
     "id": 1792742237299,
     "sku": "PRD-237299",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -668,7 +668,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Style": "Casual",
       "Warranty": "1 Year Official Guarantee"
@@ -689,14 +689,14 @@ export const PRODUCTS_DATA = [
       "/introImageCompressed.jfif"
     ],
     "createdAt": "2026-10-23T07:57:17.299Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-23T07:57:17.308Z",
-    "updatedBy": "admin@shop.co"
+    "updatedBy": "admin@giftingwellness.com"
   },
   {
     "id": 1792740883712,
     "sku": "PRD-883712",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -720,7 +720,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Style": "Casual",
       "Warranty": "1 Year Official Guarantee"
@@ -741,14 +741,14 @@ export const PRODUCTS_DATA = [
       "/introImageCompressed.jfif"
     ],
     "createdAt": "2026-10-23T07:34:43.712Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-23T07:34:43.723Z",
-    "updatedBy": "admin@shop.co"
+    "updatedBy": "admin@giftingwellness.com"
   },
   {
     "id": 1792740834292,
     "sku": "PRD-834292",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -772,7 +772,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Style": "Casual",
       "Warranty": "1 Year Official Guarantee"
@@ -793,14 +793,14 @@ export const PRODUCTS_DATA = [
       "/introImageCompressed.jfif"
     ],
     "createdAt": "2026-10-23T07:33:54.292Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-23T07:33:54.299Z",
-    "updatedBy": "admin@shop.co"
+    "updatedBy": "admin@giftingwellness.com"
   },
   {
     "id": 1792740796117,
     "sku": "PRD-796117",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -824,7 +824,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Style": "Casual",
       "Warranty": "1 Year Official Guarantee"
@@ -845,14 +845,14 @@ export const PRODUCTS_DATA = [
       "/introImageCompressed.jfif"
     ],
     "createdAt": "2026-10-23T07:33:16.117Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-23T07:33:16.123Z",
-    "updatedBy": "admin@shop.co"
+    "updatedBy": "admin@giftingwellness.com"
   },
   {
     "id": 1792739801879,
     "sku": "PRD-801879",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -876,7 +876,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Style": "Casual",
       "Warranty": "1 Year Official Guarantee"
@@ -897,14 +897,14 @@ export const PRODUCTS_DATA = [
       "/introImageCompressed.jfif"
     ],
     "createdAt": "2026-10-23T07:16:41.879Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-23T07:16:41.885Z",
-    "updatedBy": "admin@shop.co"
+    "updatedBy": "admin@giftingwellness.com"
   },
   {
     "id": 1792739266761,
     "sku": "PRD-266761",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -928,7 +928,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Style": "Casual",
       "Warranty": "1 Year Official Guarantee"
@@ -949,14 +949,14 @@ export const PRODUCTS_DATA = [
       "/introImageCompressed.jfif"
     ],
     "createdAt": "2026-10-23T07:07:46.761Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-23T07:07:46.769Z",
-    "updatedBy": "admin@shop.co"
+    "updatedBy": "admin@giftingwellness.com"
   },
   {
     "id": 1792739236338,
     "sku": "PRD-236338",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -980,7 +980,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Style": "Casual",
       "Warranty": "1 Year Official Guarantee"
@@ -1001,14 +1001,14 @@ export const PRODUCTS_DATA = [
       "/introImageCompressed.jfif"
     ],
     "createdAt": "2026-10-23T07:07:16.338Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-23T07:07:16.345Z",
-    "updatedBy": "admin@shop.co"
+    "updatedBy": "admin@giftingwellness.com"
   },
   {
     "id": 1792737491995,
     "sku": "PRD-491995",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -1032,7 +1032,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Style": "Casual",
       "Warranty": "1 Year Official Guarantee"
@@ -1053,14 +1053,14 @@ export const PRODUCTS_DATA = [
       "/introImageCompressed.jfif"
     ],
     "createdAt": "2026-10-23T06:38:11.995Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-23T06:38:12.002Z",
-    "updatedBy": "admin@shop.co"
+    "updatedBy": "admin@giftingwellness.com"
   },
   {
     "id": 1792688945468,
     "sku": "PRD-945468",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -1084,7 +1084,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Style": "Casual",
       "Warranty": "1 Year Official Guarantee"
@@ -1105,14 +1105,14 @@ export const PRODUCTS_DATA = [
       "/introImageCompressed.jfif"
     ],
     "createdAt": "2026-10-22T17:09:05.468Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-22T17:09:05.481Z",
-    "updatedBy": "admin@shop.co"
+    "updatedBy": "admin@giftingwellness.com"
   },
   {
     "id": 1792686025105,
     "sku": "PRD-025105",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -1136,7 +1136,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Style": "Casual",
       "Warranty": "1 Year Official Guarantee"
@@ -1157,14 +1157,14 @@ export const PRODUCTS_DATA = [
       "/introImageCompressed.jfif"
     ],
     "createdAt": "2026-10-22T16:20:25.105Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-22T16:20:25.125Z",
-    "updatedBy": "admin@shop.co"
+    "updatedBy": "admin@giftingwellness.com"
   },
   {
     "id": 1792684727598,
     "sku": "PRD-727598",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -1188,7 +1188,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Style": "Casual",
       "Warranty": "1 Year Official Guarantee"
@@ -1209,14 +1209,14 @@ export const PRODUCTS_DATA = [
       "/introImageCompressed.jfif"
     ],
     "createdAt": "2026-10-22T15:58:47.598Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-22T15:58:47.603Z",
-    "updatedBy": "admin@shop.co"
+    "updatedBy": "admin@giftingwellness.com"
   },
   {
     "id": 1792684490358,
     "sku": "PRD-490358",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -1240,7 +1240,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Style": "Casual",
       "Warranty": "1 Year Official Guarantee"
@@ -1261,14 +1261,14 @@ export const PRODUCTS_DATA = [
       "/introImageCompressed.jfif"
     ],
     "createdAt": "2026-10-22T15:54:50.358Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-22T15:54:50.369Z",
-    "updatedBy": "admin@shop.co"
+    "updatedBy": "admin@giftingwellness.com"
   },
   {
     "id": 1792684289040,
     "sku": "PRD-289040",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -1292,7 +1292,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Style": "Casual",
       "Warranty": "1 Year Official Guarantee"
@@ -1313,14 +1313,14 @@ export const PRODUCTS_DATA = [
       "/introImageCompressed.jfif"
     ],
     "createdAt": "2026-10-22T15:51:29.040Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-22T15:51:29.048Z",
-    "updatedBy": "admin@shop.co"
+    "updatedBy": "admin@giftingwellness.com"
   },
   {
     "id": 1792682633372,
     "sku": "PRD-160064",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Executive Oxford Formal Shirt",
     "price": 500,
     "originalPrice": 7000,
@@ -1344,7 +1344,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "men's clothing",
       "Style": "corporate",
       "Warranty": "1 Year Official Guarantee"
@@ -1364,7 +1364,7 @@ export const PRODUCTS_DATA = [
       "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&auto=format&fit=crop&q=80"
     ],
     "createdAt": "2026-10-22T15:23:53.372Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&auto=format&fit=crop&q=80"
   },
   {
@@ -1414,13 +1414,13 @@ export const PRODUCTS_DATA = [
       "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=600&auto=format&fit=crop&q=80"
     ],
     "createdAt": "2026-10-22T15:19:24.687Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=600&auto=format&fit=crop&q=80"
   },
   {
     "id": 1792681571834,
     "sku": "LIVE-SYNC-01",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Live Admin Sync Test",
     "price": 2499,
     "originalPrice": 2499,
@@ -1444,7 +1444,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Style": "Casual",
       "Warranty": "1 Year Official Guarantee"
@@ -1464,13 +1464,13 @@ export const PRODUCTS_DATA = [
       "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
     ],
     "createdAt": "2026-10-22T15:06:11.834Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
   },
   {
     "id": 1792680782619,
     "sku": "PRD-782619",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -1494,7 +1494,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Style": "Casual",
       "Warranty": "1 Year Official Guarantee"
@@ -1514,15 +1514,15 @@ export const PRODUCTS_DATA = [
       "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
     ],
     "createdAt": "2026-10-22T14:53:02.619Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-22T14:53:02.627Z",
-    "updatedBy": "admin@shop.co",
+    "updatedBy": "admin@giftingwellness.com",
     "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
   },
   {
     "id": 1792678895190,
     "sku": "PRD-895190",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -1546,7 +1546,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Style": "Casual",
       "Warranty": "1 Year Official Guarantee"
@@ -1566,15 +1566,15 @@ export const PRODUCTS_DATA = [
       "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
     ],
     "createdAt": "2026-10-22T14:21:35.190Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-22T14:21:35.198Z",
-    "updatedBy": "admin@shop.co",
+    "updatedBy": "admin@giftingwellness.com",
     "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
   },
   {
     "id": 1792678524730,
     "sku": "PRD-524730",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -1598,7 +1598,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Style": "Casual",
       "Warranty": "1 Year Official Guarantee"
@@ -1618,15 +1618,15 @@ export const PRODUCTS_DATA = [
       "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
     ],
     "createdAt": "2026-10-22T14:15:24.730Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-22T14:15:24.740Z",
-    "updatedBy": "admin@shop.co",
+    "updatedBy": "admin@giftingwellness.com",
     "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
   },
   {
     "id": 1792678388111,
     "sku": "PRD-388111",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -1650,7 +1650,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Style": "Casual",
       "Warranty": "1 Year Official Guarantee"
@@ -1670,15 +1670,15 @@ export const PRODUCTS_DATA = [
       "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
     ],
     "createdAt": "2026-10-22T14:13:08.111Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-22T14:13:08.123Z",
-    "updatedBy": "admin@shop.co",
+    "updatedBy": "admin@giftingwellness.com",
     "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
   },
   {
     "id": 1792677942868,
     "sku": "PRD-942868",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -1702,7 +1702,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Style": "Casual",
       "Warranty": "1 Year Official Guarantee"
@@ -1722,15 +1722,15 @@ export const PRODUCTS_DATA = [
       "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
     ],
     "createdAt": "2026-10-22T14:05:42.868Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-22T14:05:42.878Z",
-    "updatedBy": "admin@shop.co",
+    "updatedBy": "admin@giftingwellness.com",
     "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
   },
   {
     "id": 1792675807307,
     "sku": "PRD-807307",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -1754,7 +1754,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Style": "Casual",
       "Warranty": "1 Year Official Guarantee"
@@ -1774,15 +1774,15 @@ export const PRODUCTS_DATA = [
       "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
     ],
     "createdAt": "2026-10-22T13:30:07.307Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-22T13:30:07.314Z",
-    "updatedBy": "admin@shop.co",
+    "updatedBy": "admin@giftingwellness.com",
     "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
   },
   {
     "id": 1792675756915,
     "sku": "PRD-756915",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Updated Secure Shirt",
     "price": 320,
     "originalPrice": 250,
@@ -1806,7 +1806,7 @@ export const PRODUCTS_DATA = [
       "Official warranty and hassle-free returns"
     ],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "casual",
       "Style": "Casual",
       "Warranty": "1 Year Official Guarantee"
@@ -1826,15 +1826,15 @@ export const PRODUCTS_DATA = [
       "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
     ],
     "createdAt": "2026-10-22T13:29:16.915Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "updatedAt": "2026-10-22T13:29:16.921Z",
-    "updatedBy": "admin@shop.co",
+    "updatedBy": "admin@giftingwellness.com",
     "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
   },
   {
     "id": 1120680,
     "sku": "FLASK-STEEL-750",
-    "brand": "SHOP.CO",
+    "brand": "Giftingwellness",
     "title": "Custom Steel Flask 750ml",
     "price": 1250,
     "originalPrice": 1250,
@@ -1854,7 +1854,7 @@ export const PRODUCTS_DATA = [
     "description": "Custom Steel Flask 750ml crafted with premium attention to detail.",
     "features": [],
     "specs": {
-      "Brand": "SHOP.CO",
+      "Brand": "Giftingwellness",
       "Category": "drinkware",
       "Style": "Casual"
     },
@@ -1862,7 +1862,7 @@ export const PRODUCTS_DATA = [
     "colors": [],
     "images": [],
     "createdAt": "2026-10-22T13:28:46.839Z",
-    "createdBy": "admin@shop.co",
+    "createdBy": "admin@giftingwellness.com",
     "image": "/introImageCompressed.jfif",
     "img": "/introImageCompressed.jfif"
   },

@@ -206,17 +206,9 @@ export const AuthProvider = ({ children, clerkEnabled = false }) => {
       return { success: false, message: "Demo sign-in is only available in local development." };
     }
     if (role === "admin") {
-      try {
-        return await login("admin@giftingwellness.com", "admin123", "admin");
-      } catch {
-        return await login("admin@shop.co", "admin123", "admin");
-      }
+      return await login("admin@giftingwellness.com", "admin123", "admin");
     } else {
-      try {
-        return await login("user@giftingwellness.com", "user123", "user");
-      } catch {
-        return await login("user@shop.co", "user123", "user");
-      }
+      return await login("user@giftingwellness.com", "user123", "user");
     }
   };
 

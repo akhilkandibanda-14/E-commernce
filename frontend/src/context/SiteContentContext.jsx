@@ -110,7 +110,7 @@ export const SiteContentProvider = ({ children }) => {
         const res = await fetch("/api/auth/login", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ email: "admin@shop.co", password: "admin123" }),
+          body: JSON.stringify({ email: "admin@giftingwellness.com", password: "admin123" }),
         });
         if (res.ok) {
           const data = await res.json();

@@ -11,27 +11,11 @@ const USERS_FILE = path.join(__dirname, "users.json");
 // Initial pre-configured seed users
 export const INITIAL_USERS = [
   {
-    id: "usr_admin_01",
-    name: "Store Administrator",
-    email: "admin@shop.co",
-    passwordHash: bcrypt.hashSync("admin123", 10),
-    role: "admin",
-    createdAt: new Date().toISOString(),
-  },
-  {
     id: "usr_admin_02",
     name: "Store Administrator",
     email: "admin@giftingwellness.com",
     passwordHash: bcrypt.hashSync("admin123", 10),
     role: "admin",
-    createdAt: new Date().toISOString(),
-  },
-  {
-    id: "usr_user_01",
-    name: "Alex Morgan",
-    email: "user@shop.co",
-    passwordHash: bcrypt.hashSync("user123", 10),
-    role: "user",
     createdAt: new Date().toISOString(),
   },
   {

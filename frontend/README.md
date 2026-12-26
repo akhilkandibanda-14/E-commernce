@@ -1,6 +1,6 @@
-# SHOP.CO — Frontend Client
+# Giftingwellness — Frontend
 
-React 18 + Vite frontend for the SHOP.CO e-commerce application.
+React 18 + Vite frontend for the Giftingwellness corporate gifting website.
 
 ---
 
@@ -17,18 +17,17 @@ React 18 + Vite frontend for the SHOP.CO e-commerce application.
    ```
 
 3. **Open in browser**:
-   Navigate to **`http://localhost:5173/`**
+   Store: **`http://localhost:5173/`**, admin portal: **`http://localhost:5174/`**
 
 ---
 
 ## Available Scripts
 
-- `npm run dev`: Starts the Vite dev server with Hot Module Replacement (HMR).
+- `npm run dev`: Starts the store and admin dev servers with Hot Module Replacement (HMR).
 - `npm run build`: Compiles the production bundle to the `dist/` directory.
 - `npm run preview`: Locally previews the production build.
 
 ---
 
 ## Proxy to Backend
-The Vite dev server is configured with a reverse proxy in `vite.config.js`:
-All requests to `/api/*` are automatically forwarded to `http://localhost:5000`.
+Requests to `/api/*` and `/uploads/*` are forwarded to the backend: port 5000 for the store (`vite.config.js`) and port 5001 for the admin portal (`vite.admin.config.js`).

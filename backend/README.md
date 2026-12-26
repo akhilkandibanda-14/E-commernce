@@ -1,6 +1,6 @@
-# SHOP.CO — Backend API
+# Giftingwellness — Backend API
 
-Node.js + Express REST API for the SHOP.CO e-commerce platform.
+Node.js + Express REST API for the Giftingwellness corporate gifting website.
 
 ---
 
@@ -21,7 +21,7 @@ Node.js + Express REST API for the SHOP.CO e-commerce platform.
    npm start
    ```
 
-The server runs on **`http://localhost:5000`** by default.
+A `JWT_SECRET` is required in `backend/.env` (see `.env.example`). In development the store API runs on **`http://localhost:5000`** and the admin API on **`http://localhost:5001`**.
 
 ---
 

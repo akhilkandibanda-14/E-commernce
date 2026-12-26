@@ -16,8 +16,8 @@ const listen = (app) =>
 const sign = (claims) =>
   jwt.sign(claims, getJwtSecret(), { algorithm: JWT_ALGORITHM, expiresIn: "1h" });
 
-const adminToken = sign({ id: "usr_admin_01", email: "admin@shop.co", role: "admin" });
-const customerToken = sign({ id: "usr_user_01", email: "user@shop.co", role: "user" });
+const adminToken = sign({ id: "usr_admin_02", email: "admin@giftingwellness.com", role: "admin" });
+const customerToken = sign({ id: "usr_user_02", email: "user@giftingwellness.com", role: "user" });
 
 test("Admin CMS, users and analytics API", async (t) => {
   const userServer = await listen(userApp);

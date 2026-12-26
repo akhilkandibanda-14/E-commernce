@@ -33,7 +33,7 @@ test("2. CSV Matrix Parser handles CRLF and multiline quoted strings", () => {
 
 test("3. CSV Parser normalizes header aliases and parses arrays for sizes, colors, and features", () => {
   const csv = `Product Code,Product Title,Selling Price,Original Price,Cat,Brand,Sizes,Colors,Features
-PRD-101,"Heavyweight Hoodie",1899,2899,casual,SHOP.CO,"S, M, L, XL","Black, White, #1e3a8a","100% Cotton; Pre-shrunk"`;
+PRD-101,"Heavyweight Hoodie",1899,2899,casual,Giftingwellness,"S, M, L, XL","Black, White, #1e3a8a","100% Cotton; Pre-shrunk"`;
 
   const { products, errors } = parseCSVToProducts(csv);
   assert.equal(errors.length, 0);
@@ -45,7 +45,7 @@ PRD-101,"Heavyweight Hoodie",1899,2899,casual,SHOP.CO,"S, M, L, XL","Black, Whit
   assert.equal(p.price, 1899);
   assert.equal(p.originalPrice, 2899);
   assert.equal(p.category, "casual");
-  assert.equal(p.brand, "SHOP.CO");
+  assert.equal(p.brand, "Giftingwellness");
   assert.deepEqual(p.sizes, ["S", "M", "L", "XL"]);
   assert.deepEqual(p.colors, ["Black", "White", "#1e3a8a"]);
   assert.deepEqual(p.features, ["100% Cotton", "Pre-shrunk"]);

@@ -159,7 +159,7 @@ test("6. Unsupported signing algorithm (alg 'none' / spoofing) is rejected with 
   try {
     // Unsigned token with alg: "none"
     const header = Buffer.from(JSON.stringify({ alg: "none", typ: "JWT" })).toString("base64url");
-    const payload = Buffer.from(JSON.stringify({ id: "usr_user_01", role: "admin" })).toString("base64url");
+    const payload = Buffer.from(JSON.stringify({ id: "usr_user_02", role: "admin" })).toString("base64url");
     const noneToken = `${header}.${payload}.`;
 
     const res = await fetch(baseUrl, {
@@ -288,7 +288,7 @@ test("10. Login endpoint rate limiting returns 429 Too Many Requests when thresh
       const res = await fetch(baseUrl, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email: "user@shop.co", password: "wrongpassword" }),
+        body: JSON.stringify({ email: "user@giftingwellness.com", password: "wrongpassword" }),
       });
       assert.equal(res.status, 401);
     }
@@ -297,7 +297,7 @@ test("10. Login endpoint rate limiting returns 429 Too Many Requests when thresh
     const resBlocked = await fetch(baseUrl, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ email: "user@shop.co", password: "wrongpassword" }),
+      body: JSON.stringify({ email: "user@giftingwellness.com", password: "wrongpassword" }),
     });
 
     assert.equal(resBlocked.status, 429);
