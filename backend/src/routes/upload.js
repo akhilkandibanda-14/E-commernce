@@ -9,9 +9,12 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const uploadsDir = path.resolve(__dirname, "../../uploads");
 
-// Ensure uploads folder exists on startup
-if (!fs.existsSync(uploadsDir)) {
+// Ensure uploads folder exists on startup. Hosts such as Vercel have a read-only disk, so
+// a failure here must not stop the API; uploading an image there reports its own error.
+try {
   fs.mkdirSync(uploadsDir, { recursive: true });
+} catch (err) {
+  console.warn("Uploads folder is not writable:", err.message);
 }
 
 const router = express.Router();
