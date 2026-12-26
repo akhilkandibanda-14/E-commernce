@@ -149,13 +149,16 @@ router.get("/", validateCatalogQueryParams, (req, res) => {
     // Category filter
     if (category && category !== "all") {
       const cat = safeDecode(category).toLowerCase();
+      // Gift sets name their contents ("Diary, Pen & Bottle") and pendrives come in key shapes,
+      // so titles in those categories must not pull them into Bottles, Mugs or Key Chains.
+      const titleCounts = (p) => !["gift sets", "usb pendrives"].includes(p.category?.toLowerCase());
       result = result.filter(
         (p) =>
           p.category?.toLowerCase() === cat ||
           p.style?.toLowerCase() === cat ||
-          (cat === "bottles" && (p.category?.toLowerCase().includes("bottle") || p.title?.toLowerCase().includes("bottle"))) ||
-          (cat === "mugs" && (p.category?.toLowerCase().includes("mug") || p.title?.toLowerCase().includes("mug"))) ||
-          (cat === "key chains" && (p.category?.toLowerCase().includes("key") || p.title?.toLowerCase().includes("key")))
+          (cat === "bottles" && (p.category?.toLowerCase().includes("bottle") || (titleCounts(p) && p.title?.toLowerCase().includes("bottle")))) ||
+          (cat === "mugs" && (p.category?.toLowerCase().includes("mug") || (titleCounts(p) && p.title?.toLowerCase().includes("mug")))) ||
+          (cat === "key chains" && (p.category?.toLowerCase().includes("key") || (titleCounts(p) && p.title?.toLowerCase().includes("key"))))
       );
     }
 

@@ -367,8 +367,9 @@ const AddProduct = () => {
       setErrorMsg("Please enter a product title.");
       return;
     }
-    if (!price || isNaN(Number(price)) || Number(price) <= 0) {
-      setErrorMsg("Please enter a valid positive selling price.");
+    // Existing products may still be waiting for a price (0); new ones need one.
+    if (price === "" || isNaN(Number(price)) || Number(price) < 0 || (!isEdit && Number(price) === 0)) {
+      setErrorMsg("Please enter a valid selling price.");
       return;
     }
     if (!category.trim()) {
@@ -699,7 +700,7 @@ const AddProduct = () => {
                       <input
                         id="prod-price"
                         type="number"
-                        min="1"
+                        min={isEdit ? "0" : "1"}
                         step="1"
                         className="admin-input"
                         placeholder="389"

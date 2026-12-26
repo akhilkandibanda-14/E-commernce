@@ -4,6 +4,7 @@ import { useAuth } from "../../context/AuthContext";
 import AdminHeader from "./AdminHeader";
 import AdminRoute from "./AdminRoute";
 import { getAdminApiUrl } from "../../utils/apiConfig";
+import { fetchAllProducts } from "../../utils/fetchAllProducts";
 
 const AdminDashboard = () => {
   const { token } = useAuth();
@@ -20,11 +21,7 @@ const AdminDashboard = () => {
   const fetchCatalog = async () => {
     try {
       setLoading(true);
-      const res = await fetch("/api/products?limit=100");
-      if (res.ok) {
-        const data = await res.json();
-        setProducts(data.products || []);
-      }
+      setProducts(await fetchAllProducts());
     } catch (e) {
       console.error("Failed to load catalog", e);
     } finally {

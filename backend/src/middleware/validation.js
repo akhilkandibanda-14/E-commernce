@@ -253,20 +253,21 @@ export const validateProductUpdatePayload = (req, res, next) => {
 
   if (req.body.price !== undefined) {
     const numPrice = Number(req.body.price);
-    if (isNaN(numPrice) || !isFinite(numPrice) || numPrice <= 0 || numPrice > 1000000) {
+    // 0 is allowed on update: catalogue items can be listed before their price is set.
+    if (isNaN(numPrice) || !isFinite(numPrice) || numPrice < 0 || numPrice > 1000000) {
       return res.status(400).json({
         success: false,
-        message: "Price must be a positive finite number up to ₹1,000,000.",
+        message: "Price must be a number from 0 up to ₹1,000,000.",
       });
     }
   }
 
   if (req.body.originalPrice !== undefined) {
     const numOrig = Number(req.body.originalPrice);
-    if (isNaN(numOrig) || !isFinite(numOrig) || numOrig <= 0 || numOrig > 1000000) {
+    if (isNaN(numOrig) || !isFinite(numOrig) || numOrig < 0 || numOrig > 1000000) {
       return res.status(400).json({
         success: false,
-        message: "Original price must be a positive finite number.",
+        message: "Original price must be a number from 0 up to ₹1,000,000.",
       });
     }
   }

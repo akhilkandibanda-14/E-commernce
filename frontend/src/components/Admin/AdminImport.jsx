@@ -1,4 +1,5 @@
 import { getAdminApiUrl } from "../../utils/apiConfig";
+import { fetchAllProducts } from "../../utils/fetchAllProducts";
 import { useState, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import { useAuth } from "../../context/AuthContext";
@@ -60,11 +61,7 @@ const AdminImport = () => {
   // Load existing catalog for client-side conflict awareness
   const fetchExistingCatalog = async () => {
     try {
-      const res = await fetch("/api/products?limit=1000");
-      if (res.ok) {
-        const data = await res.json();
-        setExistingCatalog(data.products || []);
-      }
+      setExistingCatalog(await fetchAllProducts());
     } catch (e) {
       console.warn("Could not pre-fetch catalog for conflict check:", e.message);
     }

@@ -56,6 +56,9 @@ export const GIFTING_CATEGORIES = [
       { name: "Trolly Bag", query: "Trolly Bag", icon: "fa-solid fa-plane-departure" },
       { name: "Women Hand Bags", query: "Women Hand Bags", icon: "fa-solid fa-gem" },
       { name: "Carry Bags", query: "Carry Bags", icon: "fa-solid fa-box-archive" },
+      { name: "Laptop Bags", query: "Laptop Bags", icon: "fa-solid fa-laptop" },
+      { name: "Travel Organizers", query: "Travel Organizers", icon: "fa-solid fa-suitcase" },
+      { name: "Cross Body Bags", query: "Cross Body Bags", icon: "fa-solid fa-bag-shopping" },
     ],
     highlightImg: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&auto=format&fit=crop&q=80",
     leadTime: "3–5 Days Turnaround",
@@ -73,6 +76,7 @@ export const GIFTING_CATEGORIES = [
       { name: "Glass Bottles", query: "Glass Bottle", icon: "fa-solid fa-wine-bottle" },
       { name: "Bamboo", query: "Bamboo Bottle", icon: "fa-solid fa-tree" },
       { name: "Copper", query: "Copper Bottle", icon: "fa-solid fa-ring" },
+      { name: "Plastic Bottles", query: "Plastic Bottles", icon: "fa-solid fa-bottle-water" },
     ],
     highlightImg: "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600&auto=format&fit=crop&q=80",
     leadTime: "Laser Engraved in 48 Hours",
@@ -167,6 +171,10 @@ export const GIFTING_CATEGORIES = [
       { name: "Smart watches", query: "Smart watch", icon: "fa-solid fa-stopwatch" },
       { name: "Headphone/Headset", query: "Headphone Headset", icon: "fa-solid fa-headphones" },
       { name: "Power Banks", query: "Power Bank", icon: "fa-solid fa-battery-full" },
+      { name: "Chargers & Cables", query: "Chargers & Cables", icon: "fa-solid fa-plug" },
+      { name: "Cleaning Kits", query: "Cleaning Kits", icon: "fa-solid fa-broom" },
+      { name: "Humidifiers", query: "Humidifiers", icon: "fa-solid fa-droplet" },
+      { name: "Digital Clocks", query: "Digital Clocks", icon: "fa-regular fa-clock" },
     ],
     highlightImg: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&auto=format&fit=crop&q=80",
     leadTime: "1-Year Brand Warranty",
@@ -201,6 +209,172 @@ export const GIFTING_CATEGORIES = [
     ],
     highlightImg: "https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=600&auto=format&fit=crop&q=80",
     leadTime: "Desk-Ready Bundles",
+  },
+  {
+    id: "gift-sets",
+    name: "Gift Sets",
+    icon: "fa-solid fa-gift",
+    badge: "New",
+    description: "Boxed gift sets combining diaries, pens, bottles, keychains, card holders and gadgets.",
+    leadTime: "Logo Branding Available",
+    highlightImg: "/catalog/jay-ambe/ja-124.webp",
+    subcategories: [
+      {
+        name: "2 in 1 Gift Sets",
+        query: "2 in 1 Gift Sets",
+        icon: "fa-solid fa-gift"
+      },
+      {
+        name: "3 in 1 Gift Sets",
+        query: "3 in 1 Gift Sets",
+        icon: "fa-solid fa-gift"
+      },
+      {
+        name: "4 in 1 Gift Sets",
+        query: "4 in 1 Gift Sets",
+        icon: "fa-solid fa-gift"
+      },
+      {
+        name: "5 in 1 Gift Sets",
+        query: "5 in 1 Gift Sets",
+        icon: "fa-solid fa-gift"
+      },
+      {
+        name: "6 in 1 Gift Sets",
+        query: "6 in 1 Gift Sets",
+        icon: "fa-solid fa-gift"
+      },
+      {
+        name: "7 in 1 Gift Sets",
+        query: "7 in 1 Gift Sets",
+        icon: "fa-solid fa-gift"
+      },
+      {
+        name: "Tech Gift Sets",
+        query: "Tech Gift Sets",
+        icon: "fa-solid fa-microchip"
+      }
+    ]
+  },
+  {
+    id: "business-card-holders",
+    name: "Business Card Holders",
+    icon: "fa-solid fa-address-card",
+    badge: "New",
+    description: "PU leather business card holders with metal plates and edges.",
+    leadTime: "Logo Branding Available",
+    highlightImg: "/catalog/jay-ambe/ja-166.webp",
+    subcategories: [
+      {
+        name: "PU Leather",
+        query: "PU Leather",
+        icon: "fa-solid fa-address-card"
+      }
+    ]
+  },
+  {
+    id: "paper-weights",
+    name: "Paper Weights",
+    icon: "fa-solid fa-weight-hanging",
+    badge: "New",
+    description: "Metal paper weights for desks, in bar and round shapes.",
+    leadTime: "Logo Branding Available",
+    highlightImg: "/catalog/jay-ambe/ja-210.webp",
+    subcategories: [
+      {
+        name: "Metal",
+        query: "Metal",
+        icon: "fa-solid fa-weight-hanging"
+      }
+    ]
+  },
+  {
+    id: "mobile-stands",
+    name: "Mobile Stands",
+    icon: "fa-solid fa-mobile-screen",
+    badge: "New",
+    description: "Desk mobile stands, rotating and foldable holders, magnetic mounts and pop sockets.",
+    leadTime: "Logo Branding Available",
+    highlightImg: "/catalog/jay-ambe/ja-213.webp",
+    subcategories: [
+      {
+        name: "Metal",
+        query: "Metal",
+        icon: "fa-solid fa-mobile-screen"
+      },
+      {
+        name: "Stainless Steel",
+        query: "Stainless Steel",
+        icon: "fa-solid fa-shield"
+      },
+      {
+        name: "Wooden",
+        query: "Wooden",
+        icon: "fa-solid fa-tree"
+      },
+      {
+        name: "Plastic",
+        query: "Plastic",
+        icon: "fa-solid fa-cube"
+      },
+      {
+        name: "Magnetic Holders",
+        query: "Magnetic Holders",
+        icon: "fa-solid fa-magnet"
+      },
+      {
+        name: "Pop Sockets",
+        query: "Pop Sockets",
+        icon: "fa-solid fa-circle-dot"
+      }
+    ]
+  },
+  {
+    id: "laptop-stands",
+    name: "Laptop Stands",
+    icon: "fa-solid fa-laptop",
+    badge: "New",
+    description: "Foldable aluminium and metal laptop stands.",
+    leadTime: "Logo Branding Available",
+    highlightImg: "/catalog/jay-ambe/ja-233.webp",
+    subcategories: [
+      {
+        name: "Aluminium",
+        query: "Aluminium",
+        icon: "fa-solid fa-laptop"
+      },
+      {
+        name: "Metal",
+        query: "Metal",
+        icon: "fa-solid fa-wrench"
+      }
+    ]
+  },
+  {
+    id: "usb-pendrives",
+    name: "USB Pendrives",
+    icon: "fa-brands fa-usb",
+    badge: "New",
+    description: "32GB pendrives in swivel, card, key, pen and wooden styles.",
+    leadTime: "Logo Branding Available",
+    highlightImg: "/catalog/jay-ambe/ja-255.webp",
+    subcategories: [
+      {
+        name: "Metal",
+        query: "Metal",
+        icon: "fa-solid fa-wrench"
+      },
+      {
+        name: "Plastic",
+        query: "Plastic",
+        icon: "fa-solid fa-cube"
+      },
+      {
+        name: "Wooden",
+        query: "Wooden",
+        icon: "fa-solid fa-tree"
+      }
+    ]
   },
 ];
 

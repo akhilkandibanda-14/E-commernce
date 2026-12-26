@@ -1,8 +1,8 @@
 {
-  "revision": 159,
-  "lastMutationType": "delete_product",
-  "lastMutationAt": "2026-10-29T13:05:25.543Z",
-  "totalProducts": 326,
+  "revision": 160,
+  "lastMutationType": "import",
+  "lastMutationAt": "2026-12-26T00:00:00.000Z",
+  "totalProducts": 610,
   "cataloguesImported": [
     "ADIDAS CATALOGUE-15.11.25.pdf",
     "Diwali catalog 2025 .pdf (boAt)",
@@ -15,6 +15,7 @@
     "Jack&Jones_VeroModa - Stock Report.pdf",
     "UCB-Apparel.pdf",
     "AT B2B Catalogue 2025 DLR.pdf",
-    "ProcterBCG Catalog.pdf"
+    "ProcterBCG Catalog.pdf",
+    "Jay Ambe Gifts.pdf"
   ]
 }

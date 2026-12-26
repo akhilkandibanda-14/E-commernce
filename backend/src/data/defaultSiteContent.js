@@ -165,6 +165,9 @@ export const DEFAULT_SITE_CONTENT = {
         { id: "sub-bags-6", name: "Trolly Bag", query: "Trolly Bag", icon: "fa-solid fa-plane-departure" },
         { id: "sub-bags-7", name: "Women Hand Bags", query: "Women Hand Bags", icon: "fa-solid fa-gem" },
         { id: "sub-bags-8", name: "Carry Bags", query: "Carry Bags", icon: "fa-solid fa-box-archive" },
+        { id: "sub-bags-9", name: "Laptop Bags", query: "Laptop Bags", icon: "fa-solid fa-laptop" },
+        { id: "sub-bags-10", name: "Travel Organizers", query: "Travel Organizers", icon: "fa-solid fa-suitcase" },
+        { id: "sub-bags-11", name: "Cross Body Bags", query: "Cross Body Bags", icon: "fa-solid fa-bag-shopping" },
       ],
     },
     {
@@ -187,6 +190,7 @@ export const DEFAULT_SITE_CONTENT = {
         { id: "sub-bottles-4", name: "Glass Bottles", query: "Glass Bottle", icon: "fa-solid fa-wine-bottle" },
         { id: "sub-bottles-5", name: "Bamboo", query: "Bamboo Bottle", icon: "fa-solid fa-tree" },
         { id: "sub-bottles-6", name: "Copper", query: "Copper Bottle", icon: "fa-solid fa-ring" },
+        { id: "sub-bottles-7", name: "Plastic Bottles", query: "Plastic Bottles", icon: "fa-solid fa-bottle-water" },
       ],
     },
     {
@@ -311,6 +315,10 @@ export const DEFAULT_SITE_CONTENT = {
         { id: "sub-tech-2", name: "Smart watches", query: "Smart watch", icon: "fa-solid fa-stopwatch" },
         { id: "sub-tech-3", name: "Headphone/Headset", query: "Headphone Headset", icon: "fa-solid fa-headphones" },
         { id: "sub-tech-4", name: "Power Banks", query: "Power Bank", icon: "fa-solid fa-battery-full" },
+        { id: "sub-tech-5", name: "Chargers & Cables", query: "Chargers & Cables", icon: "fa-solid fa-plug" },
+        { id: "sub-tech-6", name: "Cleaning Kits", query: "Cleaning Kits", icon: "fa-solid fa-broom" },
+        { id: "sub-tech-7", name: "Humidifiers", query: "Humidifiers", icon: "fa-solid fa-droplet" },
+        { id: "sub-tech-8", name: "Digital Clocks", query: "Digital Clocks", icon: "fa-regular fa-clock" },
       ],
     },
     {
@@ -353,6 +361,222 @@ export const DEFAULT_SITE_CONTENT = {
         { id: "sub-office-4", name: "Desk Calendars", query: "Desk Calendar", icon: "fa-regular fa-calendar" },
         { id: "sub-office-5", name: "Table Top", query: "Table Top Organizer", icon: "fa-solid fa-table-cells-large" },
       ],
+    },
+    {
+      id: "gift-sets",
+      name: "Gift Sets",
+      icon: "fa-solid fa-gift",
+      badge: "New",
+      description: "Boxed gift sets combining diaries, pens, bottles, keychains, card holders and gadgets.",
+      leadTime: "Logo Branding Available",
+      highlightImg: "/catalog/jay-ambe/ja-124.webp",
+      brandingPromo: {
+        title: "Gift Sets with Your Company Logo",
+        text: "Share your logo and quantity and our team will confirm branding options and pricing.",
+        buttonText: "Get Bulk Quotation"
+      },
+      subcategories: [
+        {
+          id: "sub-gift-sets-1",
+          name: "2 in 1 Gift Sets",
+          query: "2 in 1 Gift Sets",
+          icon: "fa-solid fa-gift"
+        },
+        {
+          id: "sub-gift-sets-2",
+          name: "3 in 1 Gift Sets",
+          query: "3 in 1 Gift Sets",
+          icon: "fa-solid fa-gift"
+        },
+        {
+          id: "sub-gift-sets-3",
+          name: "4 in 1 Gift Sets",
+          query: "4 in 1 Gift Sets",
+          icon: "fa-solid fa-gift"
+        },
+        {
+          id: "sub-gift-sets-4",
+          name: "5 in 1 Gift Sets",
+          query: "5 in 1 Gift Sets",
+          icon: "fa-solid fa-gift"
+        },
+        {
+          id: "sub-gift-sets-5",
+          name: "6 in 1 Gift Sets",
+          query: "6 in 1 Gift Sets",
+          icon: "fa-solid fa-gift"
+        },
+        {
+          id: "sub-gift-sets-6",
+          name: "7 in 1 Gift Sets",
+          query: "7 in 1 Gift Sets",
+          icon: "fa-solid fa-gift"
+        },
+        {
+          id: "sub-gift-sets-7",
+          name: "Tech Gift Sets",
+          query: "Tech Gift Sets",
+          icon: "fa-solid fa-microchip"
+        }
+      ]
+    },
+    {
+      id: "business-card-holders",
+      name: "Business Card Holders",
+      icon: "fa-solid fa-address-card",
+      badge: "New",
+      description: "PU leather business card holders with metal plates and edges.",
+      leadTime: "Logo Branding Available",
+      highlightImg: "/catalog/jay-ambe/ja-166.webp",
+      brandingPromo: {
+        title: "Card Holders with Your Company Logo",
+        text: "Share your logo and quantity and our team will confirm branding options and pricing.",
+        buttonText: "Get Bulk Quotation"
+      },
+      subcategories: [
+        {
+          id: "sub-business-card-holders-1",
+          name: "PU Leather",
+          query: "PU Leather",
+          icon: "fa-solid fa-address-card"
+        }
+      ]
+    },
+    {
+      id: "paper-weights",
+      name: "Paper Weights",
+      icon: "fa-solid fa-weight-hanging",
+      badge: "New",
+      description: "Metal paper weights for desks, in bar and round shapes.",
+      leadTime: "Logo Branding Available",
+      highlightImg: "/catalog/jay-ambe/ja-210.webp",
+      brandingPromo: {
+        title: "Paper Weights with Your Company Logo",
+        text: "Share your logo and quantity and our team will confirm branding options and pricing.",
+        buttonText: "Get Bulk Quotation"
+      },
+      subcategories: [
+        {
+          id: "sub-paper-weights-1",
+          name: "Metal",
+          query: "Metal",
+          icon: "fa-solid fa-weight-hanging"
+        }
+      ]
+    },
+    {
+      id: "mobile-stands",
+      name: "Mobile Stands",
+      icon: "fa-solid fa-mobile-screen",
+      badge: "New",
+      description: "Desk mobile stands, rotating and foldable holders, magnetic mounts and pop sockets.",
+      leadTime: "Logo Branding Available",
+      highlightImg: "/catalog/jay-ambe/ja-213.webp",
+      brandingPromo: {
+        title: "Mobile Stands with Your Company Logo",
+        text: "Share your logo and quantity and our team will confirm branding options and pricing.",
+        buttonText: "Get Bulk Quotation"
+      },
+      subcategories: [
+        {
+          id: "sub-mobile-stands-1",
+          name: "Metal",
+          query: "Metal",
+          icon: "fa-solid fa-mobile-screen"
+        },
+        {
+          id: "sub-mobile-stands-2",
+          name: "Stainless Steel",
+          query: "Stainless Steel",
+          icon: "fa-solid fa-shield"
+        },
+        {
+          id: "sub-mobile-stands-3",
+          name: "Wooden",
+          query: "Wooden",
+          icon: "fa-solid fa-tree"
+        },
+        {
+          id: "sub-mobile-stands-4",
+          name: "Plastic",
+          query: "Plastic",
+          icon: "fa-solid fa-cube"
+        },
+        {
+          id: "sub-mobile-stands-5",
+          name: "Magnetic Holders",
+          query: "Magnetic Holders",
+          icon: "fa-solid fa-magnet"
+        },
+        {
+          id: "sub-mobile-stands-6",
+          name: "Pop Sockets",
+          query: "Pop Sockets",
+          icon: "fa-solid fa-circle-dot"
+        }
+      ]
+    },
+    {
+      id: "laptop-stands",
+      name: "Laptop Stands",
+      icon: "fa-solid fa-laptop",
+      badge: "New",
+      description: "Foldable aluminium and metal laptop stands.",
+      leadTime: "Logo Branding Available",
+      highlightImg: "/catalog/jay-ambe/ja-233.webp",
+      brandingPromo: {
+        title: "Laptop Stands with Your Company Logo",
+        text: "Share your logo and quantity and our team will confirm branding options and pricing.",
+        buttonText: "Get Bulk Quotation"
+      },
+      subcategories: [
+        {
+          id: "sub-laptop-stands-1",
+          name: "Aluminium",
+          query: "Aluminium",
+          icon: "fa-solid fa-laptop"
+        },
+        {
+          id: "sub-laptop-stands-2",
+          name: "Metal",
+          query: "Metal",
+          icon: "fa-solid fa-wrench"
+        }
+      ]
+    },
+    {
+      id: "usb-pendrives",
+      name: "USB Pendrives",
+      icon: "fa-brands fa-usb",
+      badge: "New",
+      description: "32GB pendrives in swivel, card, key, pen and wooden styles.",
+      leadTime: "Logo Branding Available",
+      highlightImg: "/catalog/jay-ambe/ja-255.webp",
+      brandingPromo: {
+        title: "Pendrives with Your Company Logo",
+        text: "Share your logo and quantity and our team will confirm branding options and pricing.",
+        buttonText: "Get Bulk Quotation"
+      },
+      subcategories: [
+        {
+          id: "sub-usb-pendrives-1",
+          name: "Metal",
+          query: "Metal",
+          icon: "fa-solid fa-wrench"
+        },
+        {
+          id: "sub-usb-pendrives-2",
+          name: "Plastic",
+          query: "Plastic",
+          icon: "fa-solid fa-cube"
+        },
+        {
+          id: "sub-usb-pendrives-3",
+          name: "Wooden",
+          query: "Wooden",
+          icon: "fa-solid fa-tree"
+        }
+      ]
     },
   ],
   navigation: {

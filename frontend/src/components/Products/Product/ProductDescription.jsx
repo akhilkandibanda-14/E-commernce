@@ -25,9 +25,9 @@ const ProductDescription = ({
       : "";
 
   const [selectedSize, setSelectedSize] = useState(defaultSize);
-  const [selectedColor, setSelectedColor] = useState(
-    details.colors?.[0]?.name || "Default"
-  );
+  // Details load after the first render, so fall back to the first colour until one is picked.
+  const [pickedColor, setSelectedColor] = useState("");
+  const selectedColor = pickedColor || details.colors?.[0]?.name || "Default";
   const [selectedBranding, setSelectedBranding] = useState("uv");
   const [customLogoText, setCustomLogoText] = useState("");
   const [isQuoteModalOpen, setIsQuoteModalOpen] = useState(false);
@@ -51,8 +51,10 @@ const ProductDescription = ({
 
   const numPrice = Number(details.price) || 0;
   const originalPrice = details.originalPrice ? Number(details.originalPrice) : null;
-  const ratingValue = details.rating?.rate || 4.9;
-  const ratingCount = details.rating?.count || 320;
+  // Only show ratings the catalogue actually has; never invent a score.
+  const ratingValue = Number(details.rating?.rate) || 0;
+  const ratingCount = Number(details.rating?.count) || 0;
+  const gstRate = parseInt(details.specs?.GST, 10) || 18;
 
   // Selected branding extra cost
   const brandingExtra =
@@ -82,11 +84,16 @@ const ProductDescription = ({
         <h1 className="title--lg">{details.title}</h1>
 
         <div className="rating-flex-detail">
-          <StarRating rating={ratingValue} />
-          <span className="text--sm text--gray">
-            <strong>{ratingValue}</strong> ({ratingCount} reviews)
-          </span>
-          <span className="rating-verified-dot">•</span>
+          {ratingValue > 0 && (
+            <>
+              <StarRating rating={ratingValue} />
+              <span className="text--sm text--gray">
+                <strong>{ratingValue}</strong>
+                {ratingCount > 0 && ` (${ratingCount} reviews)`}
+              </span>
+              <span className="rating-verified-dot">•</span>
+            </>
+          )}
           <span className="text--sm text-green text--bold">In Stock & Ready for Dispatch</span>
         </div>
 
@@ -124,7 +131,7 @@ const ProductDescription = ({
               <i className="fa-solid fa-box-open"></i>
               <div>
                 <strong>MOQ</strong>
-                <span>{details.moq || 100} units</span>
+                <span>{details.moq ? `${details.moq} units` : "On request"}</span>
               </div>
             </div>
             <div className="spec-strip-item">
@@ -134,18 +141,20 @@ const ProductDescription = ({
                 <span>{details.deliveryDays || "7–10 Days"}</span>
               </div>
             </div>
-            <div className="spec-strip-item">
-              <i className="fa-solid fa-mug-hot"></i>
-              <div>
-                <strong>Capacity</strong>
-                <span>{details.specs?.Capacity || "380 ml"}</span>
+            {details.specs?.Capacity && (
+              <div className="spec-strip-item">
+                <i className="fa-solid fa-mug-hot"></i>
+                <div>
+                  <strong>Capacity</strong>
+                  <span>{details.specs.Capacity}</span>
+                </div>
               </div>
-            </div>
+            )}
             <div className="spec-strip-item">
               <i className="fa-solid fa-receipt"></i>
               <div>
                 <strong>GST Tax</strong>
-                <span>18% B2B Credit</span>
+                <span>{gstRate}% B2B Credit</span>
               </div>
             </div>
           </div>
@@ -321,7 +330,7 @@ const ProductDescription = ({
       <div className="corporate-trust-strip">
         <div className="trust-item">
           <i className="fa-solid fa-file-circle-check text-green"></i>
-          <span>18% GST B2B Invoice</span>
+          <span>{gstRate}% GST B2B Invoice</span>
         </div>
         <div className="trust-item">
           <i className="fa-solid fa-truck-plane text-blue"></i>

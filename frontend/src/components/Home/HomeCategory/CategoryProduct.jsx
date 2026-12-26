@@ -38,7 +38,7 @@ const CategoryProduct = ({
   const reviewCount = Number(rating?.count || 0);
   const isWishlisted = isInWishlist(id);
   const productUrl = `/products/${encodeURIComponent(category || "casual")}/${id}`;
-  const hasMarkdown = originalPrice && Number(originalPrice) > numPrice;
+  const hasMarkdown = Number(originalPrice) > numPrice;
   const minOrder = Number(moq) > 1 ? Number(moq) : 0;
 
   // Available sizes or defaults

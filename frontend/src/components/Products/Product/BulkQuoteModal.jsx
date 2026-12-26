@@ -41,7 +41,7 @@ const BulkQuoteModal = ({ isOpen, onClose, product, selectedColor, selectedBrand
 
   const calculateEstimate = () => {
     const qty = parseInt(formData.quantity, 10) || product?.moq || 100;
-    let unitPrice = product?.price || 338;
+    let unitPrice = Number(product?.price) || 0;
 
     if (product?.tierPricing && product.tierPricing.length > 0) {
       const matchedTier = product.tierPricing.find(
@@ -60,12 +60,17 @@ const BulkQuoteModal = ({ isOpen, onClose, product, selectedColor, selectedBrand
         ? 35
         : 0;
 
+    // Items listed at 0 have no price yet, so there is nothing to estimate from.
+    const isPriced = unitPrice > 0;
+    const gstRate = parseInt(product?.specs?.GST, 10) || 18;
     const totalPerUnit = unitPrice + brandingCost;
     const subtotal = totalPerUnit * qty;
-    const gst = subtotal * 0.18;
+    const gst = subtotal * (gstRate / 100);
     const total = subtotal + gst;
 
     return {
+      isPriced,
+      gstRate,
       qty,
       unitPrice,
       brandingCost,
@@ -110,7 +115,7 @@ const BulkQuoteModal = ({ isOpen, onClose, product, selectedColor, selectedBrand
           pincode: formData.pincode,
           customText: formData.customText,
           notes: formData.notes,
-          estimatedTotal: estimate.total,
+          estimatedTotal: estimate.isPriced ? estimate.total : null,
         }),
       });
 
@@ -168,8 +173,14 @@ const BulkQuoteModal = ({ isOpen, onClose, product, selectedColor, selectedBrand
               Reference ID: <strong>{submittedQuote.quoteId}</strong>
             </div>
             <p className="text--gray quote-success-msg">
-              Thank you, <strong>{submittedQuote.companyName}</strong>. We have generated your preliminary quote of{" "}
-              <strong>₹{submittedQuote.estimate.total.toLocaleString("en-IN", { maximumFractionDigits: 0 })}</strong>{" "}
+              Thank you, <strong>{submittedQuote.companyName}</strong>. {submittedQuote.estimate.isPriced ? (
+                <>
+                  We have generated your preliminary quote of{" "}
+                  <strong>₹{submittedQuote.estimate.total.toLocaleString("en-IN", { maximumFractionDigits: 0 })}</strong>
+                </>
+              ) : (
+                "We will confirm the price"
+              )}{" "}
               for <strong>{submittedQuote.estimate.qty} units</strong> of {product.title}.
             </p>
             <div className="quote-perks-box">
@@ -209,7 +220,7 @@ const BulkQuoteModal = ({ isOpen, onClose, product, selectedColor, selectedBrand
                 <p className="quote-mini-title">{product.title}</p>
                 <div className="quote-mini-tags">
                   <span className="mini-tag">Color: {selectedColor || "Matte Black"}</span>
-                  <span className="mini-tag">MOQ: {product.moq || 100} pcs</span>
+                  {product.moq && <span className="mini-tag">MOQ: {product.moq} pcs</span>}
                   <span className="mini-tag">Delivery: {product.deliveryDays || "7–10 Days"}</span>
                 </div>
               </div>
@@ -292,7 +303,7 @@ const BulkQuoteModal = ({ isOpen, onClose, product, selectedColor, selectedBrand
                   className="form-input"
                 />
                 <span className="form-hint">
-                  MOQ is 100 pcs. Sample orders (1-24 pcs) can be placed via direct cart checkout.
+                  {product.moq ? `MOQ is ${product.moq} pcs. ` : ""}Sample orders (1-24 pcs) can be placed via direct cart checkout.
                 </span>
               </div>
 
@@ -326,7 +337,7 @@ const BulkQuoteModal = ({ isOpen, onClose, product, selectedColor, selectedBrand
               </div>
 
               <div className="form-group">
-                <label className="form-label" htmlFor="quote-customText">Company GSTIN (For 18% Tax Credit)</label>
+                <label className="form-label" htmlFor="quote-customText">Company GSTIN (For {estimate.gstRate}% Tax Credit)</label>
                 <input id="quote-customText"
                   type="text"
                   name="customText"
@@ -350,6 +361,7 @@ const BulkQuoteModal = ({ isOpen, onClose, product, selectedColor, selectedBrand
               </div>
 
               {/* Estimate Summary Box */}
+              {estimate.isPriced ? (
               <div className="full-width quote-live-estimate">
                 <div className="estimate-row">
                   <span>Unit Base Price ({estimate.qty} units tier):</span>
@@ -366,7 +378,7 @@ const BulkQuoteModal = ({ isOpen, onClose, product, selectedColor, selectedBrand
                   <span>₹{estimate.subtotal.toLocaleString("en-IN", { maximumFractionDigits: 0 })}</span>
                 </div>
                 <div className="estimate-row">
-                  <span>GST (18% Input Tax Credit):</span>
+                  <span>GST ({estimate.gstRate}% Input Tax Credit):</span>
                   <span>₹{estimate.gst.toLocaleString("en-IN", { maximumFractionDigits: 0 })}</span>
                 </div>
                 <div className="estimate-row estimate-total">
@@ -374,6 +386,14 @@ const BulkQuoteModal = ({ isOpen, onClose, product, selectedColor, selectedBrand
                   <span className="total-val">₹{estimate.total.toLocaleString("en-IN", { maximumFractionDigits: 0 })}</span>
                 </div>
               </div>
+              ) : (
+              <div className="full-width quote-live-estimate">
+                <div className="estimate-row">
+                  <span>Price:</span>
+                  <strong>Our team will confirm it in your quotation</strong>
+                </div>
+              </div>
+              )}
 
               <div className="full-width modal-actions">
                 <button

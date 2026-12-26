@@ -6,6 +6,7 @@ import PaginationButtons from "./PaginationButtons";
 import Path from "./Path";
 import { capitalize } from "../Helpers/Helpers";
 import { fetchProductsSafe, getAllProducts, searchProducts } from "../../data/products";
+import { fetchAllProducts } from "../../utils/fetchAllProducts";
 import { STANDARDIZED_SIZES, normalizeSize } from "./SizeSelector";
 
 const PRODUCTS_NUMBER = 9;
@@ -72,26 +73,15 @@ const Products = () => {
     setLoading(true);
     let isCancelled = false;
 
-    const queryParts = [];
-    if (searchQuery) queryParts.push(`search=${encodeURIComponent(searchQuery)}`);
-    if (categoryQuery && categoryQuery !== "all") queryParts.push(`category=${encodeURIComponent(categoryQuery)}`);
-    if (subcategoryQuery && subcategoryQuery !== "all") queryParts.push(`subcategory=${encodeURIComponent(subcategoryQuery)}`);
-    if (styleQuery && styleQuery !== "all") queryParts.push(`style=${encodeURIComponent(styleQuery)}`);
-    const qs = queryParts.length > 0 ? `?${queryParts.join("&")}` : "";
+    const query = {};
+    if (searchQuery) query.search = searchQuery;
+    if (categoryQuery && categoryQuery !== "all") query.category = categoryQuery;
+    if (subcategoryQuery && subcategoryQuery !== "all") query.subcategory = subcategoryQuery;
+    if (styleQuery && styleQuery !== "all") query.style = styleQuery;
 
-    fetch(`/api/products${qs}`)
-      .then((res) => {
-        if (!res.ok) throw new Error("Catalog API error");
-        return res.json();
-      })
-      .then((data) => {
-        if (!isCancelled) {
-          if (data && data.success && Array.isArray(data.products)) {
-            setProducts(data.products);
-          } else {
-            setProducts(getAllProducts());
-          }
-        }
+    fetchAllProducts(query)
+      .then((items) => {
+        if (!isCancelled) setProducts(items);
       })
       .catch(() => {
         if (!isCancelled) {
@@ -204,12 +194,14 @@ const Products = () => {
     // Apply category & subcategory filters locally as safety net
     if (categoryQuery && categoryQuery !== "all") {
       const cat = categoryQuery.toLowerCase();
+      // Gift sets name their contents ("Diary, Pen & Bottle"), so they only belong to their own category.
+      const titleCounts = (p) => p.category?.toLowerCase() !== "gift sets";
       result = result.filter(
         (p) =>
           p.category?.toLowerCase() === cat ||
           p.style?.toLowerCase() === cat ||
-          (cat === "bottles" && (p.category?.toLowerCase().includes("bottle") || p.title?.toLowerCase().includes("bottle"))) ||
-          (cat === "mugs" && (p.category?.toLowerCase().includes("mug") || p.title?.toLowerCase().includes("mug")))
+          (cat === "bottles" && (p.category?.toLowerCase().includes("bottle") || (titleCounts(p) && p.title?.toLowerCase().includes("bottle")))) ||
+          (cat === "mugs" && (p.category?.toLowerCase().includes("mug") || (titleCounts(p) && p.title?.toLowerCase().includes("mug"))))
       );
     }
 
