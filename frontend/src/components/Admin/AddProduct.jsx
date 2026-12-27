@@ -2,6 +2,7 @@ import { getAdminApiUrl } from "../../utils/apiConfig";
 import { useState, useRef, useMemo, useEffect } from "react";
 import { Link, useParams } from "react-router-dom";
 import { useAuth } from "../../context/AuthContext";
+import { imageToUploadDataUrl } from "../../utils/imageUpload";
 import { useSiteContent } from "../../context/SiteContentContext";
 import { GIFTING_CATEGORIES as FALLBACK_CATEGORIES } from "../../data/navigationData";
 import AdminHeader from "./AdminHeader";
@@ -256,44 +257,35 @@ const AddProduct = () => {
     setImageFileName(file.name);
     setImageFileSize(`${(file.size / 1024).toFixed(0)} KB`);
 
-    // Immediate local preview via DataURL so UI updates with zero delay
-    const reader = new FileReader();
-    reader.onload = async (e) => {
-      const dataUrl = e.target.result;
-      setImage(dataUrl);
+    const previousImage = image;
+    try {
+      const dataUrl = await imageToUploadDataUrl(file);
+      setImage(dataUrl); // Show it right away, while it uploads
 
-      try {
-        const res = await fetch(getAdminApiUrl("/api/upload"), {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            Authorization: `Bearer ${token}`,
-          },
-          body: JSON.stringify({
-            image: dataUrl,
-            fileName: file.name,
-          }),
-        });
-
-        const data = await res.json();
-        if (res.ok && data.success && data.url) {
-          setImage(data.url);
-        } else {
-          console.warn("Server upload warning, retaining local preview:", data.message);
-        }
-      } catch (err) {
-        console.warn("Image upload network error, retaining local preview:", err.message);
-      } finally {
-        setUploadingImage(false);
+      const res = await fetch(getAdminApiUrl("/api/upload"), {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${token}`,
+        },
+        body: JSON.stringify({ image: dataUrl, fileName: file.name }),
+      }).catch(() => {
+        throw new Error("Couldn't reach the server to upload. Check your connection and try again.");
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || !data.success || !data.url) {
+        throw new Error(data.message || "Upload failed. Try again, or enter an image URL instead.");
       }
-    };
-
-    reader.onerror = () => {
-      setUploadError("Failed to read the selected image file.");
+      setImage(data.url);
+    } catch (err) {
+      // Not uploaded, so don't leave a preview that looks saved.
+      setImage(previousImage);
+      setImageFileName("");
+      setImageFileSize("");
+      setUploadError(err.message);
+    } finally {
       setUploadingImage(false);
-    };
-
-    reader.readAsDataURL(file);
+    }
   };
 
   const handleDragOver = (e) => {

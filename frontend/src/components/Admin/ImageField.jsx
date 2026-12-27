@@ -1,6 +1,7 @@
 import { useId, useRef, useState } from "react";
 import { getAdminApiUrl } from "../../utils/apiConfig";
 import { useAuth } from "../../context/AuthContext";
+import { imageToUploadDataUrl } from "../../utils/imageUpload";
 
 const MAX_BYTES = 15 * 1024 * 1024;
 
@@ -15,7 +16,7 @@ const ImageField = ({ label, value, onChange, hint }) => {
   const [uploading, setUploading] = useState(false);
   const [error, setError] = useState("");
 
-  const upload = (file) => {
+  const upload = async (file) => {
     if (!file) return;
     if (!file.type.startsWith("image/")) {
       setError("Choose an image file (PNG, JPG, WEBP, GIF or SVG).");
@@ -27,32 +28,26 @@ const ImageField = ({ label, value, onChange, hint }) => {
     }
     setError("");
     setUploading(true);
-    const reader = new FileReader();
-    reader.onload = async (e) => {
-      try {
-        const res = await fetch(getAdminApiUrl("/api/upload"), {
-          method: "POST",
-          headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
-          body: JSON.stringify({ image: e.target.result, fileName: file.name }),
-        });
-        const data = await res.json().catch(() => ({}));
-        if (res.ok && data.success && data.url) {
-          onChange(data.url);
-        } else {
-          setError(data.message || "Upload failed. Try again, or paste an image URL instead.");
-        }
-      } catch {
-        setError("Couldn't reach the server to upload. Check your connection and try again.");
-      } finally {
-        setUploading(false);
-        if (fileRef.current) fileRef.current.value = "";
+    try {
+      const image = await imageToUploadDataUrl(file);
+      const res = await fetch(getAdminApiUrl("/api/upload"), {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
+        body: JSON.stringify({ image, fileName: file.name }),
+      }).catch(() => {
+        throw new Error("Couldn't reach the server to upload. Check your connection and try again.");
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || !data.success || !data.url) {
+        throw new Error(data.message || "Upload failed. Try again, or paste an image URL instead.");
       }
-    };
-    reader.onerror = () => {
-      setError("Couldn't read that file.");
+      onChange(data.url);
+    } catch (err) {
+      setError(err.message);
+    } finally {
       setUploading(false);
-    };
-    reader.readAsDataURL(file);
+      if (fileRef.current) fileRef.current.value = "";
+    }
   };
 
   return (
