@@ -101,7 +101,7 @@ test.describe("Navigation and routing", () => {
   });
 });
 
-test.describe("Search, sort, filter, pagination", () => {
+test.describe("Search, sort, filter, batch loading", () => {
   test("search suggests, submits to results, and clears", async ({ page }) => {
     await page.goto("/");
     const box = page.getByRole("combobox", { name: "Search gifts" });
@@ -129,16 +129,44 @@ test.describe("Search, sort, filter, pagination", () => {
     expect(prices).toEqual([...prices].sort((a, b) => a - b));
   });
 
-  test("pagination moves to the next page and back", async ({ page }) => {
+  test("more products load while scrolling, then with the button", async ({ page }) => {
     await gotoProducts(page);
-    // Compare product links, not titles: the catalogue contains repeated titles.
-    const firstHref = await page.locator(".product-title-link").first().getAttribute("href");
-    const next = page.locator(".change-page").last();
-    await next.click();
-    await expect(page.locator(".page-number-active")).toHaveText("2");
-    await expect(page.locator(".product-title-link").first()).not.toHaveAttribute("href", firstHref);
-    await page.locator(".change-page").first().click();
-    await expect(page.locator(".page-number-active")).toHaveText("1");
+    const cards = page.locator(".product-card-luxury");
+    await expect(cards).toHaveCount(24);
+    const more = page.getByRole("button", { name: "Show more products" });
+    await expect(async () => {
+      await page.locator(".load-more").scrollIntoViewIfNeeded();
+      await expect(more).toBeVisible({ timeout: 300 });
+    }).toPass();
+    await expect(cards).toHaveCount(96);
+    // The pause leaves the footer reachable.
+    await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+    await page.waitForTimeout(500);
+    await expect(cards).toHaveCount(96);
+    await more.click();
+    await expect.poll(() => cards.count()).toBeGreaterThan(96);
+  });
+
+  test("going back from a product returns to the same place in the list", async ({ page }) => {
+    await gotoProducts(page);
+    await page.locator(".dropdown-sort-container > .btn-dropdown-sort").click();
+    await page.getByRole("button", { name: "Highest Price" }).click();
+    const links = page.locator(".product-title-link");
+    await expect(async () => {
+      await page.locator(".load-more").scrollIntoViewIfNeeded();
+      expect(await links.count()).toBeGreaterThanOrEqual(72);
+    }).toPass();
+    const link = links.nth(60);
+    await link.scrollIntoViewIfNeeded();
+    const href = await link.getAttribute("href");
+    const before = await page.evaluate(() => window.scrollY);
+    await link.click();
+    await expect(page).toHaveURL(new RegExp(`${href.split("/").pop()}$`));
+    await page.goBack();
+    await expect(links.nth(60)).toHaveAttribute("href", href);
+    await expect(links.nth(60)).toBeInViewport();
+    expect(Math.abs((await page.evaluate(() => window.scrollY)) - before)).toBeLessThan(50);
+    await expect(page.locator(".dropdown-sort-container > .btn-dropdown-sort")).toContainText("Highest Price");
   });
 
   test("category filter narrows results and an impossible search shows the empty state", async ({ page }) => {

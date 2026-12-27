@@ -1,35 +1,57 @@
-import { useEffect, useState, useMemo } from "react";
-import { useParams, useSearchParams } from "react-router-dom";
+import { useEffect, useRef, useState, useMemo } from "react";
+import { useLocation, useParams, useSearchParams } from "react-router-dom";
 import CategoryProduct from "../Home/HomeCategory/CategoryProduct";
 import FiltersSidebar from "./FiltersSidebar";
-import PaginationButtons from "./PaginationButtons";
+import LoadMoreProducts from "./LoadMoreProducts";
 import Path from "./Path";
 import { capitalize } from "../Helpers/Helpers";
 import { fetchProductsSafe, getAllProducts, searchProducts } from "../../data/products";
 import { fetchAllProducts } from "../../utils/fetchAllProducts";
 import { STANDARDIZED_SIZES, normalizeSize } from "./SizeSelector";
 
-const PRODUCTS_NUMBER = 9;
+const BATCH_SIZE = 24;
+
+// Kept until the page is reloaded, so going back from a product returns to the same place:
+// the lists already downloaded, and how far each visit to this page had scrolled and filtered.
+const loadedLists = new Map();
+const savedViews = new Map();
 
 const Products = () => {
-  const [products, setProducts] = useState(() => getAllProducts());
-  const [loading, setLoading] = useState(false);
-  const [price, setPrice] = useState({ min: 0, max: 2000 });
-  const [appliedPrice, setAppliedPrice] = useState({ min: 0, max: 2000 });
-  const [size, setSize] = useState([]);
-  const [appliedSize, setAppliedSize] = useState([]);
-  const [selectedStyle, setSelectedStyle] = useState("");
-  const [sortOption, setSortOption] = useState("default");
-  const [isSortOpen, setIsSortOpen] = useState(false);
-  const [isFilterOpen, setIsFilterOpen] = useState(false);
-  const [activePage, setActivePage] = useState(1);
-
+  const location = useLocation();
   const params = useParams();
   const [searchParams, setSearchParams] = useSearchParams();
   const searchQuery = searchParams.get("search") || "";
   const categoryQuery = searchParams.get("category") || params.category || "";
   const subcategoryQuery = searchParams.get("subcategory") || "";
   const styleQuery = searchParams.get("style") || "";
+  const listKey = JSON.stringify([searchQuery, categoryQuery, subcategoryQuery, styleQuery]);
+
+  const [savedView] = useState(() => savedViews.get(location.key));
+  const [products, setProducts] = useState(() => loadedLists.get(listKey) || getAllProducts());
+  const [loading, setLoading] = useState(false);
+  const [price, setPrice] = useState(savedView?.appliedPrice || { min: 0, max: 2000 });
+  const [appliedPrice, setAppliedPrice] = useState(savedView?.appliedPrice || { min: 0, max: 2000 });
+  const [size, setSize] = useState(savedView?.appliedSize || []);
+  const [appliedSize, setAppliedSize] = useState(savedView?.appliedSize || []);
+  const [selectedStyle, setSelectedStyle] = useState(savedView?.selectedStyle || "");
+  const [sortOption, setSortOption] = useState(savedView?.sortOption || "default");
+  const [isSortOpen, setIsSortOpen] = useState(false);
+  const [isFilterOpen, setIsFilterOpen] = useState(false);
+  const [visibleCount, setVisibleCount] = useState(savedView?.visibleCount || BATCH_SIZE);
+  const showFirstBatch = () => setVisibleCount(BATCH_SIZE);
+
+  // Another category or search opened on this page. Done while rendering, so the list already
+  // has its full height when the browser puts the scroll position back.
+  const [visitKey, setVisitKey] = useState(location.key);
+  if (visitKey !== location.key) {
+    setVisitKey(location.key);
+    setVisibleCount(savedViews.get(location.key)?.visibleCount || BATCH_SIZE);
+    if (loadedLists.has(listKey)) setProducts(loadedLists.get(listKey));
+  }
+
+  useEffect(() => {
+    savedViews.set(location.key, { visibleCount, appliedPrice, appliedSize, selectedStyle, sortOption });
+  }, [location.key, visibleCount, appliedPrice, appliedSize, selectedStyle, sortOption]);
 
   // Dynamic catalog max price safely derived from active catalog (baseline: 2000)
   const catalogMaxPrice = useMemo(() => {
@@ -50,7 +72,11 @@ const Products = () => {
   }, [products]);
 
   // Adjust default max if catalog dynamically requires a higher range
+  // (not for a price range the customer chose before opening a product and coming back)
+  const adjustedForMaxRef = useRef(savedView ? catalogMaxPrice : null);
   useEffect(() => {
+    if (adjustedForMaxRef.current === catalogMaxPrice) return;
+    adjustedForMaxRef.current = catalogMaxPrice;
     setPrice((prev) => ({
       min: prev.min,
       max: prev.max === 2000 || prev.max === 500 ? catalogMaxPrice : Math.max(prev.max, catalogMaxPrice),
@@ -70,7 +96,8 @@ const Products = () => {
 
   // Load products when category, subcategory, search, or style changes
   useEffect(() => {
-    setLoading(true);
+    // A list seen before shows at once and is refreshed quietly.
+    setLoading(!loadedLists.has(listKey));
     let isCancelled = false;
 
     const query = {};
@@ -81,10 +108,12 @@ const Products = () => {
 
     fetchAllProducts(query)
       .then((items) => {
+        loadedLists.set(listKey, items);
         if (!isCancelled) setProducts(items);
       })
       .catch(() => {
-        if (!isCancelled) {
+        // Offline: keep a list that was already loaded.
+        if (!isCancelled && !loadedLists.has(listKey)) {
           if (searchQuery) {
             setProducts(searchProducts(searchQuery));
           } else {
@@ -105,12 +134,10 @@ const Products = () => {
         }
       });
 
-    setActivePage(1);
-
     return () => {
       isCancelled = true;
     };
-  }, [categoryQuery, subcategoryQuery, searchQuery, styleQuery]);
+  }, [listKey, categoryQuery, subcategoryQuery, searchQuery, styleQuery]);
 
   // Prevent scroll when filter drawer is open on mobile
   useEffect(() => {
@@ -147,7 +174,7 @@ const Products = () => {
   const handleFilterClick = () => {
     setAppliedPrice(price);
     setAppliedSize(size);
-    setActivePage(1);
+    showFirstBatch();
   };
 
   const clearAllFilters = () => {
@@ -159,7 +186,7 @@ const Products = () => {
     if (searchQuery || styleQuery) {
       setSearchParams({});
     }
-    setActivePage(1);
+    showFirstBatch();
   };
 
   // Filter predicate
@@ -229,12 +256,11 @@ const Products = () => {
     return result;
   }, [products, appliedPrice, appliedSize, selectedStyle, sortOption, catalogMaxPrice, categoryQuery, subcategoryQuery]);
 
-  // Paginated slice
-  const paginatedProducts = useMemo(() => {
-    const startIndex = (activePage - 1) * PRODUCTS_NUMBER;
-    const endIndex = startIndex + PRODUCTS_NUMBER;
-    return filteredProducts.slice(startIndex, endIndex);
-  }, [filteredProducts, activePage]);
+  // The batches loaded so far
+  const visibleProducts = useMemo(
+    () => filteredProducts.slice(0, visibleCount),
+    [filteredProducts, visibleCount]
+  );
 
   // Title generation
   const pageTitle = useMemo(() => {
@@ -288,7 +314,7 @@ const Products = () => {
           selectedStyle={selectedStyle}
           setSelectedStyle={(style) => {
             setSelectedStyle(style);
-            setActivePage(1);
+            showFirstBatch();
           }}
           clearAllFilters={clearAllFilters}
           catalogMaxPrice={catalogMaxPrice}
@@ -358,13 +384,7 @@ const Products = () => {
                 />
               </button>
               <p className="text--sm text--gray products-number">
-                Showing{" "}
-                {filteredProducts.length === 0
-                  ? 0
-                  : (activePage - 1) * PRODUCTS_NUMBER + 1}
-                -
-                {Math.min(activePage * PRODUCTS_NUMBER, filteredProducts.length)}{" "}
-                of {filteredProducts.length} products
+                Showing {visibleProducts.length} of {filteredProducts.length} products
               </p>
               <div
                 className="dropdown-sort-container"
@@ -396,6 +416,7 @@ const Products = () => {
                         className="btn-dropdown-sort"
                         onClick={() => {
                           setSortOption("default");
+                          showFirstBatch();
                           setIsSortOpen(false);
                         }}
                       >
@@ -407,6 +428,7 @@ const Products = () => {
                         className="btn-dropdown-sort"
                         onClick={() => {
                           setSortOption("newest");
+                          showFirstBatch();
                           setIsSortOpen(false);
                         }}
                       >
@@ -418,6 +440,7 @@ const Products = () => {
                         className="btn-dropdown-sort"
                         onClick={() => {
                           setSortOption("price-low");
+                          showFirstBatch();
                           setIsSortOpen(false);
                         }}
                       >
@@ -429,6 +452,7 @@ const Products = () => {
                         className="btn-dropdown-sort"
                         onClick={() => {
                           setSortOption("price-high");
+                          showFirstBatch();
                           setIsSortOpen(false);
                         }}
                       >
@@ -440,6 +464,7 @@ const Products = () => {
                         className="btn-dropdown-sort"
                         onClick={() => {
                           setSortOption("rating");
+                          showFirstBatch();
                           setIsSortOpen(false);
                         }}
                       >
@@ -456,10 +481,11 @@ const Products = () => {
             <div className="products-loading">
               <p>Loading curated products...</p>
             </div>
-          ) : paginatedProducts.length > 0 ? (
+          ) : visibleProducts.length > 0 ? (
             <div className="products-list">
-              {paginatedProducts.map((product) => (
-                <CategoryProduct key={product.id} {...product} />
+              {/* Two products share an id, so the position is part of the key. */}
+              {visibleProducts.map((product, index) => (
+                <CategoryProduct key={`${product.id}-${index}`} {...product} />
               ))}
             </div>
           ) : (
@@ -477,13 +503,12 @@ const Products = () => {
             </div>
           )}
 
-          {filteredProducts.length > PRODUCTS_NUMBER && (
-            <PaginationButtons
-              activePage={activePage}
-              setActivePage={setActivePage}
-              products={filteredProducts}
-              PRODUCTS_NUMBER={PRODUCTS_NUMBER}
-              productsFilterFn={() => true}
+          {!loading && (
+            <LoadMoreProducts
+              shown={visibleProducts.length}
+              total={filteredProducts.length}
+              batchSize={BATCH_SIZE}
+              onLoadMore={() => setVisibleCount((count) => count + BATCH_SIZE)}
             />
           )}
         </div>
