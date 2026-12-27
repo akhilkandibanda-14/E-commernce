@@ -42,6 +42,19 @@ const readSavedSession = () => {
   }
 };
 
+// Only the tab where someone signs in or out saves the login; other tabs just read it. If every
+// tab saved its own copy, an older tab could wipe a sign-in made a moment ago in another one.
+const saveSession = (user, token) => {
+  const userJson = JSON.stringify(user);
+  if (localStorage.getItem(STORAGE_KEY_TOKEN) !== token) localStorage.setItem(STORAGE_KEY_TOKEN, token);
+  if (localStorage.getItem(STORAGE_KEY_USER) !== userJson) localStorage.setItem(STORAGE_KEY_USER, userJson);
+};
+
+const clearSavedSession = () => {
+  localStorage.removeItem(STORAGE_KEY_USER);
+  localStorage.removeItem(STORAGE_KEY_TOKEN);
+};
+
 export const AuthProvider = ({ children, clerkEnabled = false }) => {
   const [user, setUser] = useState(() => {
     try {
@@ -61,23 +74,14 @@ export const AuthProvider = ({ children, clerkEnabled = false }) => {
   const [authModalTab, setAuthModalTab] = useState("user"); // 'user' | 'admin' | 'register'
   const [loading, setLoading] = useState(false);
 
-  // Synchronize state with localStorage (for non-Clerk or cached sessions)
-  useEffect(() => {
-    if (user && token) {
-      localStorage.setItem(STORAGE_KEY_USER, JSON.stringify(user));
-      localStorage.setItem(STORAGE_KEY_TOKEN, token);
-    } else {
-      localStorage.removeItem(STORAGE_KEY_USER);
-      localStorage.removeItem(STORAGE_KEY_TOKEN);
-    }
-  }, [user, token]);
-
   // The saved login is shared by every tab. Follow sign-ins and sign-outs made in another tab,
   // otherwise a shop tab keeps its old customer and later overwrites a newer admin login.
   useEffect(() => {
     const onStorage = (event) => {
       if (event.key && event.key !== STORAGE_KEY_USER && event.key !== STORAGE_KEY_TOKEN) return;
       const saved = readSavedSession();
+      // The login is two values. With only one of them present, the other tab is still saving.
+      if (Boolean(saved.user) !== Boolean(saved.token)) return;
       setUser((prev) => (isSameUser(prev, saved.user) ? prev : saved.user));
       setToken(saved.token);
     };
@@ -114,13 +118,13 @@ export const AuthProvider = ({ children, clerkEnabled = false }) => {
           const data = await res.json();
           if (isMounted && stillSameSession && data.success && data.user) {
             setUser(data.user);
+            saveSession(data.user, savedToken);
           }
         } else if (res.status === 401 || res.status === 403) {
           if (isMounted && stillSameSession) {
             setUser(null);
             setToken(null);
-            localStorage.removeItem(STORAGE_KEY_USER);
-            localStorage.removeItem(STORAGE_KEY_TOKEN);
+            clearSavedSession();
           }
         }
       } catch (err) {
@@ -160,9 +164,11 @@ export const AuthProvider = ({ children, clerkEnabled = false }) => {
 
       setUser((prev) => (isSameUser(prev, effectiveUser) ? prev : effectiveUser));
       setToken((prev) => (prev === cToken ? prev : cToken));
+      if (cToken) saveSession(effectiveUser, cToken);
     } else if (!isSignedIn && userRef.current?.isClerk) {
       setUser(null);
       setToken(null);
+      clearSavedSession();
     }
   }, []);
 
@@ -199,6 +205,7 @@ export const AuthProvider = ({ children, clerkEnabled = false }) => {
 
       setUser(data.user);
       setToken(data.token);
+      saveSession(data.user, data.token);
       setIsAuthModalOpen(false);
       if (data.user.role !== "admin") endHiddenClerkSession();
       return { success: true, user: data.user, token: data.token };
@@ -227,6 +234,7 @@ export const AuthProvider = ({ children, clerkEnabled = false }) => {
 
       setUser(data.user);
       setToken(data.token);
+      saveSession(data.user, data.token);
       setIsAuthModalOpen(false);
       if (data.user.role !== "admin") endHiddenClerkSession();
       return { success: true, user: data.user, token: data.token };
@@ -258,8 +266,7 @@ export const AuthProvider = ({ children, clerkEnabled = false }) => {
     }
     setUser(null);
     setToken(null);
-    localStorage.removeItem(STORAGE_KEY_USER);
-    localStorage.removeItem(STORAGE_KEY_TOKEN);
+    clearSavedSession();
   };
 
   const openClerkSignIn = (opts = {}) => {
