@@ -34223,7 +34223,8 @@ export const fetchProductsSafe = async (categoryOrStyle) => {
     const res = await fetch(url);
     if (!res.ok) throw new Error("Network response was not ok");
     const data = await res.json();
-    if (data.products && Array.isArray(data.products) && data.products.length > 0) {
+    // An empty answer is a real one: the built-in list may hold products the admin removed.
+    if (Array.isArray(data.products)) {
       return data.products;
     }
     if (Array.isArray(data) && data.length > 0) {

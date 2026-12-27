@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import StarRating from "../Reviews/StarRating";
 import { useWishlist } from "../../../context/WishlistContext";
 import { formatINR } from "../../../utils/format";
+import { isOutOfStock } from "../../../utils/stock";
 
 const CategoryProduct = ({
   id,
@@ -20,7 +21,9 @@ const CategoryProduct = ({
   sizes,
   isNew,
   moq,
+  inStock,
 }) => {
+  const soldOut = isOutOfStock({ inStock });
   const { isInWishlist, toggleWishlist, addToCart } = useWishlist();
   const [showSizePicker, setShowSizePicker] = useState(false);
 
@@ -79,7 +82,7 @@ const CategoryProduct = ({
 
   return (
     <article
-      className="product-card-luxury"
+      className={`product-card-luxury ${soldOut ? "is-sold-out" : ""}`}
       // The size picker stays open until it is dismissed, so a small pointer slip doesn't lose it.
       onBlur={(e) => {
         if (!e.currentTarget.contains(e.relatedTarget)) setShowSizePicker(false);
@@ -104,8 +107,9 @@ const CategoryProduct = ({
         </Link>
 
         <div className="product-card-badges">
-          {isNew && <span className="product-new-badge">New</span>}
-          {discountPercent > 0 && (
+          {soldOut && <span className="product-stock-badge">Out of stock</span>}
+          {!soldOut && isNew && <span className="product-new-badge">New</span>}
+          {!soldOut && discountPercent > 0 && (
             <span className="product-discount-badge">{discountPercent}% off</span>
           )}
         </div>
@@ -120,7 +124,7 @@ const CategoryProduct = ({
           <i className={isWishlisted ? "fa-solid fa-heart" : "fa-regular fa-heart"} aria-hidden="true"></i>
         </button>
 
-        {showSizePicker ? (
+        {soldOut ? null : showSizePicker ? (
           <div className="product-quick-size-selector" role="group" aria-label={`Choose a size for ${title}`}>
             <div className="size-selector-header">
               <span className="size-selector-title">Choose a size</span>

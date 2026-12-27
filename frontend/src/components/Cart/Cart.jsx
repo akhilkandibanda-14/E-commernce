@@ -5,8 +5,10 @@ import QuantityControls from "../Products/Product/QuantityControls";
 import { capitalize } from "../Helpers/Helpers";
 import { useAuth } from "../../context/AuthContext";
 import { formatINR } from "../../utils/format";
+import { useUnavailableProducts } from "../../utils/stock";
 
 const Cart = ({ cart, decreaseQuantity, increaseQuantity, updateQuantity, removeFromCart, clearCart }) => {
+  const unavailable = useUnavailableProducts(cart.map((item) => item.id));
   const { user, token, isLoggedIn, openAuthModal } = useAuth();
 
   const [promoInput, setPromoInput] = useState("");
@@ -229,6 +231,11 @@ const Cart = ({ cart, decreaseQuantity, increaseQuantity, updateQuantity, remove
                     />
                     <div className="cart-item-details">
                       <h3 className="title--sm">{item.title}</h3>
+                      {unavailable[item.id] && (
+                        <p className="text--marginless text--sm text--bold stock-out-text" role="status">
+                          {unavailable[item.id]}. Remove it to place your order.
+                        </p>
+                      )}
                       <p className="text--marginless text--sm">
                         Size: <span className="text--gray">{capitalize(item.size || "M")}</span>
                       </p>

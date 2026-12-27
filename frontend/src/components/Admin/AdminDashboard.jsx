@@ -5,6 +5,13 @@ import AdminHeader from "./AdminHeader";
 import AdminRoute from "./AdminRoute";
 import { getAdminApiUrl } from "../../utils/apiConfig";
 import { fetchAllProducts } from "../../utils/fetchAllProducts";
+import { isOutOfStock } from "../../utils/stock";
+
+const LOAD_FAILED = "Could not reach the server. Check your connection and try again.";
+
+// Two products share an id, so the SKU says which one is meant.
+const productApiUrl = (p) =>
+  getAdminApiUrl(`/api/products/${p.id}${p.sku ? `?sku=${encodeURIComponent(p.sku)}` : ""}`);
 
 const AdminDashboard = () => {
   const { token } = useAuth();
@@ -13,8 +20,8 @@ const AdminDashboard = () => {
   const [searchTerm, setSearchTerm] = useState("");
   const [selectedCategory, setSelectedCategory] = useState("all");
   const [selectedSubcategory, setSelectedSubcategory] = useState("all");
-  const [deleteId, setDeleteId] = useState(null);
-  const [deleting, setDeleting] = useState(false);
+  const [selectedStock, setSelectedStock] = useState("all");
+  const [busyProduct, setBusyProduct] = useState(null);
   const [actionNotice, setActionNotice] = useState(null);
   const [catalogueReqCount, setCatalogueReqCount] = useState(0);
 
@@ -43,36 +50,46 @@ const AdminDashboard = () => {
     }
   }, [token]);
 
-  const handleDelete = async (id, title) => {
-    if (!window.confirm(`Are you sure you want to permanently delete "${title}"?`)) {
-      return;
-    }
+  const showNotice = (message) => {
+    setActionNotice({ type: "success", message });
+    setTimeout(() => setActionNotice(null), 4000);
+  };
 
+  // Sends one change for one product and returns the server's answer, or null if it failed.
+  const sendChange = async (product, options) => {
+    setBusyProduct(product);
     try {
-      setDeleting(true);
-      const res = await fetch(getAdminApiUrl(`/api/products/${id}`), {
-        method: "DELETE",
-        headers: {
-          Authorization: `Bearer ${token}`,
-        },
+      const res = await fetch(productApiUrl(product), {
+        ...options,
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
       });
-
-      const data = await res.json();
-      if (res.ok && data.success) {
-        setProducts((prev) => prev.filter((p) => p.id !== id));
-        setActionNotice({
-          type: "success",
-          message: `Product "${title}" was successfully deleted from the catalog.`,
-        });
-        setTimeout(() => setActionNotice(null), 4000);
-      } else {
-        alert(data.message || "Failed to delete product");
-      }
-    } catch (err) {
-      alert("Error deleting product: " + err.message);
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && data.success) return data;
+      alert(data.message || "The change could not be saved. Please try again.");
+    } catch {
+      alert(LOAD_FAILED);
     } finally {
-      setDeleting(false);
+      setBusyProduct(null);
     }
+    return null;
+  };
+
+  const handleRemove = async (product) => {
+    const question =
+      `Remove "${product.title}" from the shop?\n\nThis can't be undone. ` +
+      "If it will be available again later, mark it out of stock instead.";
+    if (!window.confirm(question)) return;
+    if (!(await sendChange(product, { method: "DELETE" }))) return;
+    setProducts((prev) => prev.filter((p) => p !== product));
+    showNotice(`"${product.title}" was removed from the shop.`);
+  };
+
+  const handleStockChange = async (product) => {
+    const inStock = isOutOfStock(product);
+    const data = await sendChange(product, { method: "PUT", body: JSON.stringify({ inStock }) });
+    if (!data) return;
+    setProducts((prev) => prev.map((p) => (p === product ? data.product : p)));
+    showNotice(`"${product.title}" is now ${inStock ? "in stock" : "out of stock"}.`);
   };
 
   // Filtered products
@@ -93,7 +110,10 @@ const AdminDashboard = () => {
       selectedSubcategory === "all" ||
       p.subcategory?.toLowerCase() === selectedSubcategory.toLowerCase();
 
-    return matchesSearch && matchesCategory && matchesSubcategory;
+    const matchesStock =
+      selectedStock === "all" || isOutOfStock(p) === (selectedStock === "out");
+
+    return matchesSearch && matchesCategory && matchesSubcategory && matchesStock;
   });
 
   // Unique categories for filter
@@ -256,6 +276,18 @@ const AdminDashboard = () => {
                   </>
                 )}
 
+                <label htmlFor="stock-filter">Stock:</label>
+                <select
+                  id="stock-filter"
+                  value={selectedStock}
+                  onChange={(e) => setSelectedStock(e.target.value)}
+                  className="admin-select-filter"
+                >
+                  <option value="all">All</option>
+                  <option value="in">In stock</option>
+                  <option value="out">Out of stock</option>
+                </select>
+
                 <button
                   type="button"
                   className="btn-refresh-admin"
@@ -284,7 +316,7 @@ const AdminDashboard = () => {
               </div>
             ) : (
               <div className="admin-table-responsive">
-                <table className="admin-table">
+                <table className="admin-table catalog-table">
                   <thead>
                     <tr>
                       <th>Product</th>
@@ -293,6 +325,7 @@ const AdminDashboard = () => {
                       <th>M.R.P. / Discount</th>
                       <th>MOQ / Delivery</th>
                       <th>Rating</th>
+                      <th>Stock</th>
                       <th style={{ textAlign: "right" }}>Actions</th>
                     </tr>
                   </thead>
@@ -300,7 +333,7 @@ const AdminDashboard = () => {
                     {filteredProducts.map((p) => {
                       const discount = p.discountPercent || 0;
                       return (
-                        <tr key={p.id}>
+                        <tr key={`${p.id}-${p.sku}`}>
                           <td>
                             <div className="product-cell-flex">
                               <img
@@ -364,6 +397,24 @@ const AdminDashboard = () => {
                             </span>
                           </td>
 
+                          <td>
+                            <button
+                              type="button"
+                              className={`btn-table-stock ${isOutOfStock(p) ? "is-out" : ""}`}
+                              onClick={() => handleStockChange(p)}
+                              disabled={Boolean(busyProduct)}
+                              aria-label={
+                                isOutOfStock(p)
+                                  ? `${p.title}: out of stock. Mark as in stock`
+                                  : `${p.title}: in stock. Mark as out of stock`
+                              }
+                              title={isOutOfStock(p) ? "Mark as in stock" : "Mark as out of stock"}
+                            >
+                              <i className={`fa-solid ${isOutOfStock(p) ? "fa-toggle-off" : "fa-toggle-on"}`}></i>
+                              {isOutOfStock(p) ? "Out of stock" : "In stock"}
+                            </button>
+                          </td>
+
                           <td style={{ textAlign: "right" }}>
                             <div className="table-action-btns">
                               <Link
@@ -385,11 +436,12 @@ const AdminDashboard = () => {
                               <button
                                 type="button"
                                 className="btn-table-delete"
-                                title="Delete this product"
-                                onClick={() => handleDelete(p.id, p.title)}
-                                disabled={deleting}
+                                title="Remove this product from the shop"
+                                aria-label={`Remove ${p.title}`}
+                                onClick={() => handleRemove(p)}
+                                disabled={Boolean(busyProduct)}
                               >
-                                <i className="fa-solid fa-trash-can"></i>
+                                <i className="fa-solid fa-trash-can"></i> Remove
                               </button>
                             </div>
                           </td>

@@ -1,6 +1,7 @@
 import { useState } from "react";
 import QuantityControls from "./QuantityControls";
 import { useWishlist } from "../../../context/WishlistContext";
+import { isOutOfStock } from "../../../utils/stock";
 
 const AddToCart = ({
   initialQuantity,
@@ -14,6 +15,7 @@ const AddToCart = ({
   const [isAdded, setIsAdded] = useState(false);
   const { isInWishlist, toggleWishlist } = useWishlist();
   const isWishlisted = isInWishlist(item?.id);
+  const soldOut = isOutOfStock(item);
 
   const handleDecrease = () => {
     if (quantity > 1) {
@@ -49,9 +51,12 @@ const AddToCart = ({
         />
         <button
           onClick={handleAddClick}
+          disabled={soldOut}
           className={`btn-luxury btn-primary add-to-cart-cta ${isAdded ? "btn-added-success" : ""}`}
         >
-          {isAdded ? (
+          {soldOut ? (
+            "Out of stock"
+          ) : isAdded ? (
             <>
               <i className="fa-solid fa-check"></i> Added to Bag!
             </>

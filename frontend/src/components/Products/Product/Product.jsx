@@ -21,10 +21,16 @@ const Product = ({ addToCart }) => {
     // 1. Check Backend API first (including newly added admin products)
     fetch(`/api/products/${params.id}`)
       .then((res) => {
-        if (!res.ok) throw new Error("Not found in API");
+        // Removed by the admin: don't fall back to the built-in copy below.
+        if (res.status === 404) {
+          setProductDetails({ notFound: true });
+          return null;
+        }
+        if (!res.ok) throw new Error("Product API error");
         return res.json();
       })
       .then((data) => {
+        if (data === null) return;
         if (data && data.success && data.product) {
           const p = data.product;
           setProductDetails({

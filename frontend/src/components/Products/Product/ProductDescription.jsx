@@ -4,6 +4,7 @@ import StarRating from "../../Home/Reviews/StarRating";
 import AddToCart from "./AddToCart";
 import BulkQuoteModal from "./BulkQuoteModal";
 import { formatINR } from "../../../utils/format";
+import { isOutOfStock } from "../../../utils/stock";
 
 const ProductDescription = ({
   details,
@@ -94,7 +95,11 @@ const ProductDescription = ({
               <span className="rating-verified-dot">•</span>
             </>
           )}
-          <span className="text--sm text-green text--bold">In Stock & Ready for Dispatch</span>
+          {isOutOfStock(details) ? (
+            <span className="text--sm text--bold stock-out-text">Out of stock</span>
+          ) : (
+            <span className="text--sm text-green text--bold">In Stock & Ready for Dispatch</span>
+          )}
         </div>
 
         {/* Pricing Row */}

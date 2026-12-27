@@ -1,6 +1,6 @@
 import express from "express";
 import { authenticateToken } from "../middleware/auth.js";
-import { findCatalogProductById, normalizeSize } from "./products.js";
+import { findCatalogProductById, isOutOfStock, normalizeSize } from "./products.js";
 import { VALID_COUPONS } from "./coupons.js";
 import { orderCreationLimiter } from "../middleware/rateLimiter.js";
 import {
@@ -134,6 +134,14 @@ router.post("/", authenticateToken, orderCreationLimiter, async (req, res) => {
         return res.status(404).json({
           success: false,
           message: `Product #${it.id} was not found in the catalog or is no longer available.`,
+        });
+      }
+
+      if (isOutOfStock(product)) {
+        abortIdempotency();
+        return res.status(409).json({
+          success: false,
+          message: `"${product.title}" is out of stock. Please remove it from your bag to continue.`,
         });
       }
 
@@ -332,6 +340,13 @@ router.post("/enquiry", orderCreationLimiter, async (req, res) => {
         return res.status(404).json({
           success: false,
           message: `Product #${it.id} was not found in the catalog or is no longer available.`,
+        });
+      }
+
+      if (isOutOfStock(product)) {
+        return res.status(409).json({
+          success: false,
+          message: `"${product.title}" is out of stock. Please remove it from your bag to continue.`,
         });
       }
 

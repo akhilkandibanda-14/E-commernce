@@ -866,6 +866,7 @@ p {
   pointer-events: none;
 }
 .product-card-luxury .product-new-badge,
+.product-card-luxury .product-stock-badge,
 .product-card-luxury .product-discount-badge {
   position: static;
   padding: 3px 9px;
@@ -883,6 +884,23 @@ p {
 .product-card-luxury .product-discount-badge {
   background: var(--ribbon);
   color: var(--paper);
+}
+.product-card-luxury .product-stock-badge {
+  background: var(--ink);
+  color: var(--paper);
+}
+.product-card-luxury.is-sold-out .items-line-img {
+  opacity: 0.55;
+}
+.stock-out-text {
+  color: var(--danger);
+}
+.add-to-cart-cta:disabled,
+.wishlist-move-btn:disabled {
+  background: var(--linen);
+  border-color: var(--line);
+  color: var(--ink-soft);
+  cursor: not-allowed;
 }
 .product-card-luxury .product-wishlist-btn {
   position: absolute;

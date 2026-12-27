@@ -111,7 +111,11 @@ export const validateCatalogQueryParams = (req, res, next) => {
 
 // Validate product creation payload (POST /api/products)
 export const validateProductCreatePayload = (req, res, next) => {
-  const { title, price, originalPrice, category, subcategory, style, description, moq } = req.body;
+  const { title, price, originalPrice, category, subcategory, style, description, moq, inStock } = req.body;
+
+  if (inStock !== undefined && typeof inStock !== "boolean") {
+    return res.status(400).json({ success: false, message: "Stock status must be true or false." });
+  }
 
   if (!title || typeof title !== "string" || !title.trim()) {
     return res.status(400).json({
@@ -203,6 +207,10 @@ export const validateProductUpdatePayload = (req, res, next) => {
     });
   }
 
+  if (req.body.inStock !== undefined && typeof req.body.inStock !== "boolean") {
+    return res.status(400).json({ success: false, message: "Stock status must be true or false." });
+  }
+
   const ALLOWED_UPDATE_FIELDS = [
     "title",
     "price",
@@ -225,6 +233,7 @@ export const validateProductUpdatePayload = (req, res, next) => {
     "priceNote",
     "isNew",
     "isBestSeller",
+    "inStock",
   ];
 
   // Disallow updates to protected internal properties

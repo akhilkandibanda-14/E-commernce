@@ -3,39 +3,35 @@ import { Link } from "react-router-dom";
 import CategoryProduct from "./CategoryProduct";
 import { getNewArrivals, getBestSellers, fetchProductsSafe } from "../../../data/products";
 
+// Read from the server, so stock, prices and removed products are up to date.
+const loadFeatured = async (list) => {
+  const res = await fetch(`/api/products/featured/${list}?limit=4`);
+  const data = await res.json();
+  if (!res.ok || !Array.isArray(data.products)) throw new Error("Could not load featured products.");
+  return data.products;
+};
+
 const HomeCategory = ({
   title = "Considered Favourites",
   subtitle = "Discover the pieces customers return to.",
   filterType = "bestSeller", // "bestSeller" | "newArrival"
   category,
 }) => {
-  const [productList, setProductList] = useState(() => {
-    if (filterType === "newArrival" || title.toLowerCase().includes("new")) {
-      return getNewArrivals(4);
-    }
-    return getBestSellers(4);
-  });
+  const showNew = filterType === "newArrival" || title.toLowerCase().includes("new");
+  const [productList, setProductList] = useState(() => (showNew ? getNewArrivals(4) : getBestSellers(4)));
 
   useEffect(() => {
     let isMounted = true;
-    if (category) {
-      fetchProductsSafe(category).then((data) => {
-        if (isMounted && data && data.length > 0) {
-          setProductList(data.slice(0, 4));
-        }
-      });
-    } else {
-      // Prioritize curated corporate & festive gifting catalog
-      if (filterType === "newArrival" || title.toLowerCase().includes("new")) {
-        setProductList(getNewArrivals(4));
-      } else {
-        setProductList(getBestSellers(4));
-      }
-    }
+    const load = async () => {
+      const inCategory = category ? await fetchProductsSafe(category) : [];
+      const list = inCategory?.length > 0 ? inCategory.slice(0, 4) : await loadFeatured(showNew ? "new-arrivals" : "best-sellers");
+      if (isMounted) setProductList(list);
+    };
+    load().catch((err) => console.warn(err.message)); // Offline: keep the built-in picks.
     return () => {
       isMounted = false;
     };
-  }, [category, filterType, title]);
+  }, [category, showNew]);
 
   return (
     <div className="container home-category">

@@ -120,6 +120,7 @@ const AddProduct = () => {
   const [selectedSizes, setSelectedSizes] = useState(["Free Size"]);
   const [isNew, setIsNew] = useState(true);
   const [isBestSeller, setIsBestSeller] = useState(false);
+  const [outOfStock, setOutOfStock] = useState(false);
 
   // Derive subcategories for active category
   const currentCategoryData = useMemo(() => {
@@ -208,6 +209,7 @@ const AddProduct = () => {
         setSelectedSizes(Array.isArray(p.sizes) && p.sizes.length ? p.sizes : ["Free Size"]);
         setIsNew(Boolean(p.isNew));
         setIsBestSeller(Boolean(p.isBestSeller));
+        setOutOfStock(p.inStock === false);
       } catch (err) {
         if (!cancelled) setLoadError(err.message);
       } finally {
@@ -396,6 +398,7 @@ const AddProduct = () => {
         sizes: selectedSizes,
         isNew,
         isBestSeller,
+        inStock: !outOfStock,
       };
 
       const res = await fetch(
@@ -449,6 +452,7 @@ const AddProduct = () => {
     setSelectedSizes(["Free Size"]);
     setIsNew(true);
     setIsBestSeller(false);
+    setOutOfStock(false);
     setCreatedProduct(null);
     setErrorMsg("");
   };
@@ -983,6 +987,15 @@ const AddProduct = () => {
                         onChange={(e) => setIsBestSeller(e.target.checked)}
                       />
                       <span>Mark as "Best Seller"</span>
+                    </label>
+
+                    <label className="checkbox-label">
+                      <input
+                        type="checkbox"
+                        checked={outOfStock}
+                        onChange={(e) => setOutOfStock(e.target.checked)}
+                      />
+                      <span>Out of stock (stays in the shop, can't be ordered)</span>
                     </label>
                   </div>
                 </div>

@@ -1781,9 +1781,53 @@
   color: var(--paper);
 }
 
-.btn-table-delete {
-  width: 32px;
+/* Eight columns: tighter spacing keeps Remove on screen on a laptop. */
+.admin-table.catalog-table th,
+.admin-table.catalog-table td {
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.catalog-table .product-cell-flex {
+  max-width: 300px;
+}
+
+.btn-table-stock {
   height: 32px;
+  padding: 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+  color: var(--success);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.btn-table-stock.is-out {
+  background: var(--danger-tint);
+  color: var(--danger);
+}
+
+.btn-table-stock:hover:not(:disabled) {
+  border-color: currentColor;
+}
+
+.btn-table-stock:disabled,
+.btn-table-delete:disabled {
+  cursor: progress;
+  opacity: 0.6;
+}
+
+.btn-table-delete {
+  height: 32px;
+  padding: 0 10px;
+  gap: 6px;
+  font-weight: 600;
   border-radius: 8px;
   background: var(--danger-tint);
   color: var(--danger);

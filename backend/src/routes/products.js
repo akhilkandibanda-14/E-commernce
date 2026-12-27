@@ -114,6 +114,14 @@ export const findCatalogProductById = (id) => {
   return productsCatalog.find((p) => p.id === numericId) || null;
 };
 
+// Products saved before stock tracking have no inStock value and count as in stock.
+export const isOutOfStock = (product) => product?.inStock === false;
+
+// A few products share an id. The admin list also sends the SKU, so a change or removal
+// only touches the product that was clicked.
+const findCatalogIndex = (id, sku) =>
+  productsCatalog.findIndex((p) => p.id === id && (!sku || String(p.sku) === String(sku)));
+
 export const getLiveProductsCatalog = () => productsCatalog;
 
 export const resetCatalogForTesting = (seed = PRODUCTS) => {
@@ -353,6 +361,7 @@ router.post("/", requireAdmin, validateProductCreatePayload, async (req, res) =>
       deliveryDays,
       isNew = true,
       isBestSeller = false,
+      inStock = true,
     } = req.body;
 
     const numericPrice = Number(price);
@@ -409,6 +418,7 @@ router.post("/", requireAdmin, validateProductCreatePayload, async (req, res) =>
       rating: { rate: 5.0, count: 1 },
       isNew: Boolean(isNew),
       isBestSeller: Boolean(isBestSeller),
+      inStock,
       moq: Number(moq) || 1,
       deliveryDays: typeof deliveryDays === "string" && deliveryDays.trim() ? deliveryDays.trim().slice(0, 50) : "3–5 Days",
       unitLabel: "piece",
@@ -469,7 +479,7 @@ router.put(
 
     try {
       const id = req.validatedId;
-      const index = productsCatalog.findIndex((p) => p.id === id);
+      const index = findCatalogIndex(id, req.query.sku);
 
       if (index === -1) {
         return res.status(404).json({ success: false, message: "Product not found." });
@@ -495,9 +505,13 @@ router.put(
         (Array.isArray(existing.images) && existing.images[0]) ||
         "/introImageCompressed.jfif";
 
+      // A change that doesn't mention photos (such as stock or price) keeps the whole gallery.
+      const photosUnchanged = ["image", "img", "images"].every((key) => updates[key] === undefined);
       const updatedImages =
         Array.isArray(updates.images) && updates.images.length > 0
           ? updates.images
+          : photosUnchanged && Array.isArray(existing.images) && existing.images.length > 0
+          ? existing.images
           : [updatedImg];
 
       // Protected fields (id, createdAt, createdBy) are strictly immutable
@@ -549,12 +563,11 @@ router.delete("/:id", requireAdmin, validateIdParam("id"), async (req, res) => {
 
   try {
     const id = req.validatedId;
-    const initialLen = productsCatalog.length;
-    const candidateCatalog = productsCatalog.filter((p) => p.id !== id);
-
-    if (candidateCatalog.length === initialLen) {
+    const index = findCatalogIndex(id, req.query.sku);
+    if (index === -1) {
       return res.status(404).json({ success: false, message: "Product not found." });
     }
+    const candidateCatalog = productsCatalog.filter((_, i) => i !== index);
 
     // Safe commit: persist candidate catalog to disk BEFORE updating in-memory pointer
     saveCatalogToDisk(candidateCatalog);

@@ -1,5 +1,6 @@
 import { useWishlist } from "../../context/WishlistContext";
 import { Link } from "react-router-dom";
+import { useUnavailableProducts } from "../../utils/stock";
 
 const WishlistDrawer = () => {
   const {
@@ -9,6 +10,8 @@ const WishlistDrawer = () => {
     removeFromWishlist,
     moveToCart,
   } = useWishlist();
+
+  const unavailable = useUnavailableProducts(isWishlistOpen ? wishlist.map((item) => item.id) : []);
 
   if (!isWishlistOpen) return null;
 
@@ -87,9 +90,14 @@ const WishlistDrawer = () => {
                         <button
                           type="button"
                           onClick={() => moveToCart(item)}
+                          disabled={Boolean(unavailable[item.id])}
                           className="btn-luxury btn-primary wishlist-move-btn"
                         >
-                          <i className="fa-solid fa-bag-shopping"></i> Move to Bag
+                          {unavailable[item.id] || (
+                            <>
+                              <i className="fa-solid fa-bag-shopping"></i> Move to Bag
+                            </>
+                          )}
                         </button>
                         <button
                           type="button"
