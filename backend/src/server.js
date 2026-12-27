@@ -9,14 +9,14 @@ import productsRouter from "./routes/products.js";
 import ordersRouter from "./routes/orders.js";
 import couponsRouter from "./routes/coupons.js";
 import authRouter from "./routes/auth.js";
-import uploadRouter from "./routes/upload.js";
+import uploadRouter, { serveUploadFromDatabase } from "./routes/upload.js";
 import siteContentRouter from "./routes/siteContent.js";
 import { analyticsRouter, adminRouter } from "./routes/admin.js";
 import { validateAuthConfig, authenticateToken, requireAdmin, optionalAuth } from "./middleware/auth.js";
 import { quoteRequestLimiter, enquiryLimiter } from "./middleware/rateLimiter.js";
 import { validateQuotePayload, validateEnquiryPayload } from "./middleware/validation.js";
 import { connectDB, isMongoConnected } from "./db.js";
-import { BulkEnquiry } from "./models/BulkEnquiry.js";
+import { databaseGate, refresh, usingDatabase } from "./data/persistence.js";
 import {
   saveQuote,
   getAllQuotes,
@@ -82,6 +82,10 @@ export const createApp = ({ isUserPort = false, port = USER_PORT, peerPort = ADM
 
   // Serve uploaded images statically on both User Port and Admin Port
   app.use("/uploads", express.static(uploadsDir));
+  app.use("/uploads", async (req, res, next) => {
+    if (usingDatabase() && !isMongoConnected()) await connectDB();
+    next();
+  }, serveUploadFromDatabase);
 
   // Support up to 25MB for image uploads
   app.use("/api/upload", express.json({ limit: "25mb" }));
@@ -104,7 +108,8 @@ export const createApp = ({ isUserPort = false, port = USER_PORT, peerPort = ADM
   });
 
   // Health check endpoint
-  app.get("/api/health", (req, res) => {
+  app.get("/api/health", async (req, res) => {
+    if (usingDatabase()) await refresh().catch(() => {}); // Report the real state, also right after start
     res.json({
       status: "ok",
       service: isUserPort
@@ -114,12 +119,15 @@ export const createApp = ({ isUserPort = false, port = USER_PORT, peerPort = ADM
       port,
       peerPort,
       catalogueEditingAllowed: !isUserPort,
-      sharedDatabase: "catalogStore & catalog.json",
+      storage: usingDatabase() ? "mongodb" : "json-files",
       mongodb: isMongoConnected() ? "connected" : "disconnected",
       uptime: process.uptime(),
       timestamp: new Date().toISOString(),
     });
   });
+
+  // With MongoDB: load the newest data before each request and confirm saves before answering
+  app.use("/api", databaseGate);
 
   // Quote Request Endpoint (Corporate Gifting) - Protected by rate limiter and payload validation
   app.post("/api/quote", optionalAuth, quoteRequestLimiter, validateQuotePayload, async (req, res) => {
@@ -498,10 +506,10 @@ export const adminApp = createApp({ isUserPort: false, port: ADMIN_PORT, peerPor
 
 // Start both dual-port servers in development, or unified single-port in production
 export const startServers = () => {
-  // Connect to MongoDB Atlas
-  connectDB().catch((err) => {
-    console.warn("MongoDB Atlas connection notice:", err.message);
-  });
+  // Connect and load the data early, so the first request is not the slow one
+  if (usingDatabase()) {
+    refresh().catch((err) => console.warn("MongoDB notice:", err.message));
+  }
 
   const servers = {};
   const isProduction = process.env.NODE_ENV === "production" || process.env.SINGLE_PORT === "true";
@@ -537,7 +545,7 @@ export const startServers = () => {
       console.log(`🚀 GIFTINGWELLNESS UNIFIED PRODUCTION SERVER READY`);
       console.log(`   ➜ Listening on Port:  ${PORT}`);
       console.log(`   ➜ Mode:               Production (Single-Port Cloud Architecture)`);
-      console.log(`   ➜ Database:           MongoDB Atlas (${isMongoConnected() ? "Connected" : "Syncing..."})`);
+      console.log(`   ➜ Storage:            ${usingDatabase() ? "MongoDB" : "JSON files (not saved on read-only hosts)"}`);
       console.log(`   ➜ Health Check:       /api/health`);
       console.log(`====================================================`);
     });

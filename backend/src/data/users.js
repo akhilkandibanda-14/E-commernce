@@ -3,7 +3,7 @@ import crypto from "crypto";
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
-import { isMongoConnected } from "../db.js";
+import { markDirty, registerStore, usingDatabase } from "./persistence.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -76,29 +76,13 @@ const loadUsersFromDisk = () => {
  * Persists dynamic registered users atomically to disk
  */
 const saveUsersToDisk = () => {
+  if (usingDatabase()) return markDirty("users");
   try {
     const tmp = path.join(__dirname, `.users.tmp.${Date.now()}.${Math.random().toString(36).substring(2, 6)}`);
     fs.writeFileSync(tmp, JSON.stringify(usersStore, null, 2), "utf8");
     fs.renameSync(tmp, USERS_FILE);
   } catch (err) {
     console.error("[UsersStore] Failed to persist users to disk:", err.message);
-  }
-};
-
-/**
- * Sync user to MongoDB Atlas if connected
- */
-const syncUserToMongo = async (user) => {
-  if (!isMongoConnected() || !user) return;
-  try {
-    const { User } = await import("../models/User.js");
-    await User.findOneAndUpdate(
-      { email: user.email.toLowerCase() },
-      { $set: user },
-      { upsert: true, new: true }
-    );
-  } catch (err) {
-    console.warn("[UsersStore] MongoDB User sync notice:", err.message);
   }
 };
 
@@ -132,8 +116,6 @@ export const createUser = ({ name, email, password, role = "user", company = "",
   usersStore.push(newUser);
   saveUsersToDisk();
 
-  syncUserToMongo(newUser).catch(() => {});
-
   return newUser;
 };
 
@@ -147,7 +129,6 @@ export const updateUserProfile = (id, updates) => {
   user.updatedAt = new Date().toISOString();
 
   saveUsersToDisk();
-  syncUserToMongo(user).catch(() => {});
   return user;
 };
 
@@ -157,7 +138,32 @@ export const recordLogin = (id) => {
   if (!user) return;
   user.lastLoginAt = new Date().toISOString();
   saveUsersToDisk();
-  syncUserToMongo(user).catch(() => {});
 };
 
 loadUsersFromDisk();
+
+// The built-in accounts always take their password and role from this server's settings, so
+// changing ADMIN_PASSWORD works and a password in the database can never replace it.
+const builtInAccounts = new Map(INITIAL_USERS.map((u) => [u.id, u]));
+
+registerStore("users", {
+  read: () =>
+    usersStore.map((user) => {
+      if (!builtInAccounts.has(user.id)) return user;
+      const { passwordHash: _omitted, ...rest } = user;
+      return rest;
+    }),
+  apply: (list) => {
+    const saved = new Map(list.map((u) => [u.id, u]));
+    const builtIn = INITIAL_USERS.map((u) => ({
+      ...u,
+      ...saved.get(u.id),
+      email: u.email,
+      role: u.role,
+      passwordHash: u.passwordHash,
+    }));
+    usersStore.splice(0, usersStore.length, ...builtIn, ...list.filter((u) => !builtInAccounts.has(u.id)));
+  },
+  // One account per email address, even if two servers register it at the same moment.
+  id: (user) => user.email.toLowerCase(),
+});

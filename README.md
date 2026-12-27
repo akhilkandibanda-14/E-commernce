@@ -4,7 +4,7 @@ The website and admin portal for **Giftingwellness**, a corporate gifting busine
 
 - **Frontend:** React 18 + Vite
 - **Backend:** Node.js + Express REST API
-- **Storage:** JSON files in `backend/src/data/`, with optional MongoDB Atlas sync
+- **Storage:** MongoDB when `MONGODB_URI` is set, otherwise JSON files in `backend/src/data/`
 
 ## Contents
 
@@ -52,7 +52,7 @@ npm --prefix frontend install
 | :--- | :--- | :--- |
 | `JWT_SECRET` | **Yes** | Signs login sessions. Use a random string of at least 32 characters |
 | `ADMIN_PASSWORD` | On a live site | Password for `admin@giftingwellness.com`, at least 12 characters |
-| `MONGODB_URI` | No | MongoDB Atlas connection. Leave empty to use only the JSON files |
+| `MONGODB_URI` | On live sites | MongoDB connection string. Leave empty on your computer to use the JSON files. See [Storage](#storage) |
 | `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS` | No | Sends order and enquiry emails. Leave empty to turn email off |
 | `EMAIL_FROM`, `ADMIN_ALERT_EMAIL`, `SUPPORT_PHONE` | No | Sender, alert address and phone number used in emails |
 | `CLERK_SECRET_KEY` | No | Google sign-in. The frontend also needs `VITE_CLERK_PUBLISHABLE_KEY` |
@@ -128,7 +128,7 @@ The one-click demo sign-in buttons appear only in local development.
 - **Set a price later:** the products from the Jay Ambe Gifts catalogue (SKUs `JA-001` to `JA-263`) are priced at 0 and show "Contact us for pricing". Search `JA-` in the admin product list to set real prices.
 - **No brand entered:** the product is saved with the brand "Giftingwellness".
 
-Changes are saved to `backend/src/data/catalog.json`, and to MongoDB when it is connected.
+Changes are saved to MongoDB when `MONGODB_URI` is set, otherwise to `backend/src/data/catalog.json`.
 
 ## API
 
@@ -185,7 +185,6 @@ Protected routes need an `Authorization: Bearer <token>` header. In local develo
 │   │   ├── routes/          # API routes
 │   │   ├── middleware/      # Sign-in, validation and rate limits
 │   │   ├── services/        # Emails
-│   │   ├── models/          # MongoDB models
 │   │   └── data/            # Catalogue, users, orders and page content
 │   ├── test/                # Backend tests
 │   └── uploads/             # Images uploaded from the admin portal
@@ -213,6 +212,20 @@ Protected routes need an `Authorization: Bearer <token>` header. In local develo
 | Browser tests | `npm --prefix frontend run test:e2e` |
 
 The tests write to `backend/src/data/`. Run them on a copy of the project, or discard those data changes afterwards.
+
+## Storage
+
+Without `MONGODB_URI`, the app reads and writes the JSON files in `backend/src/data/`. That suits local development.
+
+Live sites need MongoDB. Hosts such as Vercel have a read-only disk, so without it admin changes fail to save and new orders are lost.
+
+- The first start on an empty database copies the JSON files into it. After that the database is the only source: editing or deploying the JSON files no longer changes the live site.
+- Products, orders, users, enquiries, quotes, page content, uploaded images and visitor counts are stored in collections that start with `gw_`.
+- The built-in admin password always comes from `ADMIN_PASSWORD` and is never stored in the database.
+- If the database can't be reached, visitors can still browse products. Anything that would save data returns an error instead of a false confirmation.
+- `/api/health` shows `storage` and whether `mongodb` is `connected`.
+
+To run the database tests, point them at a MongoDB server you can write to: `TEST_MONGODB_URI=mongodb://127.0.0.1:27017 npm test`. They use a temporary database and delete it afterwards.
 
 ## Deployment
 

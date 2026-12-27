@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 import { DEFAULT_SITE_CONTENT } from "./defaultSiteContent.js";
+import { markDirty, registerStore, usingDatabase } from "./persistence.js";
 import { normalizeHomePage, sanitizeHomePageUpdate } from "./homePageSchema.js";
 
 const __filename = fileURLToPath(import.meta.url);
@@ -148,6 +149,12 @@ export const saveSiteContent = (content) => {
     ...content,
     updatedAt: new Date().toISOString(),
   });
+
+  if (usingDatabase()) {
+    siteContentCache = normalized;
+    markDirty("site_content");
+    return siteContentCache;
+  }
 
   const tmpPath = path.join(
     __dirname,
@@ -635,3 +642,10 @@ export const resetSiteContentToDefaults = () => {
   return defaults;
 };
 
+registerStore("site_content", {
+  read: () => [loadSiteContent()],
+  apply: ([saved]) => {
+    if (saved) siteContentCache = normalizeSiteContent(saved);
+  },
+  id: () => "site",
+});

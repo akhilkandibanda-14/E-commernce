@@ -4,6 +4,8 @@ import path from "path";
 import crypto from "crypto";
 import { fileURLToPath } from "url";
 import { requireAdmin } from "../middleware/auth.js";
+import { getDb } from "../db.js";
+import { usingDatabase } from "../data/persistence.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -29,10 +31,48 @@ const MIME_EXT_MAP = {
   "image/svg+xml": "svg",
 };
 
+const EXT_MIME_MAP = {
+  jpg: "image/jpeg",
+  png: "image/png",
+  webp: "image/webp",
+  gif: "image/gif",
+  svg: "image/svg+xml",
+};
+
+const uploadsCollection = () => {
+  const db = getDb();
+  if (!db) throw new Error("The database is not reachable. Please try again in a minute.");
+  return db.collection("gw_uploads");
+};
+
+/**
+ * GET /uploads/:name for images stored in MongoDB. Mounted after the static uploads folder,
+ * which still serves images that are part of the project.
+ */
+export const serveUploadFromDatabase = async (req, res, next) => {
+  const name = req.path.slice(1);
+  if (!usingDatabase() || !["GET", "HEAD"].includes(req.method) || !/^prod-[\w-]+\.\w+$/.test(name)) return next();
+  try {
+    const file = await uploadsCollection().findOne({ _id: name });
+    if (!file) return next();
+    res.set({
+      "Content-Type": file.type,
+      "Cache-Control": "public, max-age=31536000, immutable", // Names are unique, never reused
+      "X-Content-Type-Options": "nosniff",
+      // An SVG opened on its own must not be able to run scripts on this site.
+      "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; img-src data:; sandbox",
+    });
+    res.send(file.data.buffer);
+  } catch (err) {
+    console.error("[Uploads] Could not read image:", err.message);
+    res.status(503).end();
+  }
+};
+
 /**
  * POST /api/upload - Upload product image directly from device
  * Accepts JSON payload: { image: "data:image/png;base64,...", fileName: "jacket.png" }
- * Saves to backend/uploads/ and returns public URL "/uploads/prod-... .ext"
+ * Saves to MongoDB when it is configured, otherwise to backend/uploads/, and returns public URL "/uploads/prod-... .ext"
  */
 router.post("/", requireAdmin, async (req, res) => {
   try {
@@ -96,7 +136,16 @@ router.post("/", requireAdmin, async (req, res) => {
     const generatedFileName = `prod-${uniqueId}.${extension}`;
     const targetFilePath = path.join(uploadsDir, generatedFileName);
 
-    await fs.promises.writeFile(targetFilePath, buffer);
+    if (usingDatabase()) {
+      await uploadsCollection().insertOne({
+        _id: generatedFileName,
+        type: EXT_MIME_MAP[extension],
+        data: buffer,
+        createdAt: new Date(),
+      });
+    } else {
+      await fs.promises.writeFile(targetFilePath, buffer);
+    }
 
     const publicUrl = `/uploads/${generatedFileName}`;
 

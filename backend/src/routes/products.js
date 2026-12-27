@@ -25,8 +25,7 @@ import {
   setImportLock,
   resetStoreForTesting,
 } from "../data/catalogStore.js";
-import { Product } from "../models/Product.js";
-import { isMongoConnected } from "../db.js";
+import { registerStore } from "../data/persistence.js";
 
 export const STANDARDIZED_SIZES = [
   "XS",
@@ -99,6 +98,14 @@ const router = express.Router();
 
 // Dynamic in-memory products catalog initialized from persistent store or seed data
 let productsCatalog = loadInitialCatalog();
+
+registerStore("catalog", {
+  read: () => productsCatalog,
+  apply: (list) => {
+    productsCatalog = list;
+  },
+  id: (product) => product.id,
+});
 
 export const findCatalogProductById = (id) => {
   const numericId = Number(id);
@@ -432,20 +439,6 @@ router.post("/", requireAdmin, validateProductCreatePayload, async (req, res) =>
     advanceCatalogRevision("create_product");
     productsCatalog = candidateCatalog;
 
-    // Real-time synchronization to MongoDB Atlas
-    if (isMongoConnected()) {
-      try {
-        await Product.findOneAndUpdate(
-          { id: String(newProduct.id) },
-          { ...newProduct, id: String(newProduct.id) },
-          { upsert: true, new: true, setDefaultsOnInsert: true }
-        );
-        console.log(`🍃 [MongoDB] Synced newly added product #${newProduct.id} ("${newProduct.title}") to Atlas.`);
-      } catch (dbErr) {
-        console.warn("[MongoDB Sync Error on Create]:", dbErr.message);
-      }
-    }
-
     res.status(201).json({
       success: true,
       message: "Product added successfully to catalog!",
@@ -530,20 +523,6 @@ router.put(
       advanceCatalogRevision("update_product");
       productsCatalog = candidateCatalog;
 
-      // Real-time synchronization to MongoDB Atlas
-      if (isMongoConnected()) {
-        try {
-          await Product.findOneAndUpdate(
-            { id: String(id) },
-            { ...updatedProduct, id: String(id) },
-            { upsert: true, new: true }
-          );
-          console.log(`🍃 [MongoDB] Synced updated product #${id} ("${updatedProduct.title}") to Atlas.`);
-        } catch (dbErr) {
-          console.warn("[MongoDB Sync Error on Update]:", dbErr.message);
-        }
-      }
-
       res.json({
         success: true,
         message: "Product updated successfully!",
@@ -580,16 +559,6 @@ router.delete("/:id", requireAdmin, validateIdParam("id"), async (req, res) => {
     saveCatalogToDisk(candidateCatalog);
     advanceCatalogRevision("delete_product");
     productsCatalog = candidateCatalog;
-
-    // Real-time synchronization to MongoDB Atlas
-    if (isMongoConnected()) {
-      try {
-        await Product.deleteOne({ id: String(id) });
-        console.log(`🍃 [MongoDB] Deleted product #${id} from Atlas.`);
-      } catch (dbErr) {
-        console.warn("[MongoDB Sync Error on Delete]:", dbErr.message);
-      }
-    }
 
     res.json({
       success: true,
@@ -882,37 +851,6 @@ router.post(
       // 4. Commit to in-memory state
       productsCatalog = updatedCatalog;
 
-      // Real-time synchronization to MongoDB Atlas
-      if (isMongoConnected() && (addedProducts.length > 0 || toUpdate.length > 0)) {
-        try {
-          const bulkOps = [
-            ...addedProducts.map((p) => ({
-              updateOne: {
-                filter: { id: String(p.id) },
-                update: { $set: { ...p, id: String(p.id) } },
-                upsert: true,
-              },
-            })),
-            ...toUpdate.map((r) => {
-              const fullProd = updatedCatalog.find((p) => p.id === r.existingProduct.id);
-              return {
-                updateOne: {
-                  filter: { id: String(r.existingProduct.id) },
-                  update: { $set: { ...(fullProd || r.item), id: String(r.existingProduct.id) } },
-                  upsert: true,
-                },
-              };
-            }),
-          ];
-          if (bulkOps.length > 0) {
-            await Product.bulkWrite(bulkOps);
-            console.log(`🍃 [MongoDB] Synced ${bulkOps.length} bulk imported products to Atlas.`);
-          }
-        } catch (dbErr) {
-          console.warn("[MongoDB Bulk Import Sync Error]:", dbErr.message);
-        }
-      }
-
       res.status(201).json({
         success: true,
         message: "Bulk catalogue import committed successfully.",
@@ -994,23 +932,6 @@ router.post("/bulk-import/rollback", requireAdmin, async (req, res) => {
 
     const restored = rollbackToSnapshot(cleanImportId);
     productsCatalog = restored;
-
-    // Real-time synchronization of restored state to MongoDB Atlas
-    if (isMongoConnected()) {
-      try {
-        await Product.deleteMany({});
-        const docs = restored.map((p) => ({
-          ...p,
-          id: String(p.id),
-        }));
-        if (docs.length > 0) {
-          await Product.insertMany(docs);
-        }
-        console.log(`🍃 [MongoDB] Restored ${docs.length} products to Atlas after rollback.`);
-      } catch (dbErr) {
-        console.warn("[MongoDB Rollback Sync Error]:", dbErr.message);
-      }
-    }
 
     res.json({
       success: true,

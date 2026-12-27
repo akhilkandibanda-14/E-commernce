@@ -1,7 +1,7 @@
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
-import { isMongoConnected } from "../db.js";
+import { commit, markDirty, registerStore, usingDatabase } from "./persistence.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -93,6 +93,7 @@ export const loadQuotesFromDisk = () => {
  * Persists quotes atomically to disk
  */
 export const saveQuotesToDisk = () => {
+  if (usingDatabase()) return markDirty("quotes");
   try {
     const list = Array.from(quotesMap.values());
     const tmp = path.join(__dirname, `.quotes.tmp.${Date.now()}.${Math.random().toString(36).substring(2, 6)}`);
@@ -107,6 +108,7 @@ export const saveQuotesToDisk = () => {
  * Persists enquiries atomically to disk
  */
 export const saveEnquiriesToDisk = () => {
+  if (usingDatabase()) return markDirty("enquiries");
   try {
     const list = Array.from(enquiriesMap.values());
     const tmp = path.join(__dirname, `.enquiries.tmp.${Date.now()}.${Math.random().toString(36).substring(2, 6)}`);
@@ -121,6 +123,7 @@ export const saveEnquiriesToDisk = () => {
  * Persists catalogue requests atomically to disk
  */
 export const saveCatalogueRequestsToDisk = () => {
+  if (usingDatabase()) return markDirty("catalogue_requests");
   try {
     const list = Array.from(catalogueRequestsMap.values());
     const tmp = path.join(__dirname, `.catalogue_requests.tmp.${Date.now()}.${Math.random().toString(36).substring(2, 6)}`);
@@ -138,18 +141,7 @@ export const saveQuote = async (quoteData) => {
   quotesMap.set(quoteData.quoteId, quoteData);
   saveQuotesToDisk();
 
-  if (isMongoConnected()) {
-    try {
-      const { Quote } = await import("../models/Quote.js");
-      await Quote.findOneAndUpdate(
-        { quoteId: quoteData.quoteId },
-        { $set: quoteData },
-        { upsert: true, new: true }
-      );
-    } catch (err) {
-      console.warn("[QuotesStore] MongoDB Quote sync notice:", err.message);
-    }
-  }
+  await commit();
   return quoteData;
 };
 
@@ -179,12 +171,7 @@ export const updateQuoteStatus = async (quoteId, { status, adminNotes }) => {
   quotesMap.set(quoteId, updated);
   saveQuotesToDisk();
 
-  if (isMongoConnected()) {
-    try {
-      const { Quote } = await import("../models/Quote.js");
-      await Quote.findOneAndUpdate({ quoteId }, { $set: updated });
-    } catch (err) {}
-  }
+  await commit();
 
   return updated;
 };
@@ -196,18 +183,7 @@ export const saveEnquiry = async (enquiryData) => {
   enquiriesMap.set(enquiryData.enquiryId, enquiryData);
   saveEnquiriesToDisk();
 
-  if (isMongoConnected()) {
-    try {
-      const { BulkEnquiry } = await import("../models/BulkEnquiry.js");
-      await BulkEnquiry.findOneAndUpdate(
-        { enquiryId: enquiryData.enquiryId },
-        { $set: enquiryData },
-        { upsert: true, new: true }
-      );
-    } catch (err) {
-      console.warn("[QuotesStore] MongoDB Enquiry sync notice:", err.message);
-    }
-  }
+  await commit();
   return enquiryData;
 };
 
@@ -248,6 +224,7 @@ export const updateEnquiryStatus = async (enquiryId, { status, adminNotes }) => 
     });
     saveCatalogueRequestsToDisk();
   }
+  await commit();
 
   return updated;
 };
@@ -264,6 +241,7 @@ export const deleteEnquiry = async (enquiryId) => {
       saveCatalogueRequestsToDisk();
     }
   }
+  await commit();
   return existed;
 };
 
@@ -273,6 +251,7 @@ export const deleteEnquiry = async (enquiryId) => {
 export const saveCatalogueRequest = async (requestData) => {
   catalogueRequestsMap.set(requestData.requestId, requestData);
   saveCatalogueRequestsToDisk();
+  await commit();
   return requestData;
 };
 
@@ -313,6 +292,7 @@ export const updateCatalogueRequestStatus = async (requestId, { status, adminNot
     });
     saveEnquiriesToDisk();
   }
+  await commit();
 
   return updated;
 };
@@ -329,6 +309,7 @@ export const deleteCatalogueRequest = async (requestId) => {
       saveEnquiriesToDisk();
     }
   }
+  await commit();
   return existed;
 };
 
@@ -359,3 +340,17 @@ export const getEnquiriesByUserIdOrEmail = (userId, email) => {
 };
 
 loadQuotesFromDisk();
+
+const registerMap = (name, map, idField) =>
+  registerStore(name, {
+    read: () => [...map.values()],
+    apply: (list) => {
+      map.clear();
+      for (const record of list) map.set(record[idField], record);
+    },
+    id: (record) => record[idField],
+  });
+
+registerMap("quotes", quotesMap, "quoteId");
+registerMap("enquiries", enquiriesMap, "enquiryId");
+registerMap("catalogue_requests", catalogueRequestsMap, "requestId");

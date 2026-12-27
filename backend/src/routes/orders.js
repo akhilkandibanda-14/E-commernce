@@ -6,7 +6,7 @@ import { orderCreationLimiter } from "../middleware/rateLimiter.js";
 import {
   saveOrder as persistOrder,
   updateOrderStatus as persistOrderStatus,
-  getAllOrders as fetchAllPersistedOrders,
+  ordersMap,
 } from "../data/ordersStore.js";
 import {
   sendOrderConfirmationEmail,
@@ -17,17 +17,14 @@ import {
 const router = express.Router();
 
 // Authoritative orders store initialized from durable storage
-export const ordersStore = new Map();
-for (const ord of fetchAllPersistedOrders()) {
-  if (ord && ord.orderId) ordersStore.set(ord.orderId, ord);
-}
+export const ordersStore = ordersMap;
 
 // In-memory idempotency store to prevent duplicate orders
 // Key: `${userId}:${idempotencyKey}` -> { status: "processing" | "completed", response, orderId, createdAt }
 export const idempotencyStore = new Map();
 
 // POST /api/orders - Create new order (Requires Authentication + Rate Limited)
-router.post("/", authenticateToken, orderCreationLimiter, (req, res) => {
+router.post("/", authenticateToken, orderCreationLimiter, async (req, res) => {
   let storeKey = null;
 
   try {
@@ -256,9 +253,8 @@ router.post("/", authenticateToken, orderCreationLimiter, (req, res) => {
       paymentStatus: "pending",
     };
 
-    // 6. Record order in memory and durable persistence store (disk & MongoDB)
-    ordersStore.set(orderId, newOrder);
-    persistOrder(newOrder).catch((e) => console.warn("Order persist notice:", e.message));
+    // 6. Record order in memory and durable persistence store (JSON file or MongoDB)
+    await persistOrder(newOrder); // Throws if it could not be stored
     sendOrderConfirmationEmail(newOrder).catch((e) => console.warn("Order email notice:", e.message));
 
     const responsePayload = {
@@ -287,7 +283,7 @@ router.post("/", authenticateToken, orderCreationLimiter, (req, res) => {
 });
 
 // POST /api/orders/enquiry - Public / Guest Order Enquiry (No Login Required)
-router.post("/enquiry", orderCreationLimiter, (req, res) => {
+router.post("/enquiry", orderCreationLimiter, async (req, res) => {
   try {
     const { customer, items, notes, gifting } = req.body;
 
@@ -420,8 +416,7 @@ router.post("/enquiry", orderCreationLimiter, (req, res) => {
       paymentStatus: "pending",
     };
 
-    ordersStore.set(orderId, newOrder);
-    persistOrder(newOrder).catch((e) => console.warn("Order persist notice:", e.message));
+    await persistOrder(newOrder); // Throws if it could not be stored
     sendOrderConfirmationEmail(newOrder).catch((e) => console.warn("Order email notice:", e.message));
 
     res.status(201).json({
@@ -524,7 +519,6 @@ router.patch("/:orderId/status", authenticateToken, async (req, res) => {
 
     const updated = await persistOrderStatus(orderId, { status, tracking, adminNotes, quoteAmount });
     if (updated) {
-      ordersStore.set(orderId, updated);
       if (status === "quote_sent") {
         sendCustomerQuotationEmail(updated).catch((e) => console.warn("Quote email notice:", e.message));
       }

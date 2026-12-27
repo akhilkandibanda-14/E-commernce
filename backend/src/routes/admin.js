@@ -22,7 +22,7 @@ const VISITOR_ID = /^[a-z0-9-]{8,64}$/i;
  * POST /api/analytics/visit - { visitorId, path }
  * Called by the storefront on each page view. Stores no personal data.
  */
-analyticsRouter.post("/visit", visitLimiter, (req, res) => {
+analyticsRouter.post("/visit", visitLimiter, async (req, res) => {
   const { visitorId, path } = req.body || {};
   if (typeof visitorId !== "string" || !VISITOR_ID.test(visitorId)) {
     return res.status(400).json({ success: false, message: "visitorId must be 8-64 letters, digits or dashes." });
@@ -31,13 +31,22 @@ analyticsRouter.post("/visit", visitLimiter, (req, res) => {
     return res.status(400).json({ success: false, message: "path must start with / and be at most 200 characters." });
   }
   // Drop query strings so searches and tokens never end up in the stats.
-  recordVisit({ visitorId, path: path.split("?")[0].split("#")[0] || "/" });
+  try {
+    await recordVisit({ visitorId, path: path.split("?")[0].split("#")[0] || "/" });
+  } catch (err) {
+    console.warn("[Analytics] Visit not counted:", err.message); // Never disturb the visitor.
+  }
   res.status(204).end();
 });
 
 /** GET /api/admin/analytics - visit totals, 30-day series and top pages. */
-adminRouter.get("/analytics", requireAdmin, (req, res) => {
-  res.json({ success: true, ...getVisitSummary() });
+adminRouter.get("/analytics", requireAdmin, async (req, res) => {
+  try {
+    res.json({ success: true, ...(await getVisitSummary()) });
+  } catch (err) {
+    console.error("[Analytics] Could not load visits:", err.message);
+    res.status(503).json({ success: false, message: "Couldn't load visitor numbers right now." });
+  }
 });
 
 // Clerk accounts (Google sign-in), cached briefly so the page doesn't hit Clerk on every refresh.

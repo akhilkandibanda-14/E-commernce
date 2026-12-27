@@ -1,7 +1,7 @@
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
-import { isMongoConnected } from "../db.js";
+import { commit, markDirty, registerStore, usingDatabase } from "./persistence.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -9,7 +9,7 @@ const __dirname = path.dirname(__filename);
 export const ORDERS_FILE = path.join(__dirname, "orders.json");
 
 // In-memory orders map for high-throughput reads
-const ordersMap = new Map();
+export const ordersMap = new Map();
 
 /**
  * Loads orders from durable disk storage on startup
@@ -39,6 +39,7 @@ export const loadOrdersFromDisk = () => {
  * Persists orders atomically to disk
  */
 export const saveOrdersToDisk = () => {
+  if (usingDatabase()) return markDirty("orders");
   try {
     const list = Array.from(ordersMap.values());
     const tmp = path.join(__dirname, `.orders.tmp.${Date.now()}.${Math.random().toString(36).substring(2, 6)}`);
@@ -50,32 +51,13 @@ export const saveOrdersToDisk = () => {
 };
 
 /**
- * Syncs a single order doc into MongoDB Atlas asynchronously
- */
-export const syncOrderDocToMongo = async (order) => {
-  if (!isMongoConnected() || !order) return;
-  try {
-    const { Order } = await import("../models/Order.js");
-    await Order.findOneAndUpdate(
-      { orderId: order.orderId },
-      { $set: order },
-      { upsert: true, new: true }
-    );
-  } catch (err) {
-    console.warn(`[OrdersStore] MongoDB Order sync warning for ${order.orderId}:`, err.message);
-  }
-};
-
-/**
- * Save or update an order in memory, on disk, and in MongoDB
+ * Save or update an order and wait until it is stored
  */
 export const saveOrder = async (order) => {
   if (!order || !order.orderId) return null;
   ordersMap.set(order.orderId, order);
   saveOrdersToDisk();
-
-  // Async sync to MongoDB Atlas if connected
-  syncOrderDocToMongo(order).catch(() => {});
+  await commit();
   return order;
 };
 
@@ -123,9 +105,18 @@ export const updateOrderStatus = async (orderId, { status, tracking, adminNotes,
 
   ordersMap.set(orderId, updated);
   saveOrdersToDisk();
-  syncOrderDocToMongo(updated).catch(() => {});
+  await commit();
   return updated;
 };
 
 // Initialize store from disk on module load
 loadOrdersFromDisk();
+
+registerStore("orders", {
+  read: () => [...ordersMap.values()],
+  apply: (list) => {
+    ordersMap.clear();
+    for (const order of list) ordersMap.set(order.orderId, order);
+  },
+  id: (order) => order.orderId,
+});

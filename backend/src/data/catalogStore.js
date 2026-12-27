@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 import { PRODUCTS } from "./products.js";
+import { markDirty, registerStore, usingDatabase } from "./persistence.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -14,6 +15,7 @@ export const BACKUPS_DIR = path.join(__dirname, "backups");
 // In-memory registry of import snapshots
 const snapshots = new Map();
 let lastImportId = null;
+let databaseMeta = null; // Catalogue revision when MongoDB is used
 
 // Concurrency mutex tracking active mutation
 let activeMutation = null; // null | { type: "import" | "rollback" | "crud", startedAt: number }
@@ -22,6 +24,7 @@ let activeMutation = null; // null | { type: "import" | "rollback" | "crud", sta
  * Loads persistent catalog metadata (revision, last mutation type, timestamps).
  */
 export const loadCatalogMeta = () => {
+  if (databaseMeta) return { ...databaseMeta };
   try {
     if (fs.existsSync(CATALOG_META_FILE)) {
       const raw = fs.readFileSync(CATALOG_META_FILE, "utf8");
@@ -54,6 +57,11 @@ export const loadCatalogMeta = () => {
  * Persists catalog metadata atomically.
  */
 export const saveCatalogMeta = (meta) => {
+  if (usingDatabase()) {
+    databaseMeta = { ...meta };
+    markDirty("catalog_meta");
+    return;
+  }
   const tmpFile = path.join(
     __dirname,
     `.catalog_meta.tmp.${Date.now()}.${Math.random().toString(36).substring(2, 8)}`
@@ -100,6 +108,7 @@ export const advanceCatalogRevision = (mutationType, importId = null) => {
  * and restores the latest eligible import ID.
  */
 export const hydrateBackupsFromDisk = () => {
+  if (usingDatabase()) return; // Loaded from the database
   try {
     if (!fs.existsSync(BACKUPS_DIR)) {
       fs.mkdirSync(BACKUPS_DIR, { recursive: true });
@@ -189,6 +198,10 @@ export const loadInitialCatalog = () => {
 export const saveCatalogToDisk = (catalog) => {
   if (!Array.isArray(catalog)) {
     throw new Error("Invalid catalogue data. Expected an array of products.");
+  }
+  if (usingDatabase()) {
+    markDirty("catalog"); // Written from the live catalogue in routes/products.js
+    return true;
   }
 
   const tmpFile = path.join(
@@ -292,7 +305,11 @@ export const createBackupSnapshot = (importId, adminEmail, catalog) => {
   snapshots.set(importId, snapshot);
   lastImportId = importId;
 
-  // Persist backup snapshot to disk
+  // Persist backup snapshot
+  if (usingDatabase()) {
+    markDirty("backups");
+    return snapshot;
+  }
   try {
     if (!fs.existsSync(BACKUPS_DIR)) {
       fs.mkdirSync(BACKUPS_DIR, { recursive: true });
@@ -314,6 +331,7 @@ export const updateSnapshotPostImport = (importId, postImportRevision) => {
   if (snapshot) {
     snapshot.postImportRevision = postImportRevision;
     snapshots.set(importId, snapshot);
+    if (usingDatabase()) return markDirty("backups");
     try {
       const backupFile = path.join(BACKUPS_DIR, `backup_${importId}.json`);
       fs.writeFileSync(backupFile, JSON.stringify(snapshot, null, 2), "utf8");
@@ -330,6 +348,8 @@ export const getBackupSnapshot = (importId) => {
   if (snapshots.has(importId)) {
     return snapshots.get(importId);
   }
+
+  if (usingDatabase()) return null;
 
   // Try reading from disk
   try {
@@ -428,6 +448,10 @@ export const rollbackToSnapshot = (importId) => {
   snapshot.rolledBackAt = new Date().toISOString();
   snapshots.set(importId, snapshot);
 
+  if (usingDatabase()) {
+    markDirty("backups");
+    return restoredCatalog;
+  }
   try {
     const backupFile = path.join(BACKUPS_DIR, `backup_${importId}.json`);
     if (fs.existsSync(backupFile)) {
@@ -483,3 +507,23 @@ export const resetStoreForTesting = (seed = PRODUCTS) => {
 
   return catalog;
 };
+
+registerStore("catalog_meta", {
+  read: () => [loadCatalogMeta()],
+  apply: ([meta]) => {
+    if (meta) databaseMeta = meta;
+  },
+  id: () => "meta",
+});
+
+// Each backup holds a full copy of the catalogue, so load them only for the import pages.
+registerStore("backups", {
+  read: () => [...snapshots.values()],
+  apply: (list) => {
+    snapshots.clear();
+    for (const snapshot of list) snapshots.set(snapshot.importId, snapshot);
+    lastImportId = list.filter((s) => s.status === "active").pop()?.importId || null;
+  },
+  id: (snapshot) => snapshot.importId,
+  onlyFor: (requestPath) => requestPath.startsWith("/api/products/bulk-import"),
+});

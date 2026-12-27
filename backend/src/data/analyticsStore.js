@@ -1,6 +1,8 @@
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
+import { getDb } from "../db.js";
+import { usingDatabase } from "./persistence.js";
 
 // Privacy-light visit counter for the admin "Users & visitors" page.
 // Stores per day: page views, page paths, and anonymous random visitor ids generated
@@ -57,8 +59,61 @@ const scheduleSave = () => {
   saveTimer.unref?.();
 };
 
+// With MongoDB: one counter document per day and total / visitor / page, increased in place so
+// several servers can count at once. Counters delete themselves after KEEP_DAYS.
+let visitsReady = null;
+const visits = async () => {
+  const collection = getDb()?.collection("gw_visits");
+  if (!collection) return null;
+  visitsReady ||= Promise.all([
+    collection.createIndex({ at: 1 }, { expireAfterSeconds: KEEP_DAYS * 86400 }),
+    collection.createIndex({ day: 1, kind: 1 }),
+  ]).catch((err) => {
+    visitsReady = null;
+    throw err;
+  });
+  await visitsReady;
+  return collection;
+};
+
+const recordVisitInDatabase = async ({ visitorId, path: pagePath }) => {
+  const collection = await visits();
+  if (!collection) return;
+  const day = dayKey();
+  const count = (kind, key) =>
+    collection.updateOne(
+      { _id: `${day}|${kind}|${key}` },
+      { $inc: { n: 1 }, $setOnInsert: { day, kind, key, at: new Date() } },
+      { upsert: true }
+    );
+  const countPage = async () => {
+    const known = await collection.updateOne({ _id: `${day}|page|${pagePath}` }, { $inc: { n: 1 } });
+    if (known.matchedCount > 0) return;
+    const pages = await collection.countDocuments({ day, kind: "page" }, { limit: MAX_PAGES_PER_DAY });
+    if (pages < MAX_PAGES_PER_DAY) await count("page", pagePath);
+  };
+  await Promise.all([count("total", ""), count("visitor", visitorId), countPage()]);
+};
+
+/** Same shape as analytics.json, so the summary below works for both. */
+const loadDaysFromDatabase = async () => {
+  const data = { days: {} };
+  const collection = await visits();
+  if (!collection) return data;
+  const from = dayKey(new Date(Date.now() - 30 * 86400000));
+  const rows = await collection.find({ day: { $gte: from } }, { projection: { day: 1, kind: 1, key: 1, n: 1 } }).toArray();
+  for (const row of rows) {
+    const day = (data.days[row.day] ||= { views: 0, visitors: {}, pages: {} });
+    if (row.kind === "total") day.views = row.n;
+    else if (row.kind === "visitor") day.visitors[row.key] = 1;
+    else day.pages[row.key] = row.n;
+  }
+  return data;
+};
+
 /** Record one page view. visitorId is an anonymous browser-generated id. */
-export const recordVisit = ({ visitorId, path: pagePath }) => {
+export const recordVisit = async ({ visitorId, path: pagePath }) => {
+  if (usingDatabase()) return recordVisitInDatabase({ visitorId, path: pagePath });
   const data = load();
   const key = dayKey();
   const day = (data.days[key] ||= { views: 0, visitors: {}, pages: {} });
@@ -71,8 +126,8 @@ export const recordVisit = ({ visitorId, path: pagePath }) => {
 };
 
 /** Totals for today / 7 / 30 days, a 30-day daily series, and top pages. */
-export const getVisitSummary = () => {
-  const data = load();
+export const getVisitSummary = async () => {
+  const data = usingDatabase() ? await loadDaysFromDatabase() : load();
   const today = new Date();
   const series = [];
   const uniq = { d1: new Set(), d7: new Set(), d30: new Set() };
