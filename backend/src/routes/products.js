@@ -586,6 +586,47 @@ router.delete("/:id", requireAdmin, validateIdParam("id"), async (req, res) => {
   }
 });
 
+// POST /api/products/bulk-remove - Remove several products at once (Admin Only)
+// Body: { products: [{ id, sku }] }. Removes all of them, or none if any can't be found.
+router.post("/bulk-remove", requireAdmin, async (req, res) => {
+  const wanted = req.body?.products;
+  const valid =
+    Array.isArray(wanted) &&
+    wanted.length > 0 &&
+    wanted.length <= 5000 &&
+    wanted.every((p) => Number.isInteger(p?.id) && p.id > 0 && (p.sku === undefined || typeof p.sku === "string"));
+  if (!valid) {
+    return res.status(400).json({ success: false, message: "Choose at least one product to remove." });
+  }
+
+  const lock = acquireMutationLock("crud");
+  if (!lock.acquired) {
+    return res.status(409).json({ success: false, message: lock.reason });
+  }
+
+  try {
+    const indexes = new Set(wanted.map((p) => findCatalogIndex(p.id, p.sku)));
+    if (indexes.has(-1) || indexes.size !== wanted.length) {
+      return res.status(409).json({
+        success: false,
+        message: "The product list has changed, so nothing was removed. Reload the list and try again.",
+      });
+    }
+    const candidateCatalog = productsCatalog.filter((_, i) => !indexes.has(i));
+
+    // Safe commit: persist candidate catalog to disk BEFORE updating in-memory pointer
+    saveCatalogToDisk(candidateCatalog);
+    advanceCatalogRevision("bulk_delete_products");
+    productsCatalog = candidateCatalog;
+
+    res.json({ success: true, removed: indexes.size, total: candidateCatalog.length });
+  } catch (error) {
+    res.status(500).json({ success: false, message: `Failed to remove products: ${error.message}` });
+  } finally {
+    releaseMutationLock();
+  }
+});
+
 // POST /api/products/bulk-import - Bulk Product Catalogue Import (Admin Only + Batch Validated)
 router.post(
   "/bulk-import",

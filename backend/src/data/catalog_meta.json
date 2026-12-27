@@ -1,7 +1,7 @@
 {
-  "revision": 160,
-  "lastMutationType": "import",
-  "lastMutationAt": "2026-12-26T00:00:00.000Z",
+  "revision": 161,
+  "lastMutationType": "bulk_delete_products",
+  "lastMutationAt": "2026-12-27T13:25:06.732Z",
   "totalProducts": 610,
   "cataloguesImported": [
     "ADIDAS CATALOGUE-15.11.25.pdf",

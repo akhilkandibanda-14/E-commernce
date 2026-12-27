@@ -1,7 +1,12 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import express from "express";
-import productsRouter from "../src/routes/products.js";
+import productsRouter, { getLiveProductsCatalog, resetCatalogForTesting } from "../src/routes/products.js";
+
+// Use the sample products, so these tests don't depend on what the shop sells today.
+const shopCatalog = getLiveProductsCatalog();
+test.before(() => resetCatalogForTesting());
+test.after(() => resetCatalogForTesting(shopCatalog));
 
 // Helper to run a test Express server instance
 const createApp = () => {

@@ -90,7 +90,7 @@ test.describe("Navigation and routing", () => {
   });
 
   test("direct load and refresh of a product page works", async ({ page, request }) => {
-    const res = await request.get("http://localhost:5000/api/products/featured/best-sellers");
+    const res = await request.get("http://localhost:5000/api/products/featured/new-arrivals");
     const body = await res.json();
     const product = (body.products || body)[0];
     const url = `/products/${encodeURIComponent(product.category)}/${product.id}`;

@@ -3,9 +3,14 @@ import assert from "node:assert/strict";
 import express from "express";
 import jwt from "jsonwebtoken";
 import ordersRouter, { ordersStore, idempotencyStore } from "../src/routes/orders.js";
-import productsRouter, { findCatalogProductById, getLiveProductsCatalog } from "../src/routes/products.js";
+import productsRouter, { findCatalogProductById, getLiveProductsCatalog, resetCatalogForTesting } from "../src/routes/products.js";
 import { JWT_SECRET } from "../src/middleware/auth.js";
 import { usersStore, createUser } from "../src/data/users.js";
+
+// Use the sample products, so these tests don't depend on what the shop sells today.
+const shopCatalog = getLiveProductsCatalog();
+test.before(() => resetCatalogForTesting());
+test.after(() => resetCatalogForTesting(shopCatalog));
 
 // Helper to instantiate test Express server
 const createTestServer = () => {

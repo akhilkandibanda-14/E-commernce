@@ -21,6 +21,7 @@ const AdminDashboard = () => {
   const [selectedCategory, setSelectedCategory] = useState("all");
   const [selectedSubcategory, setSelectedSubcategory] = useState("all");
   const [selectedStock, setSelectedStock] = useState("all");
+  const [selectedPrice, setSelectedPrice] = useState("all");
   const [busyProduct, setBusyProduct] = useState(null);
   const [actionNotice, setActionNotice] = useState(null);
   const [catalogueReqCount, setCatalogueReqCount] = useState(0);
@@ -56,10 +57,10 @@ const AdminDashboard = () => {
   };
 
   // Sends one change for one product and returns the server's answer, or null if it failed.
-  const sendChange = async (product, options) => {
+  const sendChange = async (product, options, url = productApiUrl(product)) => {
     setBusyProduct(product);
     try {
-      const res = await fetch(productApiUrl(product), {
+      const res = await fetch(url, {
         ...options,
         headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
       });
@@ -92,6 +93,20 @@ const AdminDashboard = () => {
     showNotice(`"${product.title}" is now ${inStock ? "in stock" : "out of stock"}.`);
   };
 
+  const handleRemoveListed = async (listed) => {
+    const count = `${listed.length} product${listed.length === 1 ? "" : "s"}`;
+    const question =
+      `Remove ${count} from the shop?\n\nThis removes every product in the filtered list, ` +
+      `and ${products.length - listed.length} will stay. This can't be undone.`;
+    if (!window.confirm(question)) return;
+    const body = JSON.stringify({ products: listed.map(({ id, sku }) => ({ id, sku })) });
+    const url = getAdminApiUrl("/api/products/bulk-remove");
+    if (!(await sendChange(listed, { method: "POST", body }, url))) return;
+    const removed = new Set(listed);
+    setProducts((prev) => prev.filter((p) => !removed.has(p)));
+    showNotice(`${count} removed from the shop.`);
+  };
+
   // Filtered products
   const filteredProducts = products.filter((p) => {
     const matchesSearch =
@@ -113,7 +128,10 @@ const AdminDashboard = () => {
     const matchesStock =
       selectedStock === "all" || isOutOfStock(p) === (selectedStock === "out");
 
-    return matchesSearch && matchesCategory && matchesSubcategory && matchesStock;
+    const matchesPrice =
+      selectedPrice === "all" || (Number(p.price) === 0) === (selectedPrice === "zero");
+
+    return matchesSearch && matchesCategory && matchesSubcategory && matchesStock && matchesPrice;
   });
 
   // Unique categories for filter
@@ -288,6 +306,18 @@ const AdminDashboard = () => {
                   <option value="out">Out of stock</option>
                 </select>
 
+                <label htmlFor="price-filter">Price:</label>
+                <select
+                  id="price-filter"
+                  value={selectedPrice}
+                  onChange={(e) => setSelectedPrice(e.target.value)}
+                  className="admin-select-filter"
+                >
+                  <option value="all">All</option>
+                  <option value="zero">₹0</option>
+                  <option value="priced">Not ₹0</option>
+                </select>
+
                 <button
                   type="button"
                   className="btn-refresh-admin"
@@ -298,6 +328,23 @@ const AdminDashboard = () => {
                 </button>
               </div>
             </div>
+
+            {!loading && filteredProducts.length > 0 && filteredProducts.length < products.length && (
+              <div className="catalog-bulk-bar">
+                <span>
+                  Showing {filteredProducts.length} of {products.length} products
+                </span>
+                <button
+                  type="button"
+                  className="btn-table-delete"
+                  onClick={() => handleRemoveListed(filteredProducts)}
+                  disabled={Boolean(busyProduct)}
+                >
+                  <i className="fa-solid fa-trash-can"></i> Remove{" "}
+                  {filteredProducts.length === 1 ? "this product" : `these ${filteredProducts.length} products`}
+                </button>
+              </div>
+            )}
 
             {/* Table */}
             {loading ? (

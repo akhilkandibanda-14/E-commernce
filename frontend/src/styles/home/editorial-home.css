@@ -351,6 +351,11 @@
   padding: 68px 0;
   background-color: var(--bg-primary, var(--ivory));
 }
+/* No products to show: hide the section instead of leaving a gap. */
+.home-best-sellers-section:empty,
+.home-new-arrivals-section:empty {
+  display: none;
+}
 .home-new-arrivals-section {
   background-color: var(--paper);
   border-top: 1px solid var(--border-light, var(--line));

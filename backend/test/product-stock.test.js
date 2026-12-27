@@ -76,3 +76,17 @@ run("With a shared id, the SKU decides which product is changed or removed", asy
   assert.deepEqual(getLiveProductsCatalog().map((p) => p.sku), ["ONE", "TWO-B"]);
   assert.equal((await call("DELETE", "/products/2?sku=NOPE")).status, 404);
 });
+
+run("Several products can be removed together, all or none, by an admin only", async (call) => {
+  const pick = [{ id: 1, sku: "ONE" }, { id: 2, sku: "TWO-B" }];
+  const skus = () => getLiveProductsCatalog().map((p) => p.sku);
+  assert.equal((await call("POST", "/products/bulk-remove", { products: pick }, false)).status, 401);
+  for (const products of [undefined, [], [{ id: "1" }], [null]]) {
+    assert.equal((await call("POST", "/products/bulk-remove", { products })).status, 400);
+  }
+  assert.equal((await call("POST", "/products/bulk-remove", { products: [...pick, { id: 9 }] })).status, 409);
+  assert.deepEqual(skus(), ["ONE", "TWO-A", "TWO-B"]);
+  const done = await call("POST", "/products/bulk-remove", { products: pick });
+  assert.equal(done.data.removed, 2);
+  assert.deepEqual(skus(), ["TWO-A"]);
+});

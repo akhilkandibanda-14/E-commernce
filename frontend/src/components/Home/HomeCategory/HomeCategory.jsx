@@ -33,6 +33,8 @@ const HomeCategory = ({
     };
   }, [category, showNew]);
 
+  if (productList.length === 0) return null;
+
   return (
     <div className="container home-category">
       <div className="home-category-header">

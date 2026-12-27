@@ -1792,6 +1792,17 @@
   max-width: 300px;
 }
 
+.catalog-bulk-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+}
+
 .btn-table-stock {
   height: 32px;
   padding: 0 10px;
