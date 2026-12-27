@@ -435,6 +435,19 @@ test.describe("Responsive layout", () => {
     await expect(page.locator(".mobile-hamburger-container.opened")).toHaveCount(0);
   });
 
+  test("tapping a product name opens it, not the bag button @mobile", async ({ page }) => {
+    await gotoProducts(page);
+    const card = page.locator(".product-card-luxury").first();
+    const button = await card.locator(".product-quick-add-btn").boundingBox();
+    const body = await card.locator(".product-card-body").boundingBox();
+    expect(button.y + button.height).toBeLessThanOrEqual(body.y + 1);
+
+    const link = card.locator(".product-title-link");
+    const href = await link.getAttribute("href");
+    await link.tap();
+    await expect(page).toHaveURL(new RegExp(`${href.split("/").pop()}$`));
+  });
+
   test("mobile search button opens search @mobile", async ({ page }) => {
     await page.goto("/");
     await page.getByRole("button", { name: "Search items" }).click();

@@ -965,9 +965,13 @@ p {
   .product-card-luxury .product-img-container {
     overflow: visible;
     aspect-ratio: auto;
+    /* Grow with the button below the photo, so it doesn't cover the product name. */
+    height: auto;
+    flex: none;
     background: none;
   }
   .product-card-luxury .product-media-link {
+    height: auto;
     aspect-ratio: 1 / 1;
     background: var(--linen);
     border-radius: var(--radius-md);
@@ -985,6 +989,13 @@ p {
   border: 1px solid var(--line);
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-md);
+}
+/* Small phones: the sizes don't fit over the photo, so show them below it. */
+@media (hover: none) and (max-width: 360px) {
+  .product-card-luxury .product-quick-size-selector {
+    position: static;
+    margin-top: var(--space-2);
+  }
 }
 .product-card-luxury .size-selector-header {
   display: flex;
