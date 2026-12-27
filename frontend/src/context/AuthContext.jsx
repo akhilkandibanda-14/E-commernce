@@ -31,6 +31,17 @@ const isSameUser = (a, b) =>
 const STORAGE_KEY_USER = "shop_auth_user";
 const STORAGE_KEY_TOKEN = "shop_auth_token";
 
+const readSavedSession = () => {
+  try {
+    return {
+      user: JSON.parse(localStorage.getItem(STORAGE_KEY_USER) || "null"),
+      token: localStorage.getItem(STORAGE_KEY_TOKEN) || null,
+    };
+  } catch {
+    return { user: null, token: null };
+  }
+};
+
 export const AuthProvider = ({ children, clerkEnabled = false }) => {
   const [user, setUser] = useState(() => {
     try {
@@ -60,6 +71,19 @@ export const AuthProvider = ({ children, clerkEnabled = false }) => {
       localStorage.removeItem(STORAGE_KEY_TOKEN);
     }
   }, [user, token]);
+
+  // The saved login is shared by every tab. Follow sign-ins and sign-outs made in another tab,
+  // otherwise a shop tab keeps its old customer and later overwrites a newer admin login.
+  useEffect(() => {
+    const onStorage = (event) => {
+      if (event.key && event.key !== STORAGE_KEY_USER && event.key !== STORAGE_KEY_TOKEN) return;
+      const saved = readSavedSession();
+      setUser((prev) => (isSameUser(prev, saved.user) ? prev : saved.user));
+      setToken(saved.token);
+    };
+    window.addEventListener("storage", onStorage);
+    return () => window.removeEventListener("storage", onStorage);
+  }, []);
 
   // Session verification on app initialization for local/seed tokens:
   // Validates the stored token against GET /api/auth/me to ensure:
@@ -126,6 +150,11 @@ export const AuthProvider = ({ children, clerkEnabled = false }) => {
 
       // If already signed in as admin (e.g. 1-click or credentials), never downgrade to customer
       if (userRef.current?.role === "admin" && !isUserAdmin) {
+        return;
+      }
+      // Same when the admin signed in from another tab a moment ago.
+      const savedUser = readSavedSession().user;
+      if (savedUser?.role === "admin" && !savedUser.isClerk && !isUserAdmin) {
         return;
       }
 

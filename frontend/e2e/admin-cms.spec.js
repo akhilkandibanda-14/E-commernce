@@ -142,4 +142,40 @@ test.describe("Admin: edit the client pages, users & visitors, products", () => 
     });
     void titleInput;
   });
+
+  test("typing in the contact form survives the background content refresh", async ({ page }) => {
+    await signInAdmin(page);
+    await page.goto(`${ADMIN}/admin/site-content`);
+    await page.getByRole("button", { name: /Contact & Banner/ }).click();
+
+    const form = page.locator("form", { hasText: "Corporate Contact Information" });
+    const phone = form.locator("input").first();
+    await expect(phone).not.toHaveValue("");
+    await phone.fill("+91 00000 00000"); // Never saved.
+
+    // Returning to the tab re-fetches the content, exactly like the 10-second refresh.
+    const refreshed = page.waitForResponse((r) => r.url().includes("/api/site-content") && r.ok());
+    await page.evaluate(() => window.dispatchEvent(new Event("focus")));
+    await refreshed;
+    await page.waitForTimeout(500);
+
+    await expect(phone).toHaveValue("+91 00000 00000");
+  });
+
+  test("signing in and out in one tab carries over to the other open tabs", async ({ page, context }) => {
+    // The shop tab was opened first, before the admin signed in.
+    await page.goto(`${ADMIN}/admin`);
+    const prompt = (p) => p.getByRole("heading", { name: "Admin Privileges Required" });
+    await expect(prompt(page)).toBeVisible();
+
+    const adminTab = await context.newPage();
+    await signInAdmin(adminTab);
+    await expect(prompt(page)).toBeHidden();
+
+    await adminTab.goto(`${ADMIN}/admin`);
+    await adminTab.locator(".btn-admin-logout").click();
+    await expect(prompt(adminTab)).toBeVisible();
+    await expect(prompt(page)).toBeVisible();
+    expect(await page.evaluate(() => localStorage.getItem("shop_auth_token"))).toBeNull();
+  });
 });

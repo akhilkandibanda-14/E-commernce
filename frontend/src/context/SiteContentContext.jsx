@@ -75,6 +75,18 @@ export const DEFAULT_NAVIGATION = {
 
 const SiteContentContext = createContext(null);
 
+// Content is re-fetched every few seconds. Reuse the previous object for any section that has not
+// changed, so admin forms that load from it are not reset while someone is typing.
+const keepUnchanged = (prev, next) => {
+  const merged = Object.fromEntries(
+    Object.entries(next).map(([key, value]) => [
+      key,
+      JSON.stringify(value) === JSON.stringify(prev[key]) ? prev[key] : value,
+    ])
+  );
+  return Object.keys(merged).every((key) => merged[key] === prev[key]) ? prev : merged;
+};
+
 export const SiteContentProvider = ({ children }) => {
   const [content, setContent] = useState({
     brands: DEFAULT_BRANDS.map((b, idx) => ({
@@ -135,7 +147,7 @@ export const SiteContentProvider = ({ children }) => {
       if (res.ok) {
         const data = await res.json();
         if (data.success && data.content) {
-          setContent((prev) => ({
+          setContent((prev) => keepUnchanged(prev, {
             ...prev,
             ...data.content,
             brands: Array.isArray(data.content.brands) ? data.content.brands : prev.brands,
