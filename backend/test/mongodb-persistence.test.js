@@ -81,12 +81,22 @@ after(async () => {
   await Promise.all(mongoose.connections.map((c) => c.close()));
 });
 
-test("an empty database receives the starting data once, in the same order", { skip }, async () => {
+test("an empty database starts with the catalogue and page content, but no orders or customers", { skip }, async () => {
   const catalog = seed("catalog");
   const rows = await db.collection("gw_catalog").find().sort({ pos: 1 }).toArray();
   assert.deepEqual(rows.map((r) => r.data.title), catalog.map((p) => p.title));
-  assert.equal(await db.collection("gw_orders").countDocuments(), seed("orders").length);
-  assert.equal(await db.collection("gw_users").countDocuments(), seed("users").length);
+  assert.equal(await db.collection("gw_site_content").countDocuments(), 1);
+  for (const name of ["orders", "enquiries", "catalogue_requests", "quotes", "backups"]) {
+    assert.equal(await db.collection(`gw_${name}`).countDocuments(), 0, name);
+  }
+  const users = await db.collection("gw_users").find().toArray();
+  assert.deepEqual(users.map((u) => u._id), ["admin@giftingwellness.com"]);
+});
+
+test("the public demo customer cannot sign in on a live site", { skip }, async () => {
+  for (const s of [A, B]) {
+    assert.equal((await call(s, "POST", "/api/auth/login", { email: "user@giftingwellness.com", password: "user123" })).status, 401);
+  }
 });
 
 test("the admin password comes from the server settings, never from the database", { skip }, async () => {

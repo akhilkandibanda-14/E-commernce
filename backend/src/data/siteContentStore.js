@@ -648,4 +648,5 @@ registerStore("site_content", {
     if (saved) siteContentCache = normalizeSiteContent(saved);
   },
   id: () => "site",
+  startWith: () => [loadSiteContent()],
 });

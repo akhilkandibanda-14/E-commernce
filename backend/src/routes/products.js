@@ -105,6 +105,7 @@ registerStore("catalog", {
     productsCatalog = list;
   },
   id: (product) => product.id,
+  startWith: () => productsCatalog,
 });
 
 export const findCatalogProductById = (id) => {

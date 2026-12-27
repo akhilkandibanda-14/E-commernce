@@ -91,7 +91,7 @@ For local development:
 
 The one-click demo sign-in buttons appear only in local development.
 
-> **On a live site** `admin123` never works. Set `ADMIN_PASSWORD` in the hosting provider's settings; until you do, admin email sign-in is off. The customer demo account still works there. Keep real customer data out of a public repository.
+> **On a live site** `admin123` never works. Set `ADMIN_PASSWORD` in the hosting provider's settings; until you do, admin email sign-in is off. The customer demo account does not exist there. Keep real customer data out of a public repository.
 
 ## Pages
 
@@ -219,8 +219,9 @@ Without `MONGODB_URI`, the app reads and writes the JSON files in `backend/src/d
 
 Live sites need MongoDB. Hosts such as Vercel have a read-only disk, so without it admin changes fail to save and new orders are lost.
 
-- The first start on an empty database copies the JSON files into it. After that the database is the only source: editing or deploying the JSON files no longer changes the live site.
+- The first start on an empty database copies the products and page content into it, and creates the admin account. Orders, customer accounts, enquiries and quotes start empty. After that the database is the only source: editing or deploying the JSON files no longer changes the live site.
 - Products, orders, users, enquiries, quotes, page content, uploaded images and visitor counts are stored in collections that start with `gw_`.
+- The demo customer login works only in local development.
 - The built-in admin password always comes from `ADMIN_PASSWORD` and is never stored in the database.
 - If the database can't be reached, visitors can still browse products. Anything that would save data returns an error instead of a false confirmation.
 - `/api/health` shows `storage` and whether `mongodb` is `connected`.

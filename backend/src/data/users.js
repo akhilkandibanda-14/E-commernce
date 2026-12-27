@@ -28,6 +28,10 @@ const getAdminPassword = () => {
   return crypto.randomBytes(32).toString("hex");
 };
 
+// The demo customer has a public password, so it exists only in local development.
+const DEMO_CUSTOMER_ID = "usr_user_02";
+const isAvailable = (user) => !(IS_LIVE && user.id === DEMO_CUSTOMER_ID);
+
 // Initial pre-configured seed users
 export const INITIAL_USERS = [
   {
@@ -39,14 +43,14 @@ export const INITIAL_USERS = [
     createdAt: new Date().toISOString(),
   },
   {
-    id: "usr_user_02",
+    id: DEMO_CUSTOMER_ID,
     name: "Corporate Client",
     email: "user@giftingwellness.com",
     passwordHash: bcrypt.hashSync("user123", 10),
     role: "user",
     createdAt: new Date().toISOString(),
   },
-];
+].filter(isAvailable);
 
 // In-memory users array for synchronous auth checks
 export const usersStore = [...INITIAL_USERS];
@@ -61,7 +65,7 @@ const loadUsersFromDisk = () => {
       const list = JSON.parse(raw);
       if (Array.isArray(list)) {
         for (const u of list) {
-          if (u && u.email && !usersStore.some((existing) => existing.email.toLowerCase() === u.email.toLowerCase())) {
+          if (u && u.email && isAvailable(u) && !usersStore.some((existing) => existing.email.toLowerCase() === u.email.toLowerCase())) {
             usersStore.push(u);
           }
         }
@@ -146,13 +150,15 @@ loadUsersFromDisk();
 // changing ADMIN_PASSWORD works and a password in the database can never replace it.
 const builtInAccounts = new Map(INITIAL_USERS.map((u) => [u.id, u]));
 
+const withoutBuiltInPassword = (user) => {
+  if (!builtInAccounts.has(user.id)) return user;
+  const { passwordHash: _omitted, ...rest } = user;
+  return rest;
+};
+
 registerStore("users", {
-  read: () =>
-    usersStore.map((user) => {
-      if (!builtInAccounts.has(user.id)) return user;
-      const { passwordHash: _omitted, ...rest } = user;
-      return rest;
-    }),
+  read: () => usersStore.map(withoutBuiltInPassword),
+  startWith: () => INITIAL_USERS.map(withoutBuiltInPassword),
   apply: (list) => {
     const saved = new Map(list.map((u) => [u.id, u]));
     const builtIn = INITIAL_USERS.map((u) => ({
@@ -162,7 +168,7 @@ registerStore("users", {
       role: u.role,
       passwordHash: u.passwordHash,
     }));
-    usersStore.splice(0, usersStore.length, ...builtIn, ...list.filter((u) => !builtInAccounts.has(u.id)));
+    usersStore.splice(0, usersStore.length, ...builtIn, ...list.filter((u) => isAvailable(u) && !builtInAccounts.has(u.id)));
   },
   // One account per email address, even if two servers register it at the same moment.
   id: (user) => user.email.toLowerCase(),

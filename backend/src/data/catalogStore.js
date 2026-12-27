@@ -514,6 +514,7 @@ registerStore("catalog_meta", {
     if (meta) databaseMeta = meta;
   },
   id: () => "meta",
+  startWith: () => [loadCatalogMeta()],
 });
 
 // Each backup holds a full copy of the catalogue, so load them only for the import pages.

@@ -35,9 +35,11 @@ export const usingDatabase = () => Boolean((process.env.MONGODB_URI || "").trim(
  * @param {(records: object[]) => void} options.apply  Replace the in-memory records.
  * @param {(record: object) => string} options.id  Unique id of a record.
  * @param {(path: string) => boolean} [options.onlyFor]  Load only for these request paths.
+ * @param {() => object[]} [options.startWith]  Records a new, empty database starts with. Without it
+ *   the collection starts empty, so test orders and accounts never reach a live site.
  */
-export const registerStore = (name, { read, apply, id, onlyFor = null }) => {
-  stores.set(name, { name, read, apply, id, onlyFor, version: null, loaded: false, synced: new Map() });
+export const registerStore = (name, { read, apply, id, onlyFor = null, startWith = null }) => {
+  stores.set(name, { name, read, apply, id, onlyFor, startWith, version: null, loaded: false, synced: new Map() });
 };
 
 export const UNAVAILABLE = {
@@ -57,9 +59,9 @@ const exclusive = (task) => {
 
 // ------------------------------------------------------------------ records <-> documents
 /** Snapshot of a store: Map of document id -> { json, pos }. `pos` keeps the list order. */
-const snapshot = (store) => {
+const snapshot = (store, records = store.read()) => {
   const next = new Map();
-  for (const record of store.read()) {
+  for (const record of records) {
     const base = String(store.id(record));
     let key = base;
     for (let n = 2; next.has(key); n += 1) key = `${base}~${n}`;
@@ -224,7 +226,8 @@ const ensureSeeded = async () => {
     if (mine) {
       console.log("[Persistence] Empty database: copying the starting data.");
       for (const store of stores.values()) {
-        const ops = [...snapshot(store)].map(([key, row]) => ({
+        if (!store.startWith) continue;
+        const ops = [...snapshot(store, store.startWith())].map(([key, row]) => ({
           updateOne: {
             filter: { _id: key },
             update: { $setOnInsert: { pos: row.pos, data: JSON.parse(row.json) } },
