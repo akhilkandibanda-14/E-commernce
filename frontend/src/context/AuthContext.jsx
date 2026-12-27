@@ -175,6 +175,12 @@ export const AuthProvider = ({ children, clerkEnabled = false }) => {
     setIsAuthModalOpen(false);
   };
 
+  // Email and Google sign-ins are separate. Without this, a Google session left open in the
+  // browser would replace an email customer, or sign someone back in after they signed out.
+  const endHiddenClerkSession = () => {
+    clerkActions?.endHiddenSession?.().catch((e) => console.warn("Clerk sign-out notice:", e));
+  };
+
   // Login handler for local seed/admin credentials
   const login = async (email, password, roleHint = null) => {
     setLoading(true);
@@ -194,6 +200,7 @@ export const AuthProvider = ({ children, clerkEnabled = false }) => {
       setUser(data.user);
       setToken(data.token);
       setIsAuthModalOpen(false);
+      if (data.user.role !== "admin") endHiddenClerkSession();
       return { success: true, user: data.user, token: data.token };
     } catch (err) {
       return { success: false, message: err.message };
@@ -221,6 +228,7 @@ export const AuthProvider = ({ children, clerkEnabled = false }) => {
       setUser(data.user);
       setToken(data.token);
       setIsAuthModalOpen(false);
+      if (data.user.role !== "admin") endHiddenClerkSession();
       return { success: true, user: data.user, token: data.token };
     } catch (err) {
       return { success: false, message: err.message };
@@ -245,6 +253,8 @@ export const AuthProvider = ({ children, clerkEnabled = false }) => {
   const logout = () => {
     if (user?.isClerk && clerkActions?.signOut) {
       clerkActions.signOut().catch((e) => console.warn("Clerk sign-out notice:", e));
+    } else {
+      endHiddenClerkSession();
     }
     setUser(null);
     setToken(null);
@@ -255,7 +265,7 @@ export const AuthProvider = ({ children, clerkEnabled = false }) => {
   const openClerkSignIn = (opts = {}) => {
     if (clerkActions?.openSignIn) {
       setIsAuthModalOpen(false);
-      clerkActions.openSignIn(opts);
+      clerkActions.openSignIn(opts).catch((e) => console.warn("Clerk sign-in notice:", e));
     } else {
       openAuthModal("user");
     }
@@ -264,7 +274,7 @@ export const AuthProvider = ({ children, clerkEnabled = false }) => {
   const openClerkSignUp = (opts = {}) => {
     if (clerkActions?.openSignUp) {
       setIsAuthModalOpen(false);
-      clerkActions.openSignUp(opts);
+      clerkActions.openSignUp(opts).catch((e) => console.warn("Clerk sign-in notice:", e));
     } else {
       openAuthModal("register");
     }

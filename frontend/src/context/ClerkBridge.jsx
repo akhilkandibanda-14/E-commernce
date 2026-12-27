@@ -12,14 +12,31 @@ export const ClerkBridge = ({ onClerkStateChange, registerClerkActions }) => {
   const { getToken, signOut } = useClerkAuth();
   const clerk = useClerk();
 
+  // Set while a Google session is open: hands that session to the shop again.
+  const resumeSessionRef = useRef(null);
+
   // Register Clerk UI triggers (Sign In, Sign Up, User Profile, Sign Out)
   useEffect(() => {
     if (typeof registerClerkActions === "function") {
+      // Clerk refuses to open its window while a Google session is still open, so the button
+      // would do nothing. Use that session, or end it if it no longer works.
+      const openWhenSignedOut = async (open) => {
+        if (clerk.user) {
+          if (await resumeSessionRef.current?.()) return;
+          await signOut(() => {});
+        }
+        open();
+      };
       registerClerkActions({
-        openSignIn: (opts = {}) => clerk.openSignIn(opts),
-        openSignUp: (opts = {}) => clerk.openSignUp(opts),
+        openSignIn: (opts = {}) => openWhenSignedOut(() => clerk.openSignIn(opts)),
+        openSignUp: (opts = {}) => openWhenSignedOut(() => clerk.openSignUp(opts)),
         openUserProfile: (opts = {}) => clerk.openUserProfile(opts),
         signOut: () => signOut(),
+        // For people signed in by email: end a Google session left open in this browser,
+        // without Clerk's redirect to the home page.
+        endHiddenSession: async () => {
+          if (clerk.user) await signOut(() => {});
+        },
         isClerkActive: true,
       });
     }
@@ -75,13 +92,16 @@ export const ClerkBridge = ({ onClerkStateChange, registerClerkActions }) => {
             token: token || null,
             isSignedIn: true,
           });
+          return Boolean(token) && !cancelled;
         })
         .catch((err) => {
           console.warn("[ClerkBridge] Could not retrieve session token:", err);
+          return false;
         });
     }
 
     if (isSignedIn && clerkUser) {
+      resumeSessionRef.current = syncSignedIn;
       syncSignedIn();
       // Clerk session tokens expire after about a minute. Refresh before that, and when the
       // tab comes back into view, so API calls always carry a valid token.
@@ -97,6 +117,7 @@ export const ClerkBridge = ({ onClerkStateChange, registerClerkActions }) => {
     // Ignore a token that resolves after the session already changed (e.g. sign-out mid-request).
     return () => {
       cancelled = true;
+      resumeSessionRef.current = null;
       clearInterval(refreshTimer);
       document.removeEventListener("visibilitychange", onVisible);
     };
