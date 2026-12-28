@@ -1,5 +1,5 @@
 // Auto-generated production catalog containing all products from corporate PDF catalogues
-import { matchesCategoryGroup } from "./categoryGroups";
+import { matchesCategoryGroup, matchesDressStyle } from "./categoryGroups";
 
 export const PRODUCTS_DATA = [
   {
@@ -51390,7 +51390,7 @@ export const getProductsByCategory = (category) => {
     return (
       p.category?.toLowerCase() === decoded ||
       matchesCategoryGroup(p, decoded) ||
-      p.style?.toLowerCase() === decoded ||
+      matchesDressStyle(p, decoded) ||
       p.subcategory?.toLowerCase() === decoded ||
       p.brand?.toLowerCase() === decoded
     );
@@ -51400,7 +51400,7 @@ export const getProductsByCategory = (category) => {
 export const getProductsByStyle = (style) => {
   if (!style || style === "all") return PRODUCTS_DATA;
   const decoded = decodeURIComponent(style).toLowerCase();
-  return PRODUCTS_DATA.filter((p) => p.style?.toLowerCase() === decoded);
+  return PRODUCTS_DATA.filter((p) => matchesDressStyle(p, decoded));
 };
 
 export const getNewArrivals = (limit = 4) => {

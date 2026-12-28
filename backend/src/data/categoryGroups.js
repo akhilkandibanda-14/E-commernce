@@ -17,3 +17,23 @@ const GROUPS = {
 export const matchesCategoryGroup = (product, category) =>
   Object.hasOwn(GROUPS, String(category).toLowerCase()) &&
   GROUPS[String(category).toLowerCase()](product);
+
+// Catalogue products are all saved with the style "corporate", so their type decides the dress style.
+const STYLE_TYPES = {
+  casual: ["round neck", "polo t-shirt", "hoodies", "sweatshirts", "jackets", "casual shirts", "jeans", "casual shoes"],
+  formal: ["formal shirts", "blazers", "neck ties"],
+  gym: ["track pants", "track suits", "shorts", "sports shoes"],
+};
+const isWorn = isIn("apparels", "footwear");
+
+/** True when the product belongs to the dress style. A style chosen in the admin panel wins over the type. */
+export const matchesDressStyle = (product, style) => {
+  const wanted = String(style).toLowerCase();
+  const saved = product.style?.toLowerCase() || "corporate";
+  if (saved !== "corporate" || wanted === "corporate") return saved === wanted;
+  return (
+    isWorn(product) &&
+    Object.hasOwn(STYLE_TYPES, wanted) &&
+    STYLE_TYPES[wanted].includes(product.subcategory?.toLowerCase())
+  );
+};

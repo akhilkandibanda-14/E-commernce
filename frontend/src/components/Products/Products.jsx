@@ -6,11 +6,12 @@ import LoadMoreProducts from "./LoadMoreProducts";
 import Path from "./Path";
 import { capitalize } from "../Helpers/Helpers";
 import { fetchProductsSafe, getAllProducts, searchProducts } from "../../data/products";
-import { matchesCategoryGroup } from "../../data/categoryGroups";
+import { matchesCategoryGroup, matchesDressStyle } from "../../data/categoryGroups";
 import { fetchAllProducts } from "../../utils/fetchAllProducts";
 import { STANDARDIZED_SIZES, normalizeSize } from "./SizeSelector";
 
 const BATCH_SIZE = 24;
+const DRESS_STYLES = ["casual", "formal", "party", "gym"];
 
 // Kept until the page is reloaded, so going back from a product returns to the same place:
 // the lists already downloaded, and how far each visit to this page had scrolled and filtered.
@@ -48,6 +49,8 @@ const Products = () => {
   if (visitKey !== location.key) {
     setVisitKey(location.key);
     setVisibleCount(savedViews.get(location.key)?.visibleCount || BATCH_SIZE);
+    // A dress style picked in one list would leave the next one empty (there are no casual bottles).
+    setSelectedStyle(savedViews.get(location.key)?.selectedStyle || styleQuery);
     if (loadedLists.has(listKey)) setProducts(loadedLists.get(listKey));
   }
 
@@ -61,6 +64,12 @@ const Products = () => {
     const maxVal = Math.max(...products.map((p) => Number(p.price) || 0));
     return Math.max(2000, Math.ceil(maxVal / 100) * 100);
   }, [products]);
+
+  // Only offer the dress styles this list has products for
+  const availableStyles = useMemo(
+    () => DRESS_STYLES.filter((style) => style === selectedStyle || products.some((p) => matchesDressStyle(p, style))),
+    [products, selectedStyle]
+  );
 
   // Determine if the current products view has items with apparel/standard sizes
   const hasSizedProducts = useMemo(() => {
@@ -213,8 +222,7 @@ const Products = () => {
         appliedSize.some((as) => normalizeSize(as) === normalizeSize(product.size)));
 
     const matchesStyle =
-      !selectedStyle ||
-      (product.style && product.style.toLowerCase() === selectedStyle.toLowerCase());
+      !selectedStyle || matchesDressStyle(product, selectedStyle);
 
     return matchesPrice && matchesSize && matchesStyle;
   };
@@ -319,8 +327,16 @@ const Products = () => {
           price={price}
           setPrice={setPrice}
           selectedStyle={selectedStyle}
+          stylesList={availableStyles}
           setSelectedStyle={(style) => {
             setSelectedStyle(style);
+            if (styleQuery) {
+              // The style came with the address, so the list itself has to change.
+              const next = new URLSearchParams(searchParams);
+              if (style) next.set("style", style);
+              else next.delete("style");
+              setSearchParams(next);
+            }
             showFirstBatch();
           }}
           clearAllFilters={clearAllFilters}

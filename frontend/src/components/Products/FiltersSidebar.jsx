@@ -13,12 +13,11 @@ const FiltersSidebar = ({
   setIsFilterOpen,
   selectedStyle,
   setSelectedStyle,
+  stylesList = [],
   clearAllFilters,
   catalogMaxPrice = 2000,
   showSizeFilter = true,
 }) => {
-  const stylesList = ["casual", "formal", "party", "gym"];
-
   const handlePriceKeyDown = (e) => {
     if (e.key === "Enter") {
       e.preventDefault();
@@ -74,23 +73,25 @@ const FiltersSidebar = ({
           </ul>
         </div>
 
-        <div className="filter-section filter-dress-style">
-          <h3>Dress Style</h3>
-          <div className="dress-style-chips">
-            {stylesList.map((style) => (
-              <button
-                key={style}
-                type="button"
-                className={`style-chip ${selectedStyle === style ? "active" : ""}`}
-                onClick={() => {
-                  setSelectedStyle(selectedStyle === style ? "" : style);
-                }}
-              >
-                {style.charAt(0).toUpperCase() + style.slice(1)}
-              </button>
-            ))}
+        {stylesList.length > 0 && (
+          <div className="filter-section filter-dress-style">
+            <h3>Dress Style</h3>
+            <div className="dress-style-chips">
+              {stylesList.map((style) => (
+                <button
+                  key={style}
+                  type="button"
+                  className={`style-chip ${selectedStyle === style ? "active" : ""}`}
+                  onClick={() => {
+                    setSelectedStyle(selectedStyle === style ? "" : style);
+                  }}
+                >
+                  {style.charAt(0).toUpperCase() + style.slice(1)}
+                </button>
+              ))}
+            </div>
           </div>
-        </div>
+        )}
 
         <div className="filter-price">
           <h3>Price Range (₹)</h3>

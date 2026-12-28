@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { normalizeSize, STANDARDIZED_SIZES } from "../src/routes/products.js";
 import { PRODUCTS } from "../src/data/products.js";
-import { matchesCategoryGroup } from "../src/data/categoryGroups.js";
+import { matchesCategoryGroup, matchesDressStyle } from "../src/data/categoryGroups.js";
 
 test("normalizeSize standardizes uppercase and lowercase size notations", () => {
   // Standard symbols
@@ -226,5 +226,22 @@ test("sidebar groups find products saved under the shop's own categories", () =>
   assert.deepEqual(ids("drinkware"), [4, 5]);
   assert.deepEqual(ids("Drinkware & Gifts"), [4, 5, 6]);
   assert.deepEqual(ids("Bags"), []);
+  assert.deepEqual(ids("constructor"), []);
+});
+
+test("dress styles follow the product type unless the admin chose a style", () => {
+  const items = [
+    { id: 1, category: "Apparels", subcategory: "POLO T-Shirt", style: "corporate" },
+    { id: 2, category: "Apparels", subcategory: "Formal Shirts", style: "corporate" },
+    { id: 3, category: "Footwear", subcategory: "Sports Shoes", style: "corporate" },
+    { id: 4, category: "Apparels", subcategory: "Blazers", style: "party" },
+    { id: 5, category: "Bottles", subcategory: "Aluminium", style: "corporate" },
+    { id: 6, category: "Apparels", subcategory: "Jeans" },
+  ];
+  const ids = (style) => items.filter((p) => matchesDressStyle(p, style)).map((p) => p.id);
+  assert.deepEqual(ids("Casual"), [1, 6]);
+  assert.deepEqual(ids("formal"), [2]);
+  assert.deepEqual(ids("gym"), [3]);
+  assert.deepEqual(ids("party"), [4]);
   assert.deepEqual(ids("constructor"), []);
 });

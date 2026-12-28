@@ -25,7 +25,7 @@ import {
   setImportLock,
   resetStoreForTesting,
 } from "../data/catalogStore.js";
-import { matchesCategoryGroup } from "../data/categoryGroups.js";
+import { matchesCategoryGroup, matchesDressStyle } from "../data/categoryGroups.js";
 import { registerStore } from "../data/persistence.js";
 
 export const STANDARDIZED_SIZES = [
@@ -202,7 +202,7 @@ router.get("/", validateCatalogQueryParams, (req, res) => {
     // Dress Style filter
     if (style && style !== "all") {
       const s = safeDecode(style).toLowerCase();
-      result = result.filter((p) => p.style?.toLowerCase() === s);
+      result = result.filter((p) => matchesDressStyle(p, s));
     }
 
     // Price range filter
@@ -309,7 +309,7 @@ router.get("/meta/styles", (req, res) => {
 
   const styles = styleDefaults.map((s) => ({
     ...s,
-    count: productsCatalog.filter((p) => p.style?.toLowerCase() === s.id).length,
+    count: productsCatalog.filter((p) => matchesDressStyle(p, s.id)).length,
   }));
 
   res.json({ success: true, styles });
