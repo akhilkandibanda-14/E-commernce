@@ -722,6 +722,24 @@
           "name": "Socks",
           "query": "Socks",
           "icon": "fa-solid fa-socks"
+        },
+        {
+          "id": "sub-apparel-12",
+          "name": "Formal Shirts",
+          "query": "Formal Shirts",
+          "icon": "fa-solid fa-shirt"
+        },
+        {
+          "id": "sub-apparel-13",
+          "name": "Blazers",
+          "query": "Blazers",
+          "icon": "fa-solid fa-user-tie"
+        },
+        {
+          "id": "sub-apparel-14",
+          "name": "Neck Ties",
+          "query": "Neck Ties",
+          "icon": "fa-brands fa-black-tie"
         }
       ]
     },

@@ -1,6 +1,6960 @@
 // Auto-generated production catalog containing all products from corporate PDF catalogues
 export const PRODUCTS_DATA = [
   {
+    "id": 30301,
+    "sku": "JJ-JOREN-WHITE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Joren Round Neck T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Joren Round Neck T-Shirt in White. Material: 100% Combed Cotton, 180 GSM. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Combed Cotton, 180 GSM",
+      "Colour: White",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Bio-washed",
+      "BCI sourced cotton (Better Cotton Initiative)",
+      "Elastic collar for comfort",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "White",
+      "Material": "100% Combed Cotton, 180 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-joren-white.webp",
+    "img": "/catalog/jack-jones/jj-joren-white.webp",
+    "images": [
+      "/catalog/jack-jones/jj-joren-white.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30302,
+    "sku": "JJ-JOREN-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Joren Round Neck T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Joren Round Neck T-Shirt in Black. Material: 100% Combed Cotton, 180 GSM. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Combed Cotton, 180 GSM",
+      "Colour: Black",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Bio-washed",
+      "BCI sourced cotton (Better Cotton Initiative)",
+      "Elastic collar for comfort",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "100% Combed Cotton, 180 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-joren-black.webp",
+    "img": "/catalog/jack-jones/jj-joren-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-joren-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30303,
+    "sku": "JJ-JOREN-MELANGE-GREY",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Joren Round Neck T-Shirt - Melange Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Joren Round Neck T-Shirt in Melange Grey. Material: 100% Combed Cotton, 180 GSM. Available in sizes XS, S, M, L, XL, XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Combed Cotton, 180 GSM",
+      "Colour: Melange Grey",
+      "Sizes: XS, S, M, L, XL, XXL",
+      "Bio-washed",
+      "BCI sourced cotton (Better Cotton Initiative)",
+      "Elastic collar for comfort",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Melange Grey",
+      "Material": "100% Combed Cotton, 180 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Melange Grey",
+        "hex": "#8a8d90"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-joren-melange-grey.webp",
+    "img": "/catalog/jack-jones/jj-joren-melange-grey.webp",
+    "images": [
+      "/catalog/jack-jones/jj-joren-melange-grey.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30304,
+    "sku": "JJ-ICERO-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Icero Dry-Fit Crew Neck T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Icero Dry-Fit Crew Neck T-Shirt in Black. Material: 100% Polyester, 150 GSM. Available in sizes S, M, L, XL, XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester, 150 GSM",
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL",
+      "Raglan sleeves",
+      "Moisture absorbing and quick dry",
+      "Super stretch"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "100% Polyester, 150 GSM",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-icero-black.webp",
+    "img": "/catalog/jack-jones/jj-icero-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-icero-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30305,
+    "sku": "JJ-PLAIN-POLO-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Plain Polo T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Plain Polo T-Shirt in Black. Material: 100% Cotton Pique, 230 GSM. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton Pique, 230 GSM",
+      "Colour: Black",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Honeycomb finish",
+      "BCI sourced cotton (Better Cotton Initiative)",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "100% Cotton Pique, 230 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-plain-polo-black.webp",
+    "img": "/catalog/jack-jones/jj-plain-polo-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-plain-polo-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30306,
+    "sku": "VM-PLAIN-POLO-BLACK",
+    "brand": "Vero Moda",
+    "title": "Vero Moda Women's Plain Polo T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Vero Moda Women's Plain Polo T-Shirt in Black. Material: 100% Cotton Pique, 210 GSM. Available in sizes XS, S, M, L, XL, XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton Pique, 210 GSM",
+      "Colour: Black",
+      "Sizes: XS, S, M, L, XL, XXL",
+      "Honeycomb finish",
+      "BCI sourced cotton (Better Cotton Initiative)",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Vero Moda",
+      "Color": "Black",
+      "Material": "100% Cotton Pique, 210 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/vero-moda/vm-plain-polo-black.webp",
+    "img": "/catalog/vero-moda/vm-plain-polo-black.webp",
+    "images": [
+      "/catalog/vero-moda/vm-plain-polo-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30307,
+    "sku": "JJ-PLAIN-POLO-WHITE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Plain Polo T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Plain Polo T-Shirt in White. Material: 100% Cotton Pique, 230 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton Pique, 230 GSM",
+      "Colour: White",
+      "Sizes: S, M, L, XL, XXL, 3XL",
+      "Honeycomb finish",
+      "BCI sourced cotton (Better Cotton Initiative)",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "White",
+      "Material": "100% Cotton Pique, 230 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-plain-polo-white.webp",
+    "img": "/catalog/jack-jones/jj-plain-polo-white.webp",
+    "images": [
+      "/catalog/jack-jones/jj-plain-polo-white.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30308,
+    "sku": "JJ-PLAIN-POLO-NAVY-BLUE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Plain Polo T-Shirt - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Plain Polo T-Shirt in Navy Blue. Material: 100% Cotton Pique, 230 GSM. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton Pique, 230 GSM",
+      "Colour: Navy Blue",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Honeycomb finish",
+      "BCI sourced cotton (Better Cotton Initiative)",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Navy Blue",
+      "Material": "100% Cotton Pique, 230 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1f2438"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-plain-polo-navy-blue.webp",
+    "img": "/catalog/jack-jones/jj-plain-polo-navy-blue.webp",
+    "images": [
+      "/catalog/jack-jones/jj-plain-polo-navy-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30309,
+    "sku": "VM-PLAIN-POLO-NAVY-BLUE",
+    "brand": "Vero Moda",
+    "title": "Vero Moda Women's Plain Polo T-Shirt - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Vero Moda Women's Plain Polo T-Shirt in Navy Blue. Material: 100% Cotton Pique, 210 GSM. Available in sizes XS, S, M, L, XL, XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton Pique, 210 GSM",
+      "Colour: Navy Blue",
+      "Sizes: XS, S, M, L, XL, XXL",
+      "Honeycomb finish",
+      "BCI sourced cotton (Better Cotton Initiative)",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Vero Moda",
+      "Color": "Navy Blue",
+      "Material": "100% Cotton Pique, 210 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1f2438"
+      }
+    ],
+    "image": "/catalog/vero-moda/vm-plain-polo-navy-blue.webp",
+    "img": "/catalog/vero-moda/vm-plain-polo-navy-blue.webp",
+    "images": [
+      "/catalog/vero-moda/vm-plain-polo-navy-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30310,
+    "sku": "JJ-PLAIN-POLO-LAVENDER-PURPLE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Plain Polo T-Shirt - Lavender Purple",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Plain Polo T-Shirt in Lavender Purple. Material: 100% Cotton Pique, 230 GSM. Available in sizes XS, S, M, L, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton Pique, 230 GSM",
+      "Colour: Lavender Purple",
+      "Sizes: XS, S, M, L, XXL, 3XL",
+      "Honeycomb finish",
+      "BCI sourced cotton (Better Cotton Initiative)",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Lavender Purple",
+      "Material": "100% Cotton Pique, 230 GSM",
+      "Sizes": "XS, S, M, L, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Lavender Purple",
+        "hex": "#c4b8d2"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-plain-polo-lavender-purple.webp",
+    "img": "/catalog/jack-jones/jj-plain-polo-lavender-purple.webp",
+    "images": [
+      "/catalog/jack-jones/jj-plain-polo-lavender-purple.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30311,
+    "sku": "JJ-JACQUARD-POLO-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Jacquard Polo T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Jacquard Polo T-Shirt in Black. Material: 100% Cotton Pique, 230 GSM. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton Pique, 230 GSM",
+      "Colour: Black",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Jacquard finish collar and sleeve",
+      "Bio-washed",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "100% Cotton Pique, 230 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-jacquard-polo-black.webp",
+    "img": "/catalog/jack-jones/jj-jacquard-polo-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-jacquard-polo-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30312,
+    "sku": "JJ-JACQUARD-POLO-WINE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Jacquard Polo T-Shirt - Wine",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Jacquard Polo T-Shirt in Wine. Material: 100% Cotton Pique, 230 GSM. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton Pique, 230 GSM",
+      "Colour: Wine",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Jacquard finish collar and sleeve",
+      "Bio-washed",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Wine",
+      "Material": "100% Cotton Pique, 230 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Wine",
+        "hex": "#4d1838"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-jacquard-polo-wine.webp",
+    "img": "/catalog/jack-jones/jj-jacquard-polo-wine.webp",
+    "images": [
+      "/catalog/jack-jones/jj-jacquard-polo-wine.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30313,
+    "sku": "VM-JACQUARD-POLO-WINE",
+    "brand": "Vero Moda",
+    "title": "Vero Moda Women's Jacquard Polo T-Shirt - Wine",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Vero Moda Women's Jacquard Polo T-Shirt in Wine. Material: 100% Cotton Pique, 210 GSM. Available in sizes XS, S, M, L, XL, XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton Pique, 210 GSM",
+      "Colour: Wine",
+      "Sizes: XS, S, M, L, XL, XXL",
+      "Jacquard finish collar and sleeve",
+      "Bio-washed",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Vero Moda",
+      "Color": "Wine",
+      "Material": "100% Cotton Pique, 210 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Wine",
+        "hex": "#4d1838"
+      }
+    ],
+    "image": "/catalog/vero-moda/vm-jacquard-polo-wine.webp",
+    "img": "/catalog/vero-moda/vm-jacquard-polo-wine.webp",
+    "images": [
+      "/catalog/vero-moda/vm-jacquard-polo-wine.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30314,
+    "sku": "JJ-JACQUARD-POLO-WHITE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Jacquard Polo T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Jacquard Polo T-Shirt in White. Material: 100% Cotton Pique, 230 GSM. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton Pique, 230 GSM",
+      "Colour: White",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Jacquard finish collar and sleeve",
+      "Bio-washed",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "White",
+      "Material": "100% Cotton Pique, 230 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-jacquard-polo-white.webp",
+    "img": "/catalog/jack-jones/jj-jacquard-polo-white.webp",
+    "images": [
+      "/catalog/jack-jones/jj-jacquard-polo-white.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30315,
+    "sku": "VM-JACQUARD-POLO-WHITE",
+    "brand": "Vero Moda",
+    "title": "Vero Moda Women's Jacquard Polo T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Vero Moda Women's Jacquard Polo T-Shirt in White. Material: 100% Cotton Pique, 210 GSM. Available in sizes XS, S, M, L, XL, XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton Pique, 210 GSM",
+      "Colour: White",
+      "Sizes: XS, S, M, L, XL, XXL",
+      "Jacquard finish collar and sleeve",
+      "Bio-washed",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Vero Moda",
+      "Color": "White",
+      "Material": "100% Cotton Pique, 210 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/vero-moda/vm-jacquard-polo-white.webp",
+    "img": "/catalog/vero-moda/vm-jacquard-polo-white.webp",
+    "images": [
+      "/catalog/vero-moda/vm-jacquard-polo-white.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30316,
+    "sku": "JJ-INTERLOCK-POLO-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Interlock Polo T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Interlock Polo T-Shirt in Black. Material: 100% Cotton Double Knit, 210 GSM. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton Double Knit, 210 GSM",
+      "Colour: Black",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Soft and breathable",
+      "Lightweight fabric",
+      "Easy to iron"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "100% Cotton Double Knit, 210 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-interlock-polo-black.webp",
+    "img": "/catalog/jack-jones/jj-interlock-polo-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-interlock-polo-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30317,
+    "sku": "JJ-INTERLOCK-POLO-NAVY-BLUE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Interlock Polo T-Shirt - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Interlock Polo T-Shirt in Navy Blue. Material: 100% Cotton Double Knit, 210 GSM. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton Double Knit, 210 GSM",
+      "Colour: Navy Blue",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Soft and breathable",
+      "Lightweight fabric",
+      "Easy to iron"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Navy Blue",
+      "Material": "100% Cotton Double Knit, 210 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1f2438"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-interlock-polo-navy-blue.webp",
+    "img": "/catalog/jack-jones/jj-interlock-polo-navy-blue.webp",
+    "images": [
+      "/catalog/jack-jones/jj-interlock-polo-navy-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30318,
+    "sku": "JJ-VIKTOR-POLO-GREY",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Viktor Dual Tone Polo T-Shirt - Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Viktor Dual Tone Polo T-Shirt in Grey. Material: 100% Cotton Pique, 230 GSM. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton Pique, 230 GSM",
+      "Colour: Grey",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Dual tone effect",
+      "Yarn dyed",
+      "Bio-washed"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Grey",
+      "Material": "100% Cotton Pique, 230 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Grey",
+        "hex": "#8b8c8e"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-viktor-polo-grey.webp",
+    "img": "/catalog/jack-jones/jj-viktor-polo-grey.webp",
+    "images": [
+      "/catalog/jack-jones/jj-viktor-polo-grey.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30319,
+    "sku": "JJ-VIKTOR-POLO-LIGHT-BLUE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Viktor Dual Tone Polo T-Shirt - Light Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Viktor Dual Tone Polo T-Shirt in Light Blue. Material: 100% Cotton Pique, 230 GSM. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton Pique, 230 GSM",
+      "Colour: Light Blue",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Dual tone effect",
+      "Yarn dyed",
+      "Bio-washed"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Light Blue",
+      "Material": "100% Cotton Pique, 230 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Light Blue",
+        "hex": "#a9b8dc"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-viktor-polo-light-blue.webp",
+    "img": "/catalog/jack-jones/jj-viktor-polo-light-blue.webp",
+    "images": [
+      "/catalog/jack-jones/jj-viktor-polo-light-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30320,
+    "sku": "JJ-ATLANTA-POLO-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Atlanta Polo T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Atlanta Polo T-Shirt in Black. Material: 88% Cotton 12% Polyester Pique Knit, 240 GSM. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 88% Cotton 12% Polyester Pique Knit, 240 GSM",
+      "Colour: Black",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Color-Lock technology (near-zero bleed)",
+      "Bio-washed",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "88% Cotton 12% Polyester Pique Knit, 240 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-atlanta-polo-black.webp",
+    "img": "/catalog/jack-jones/jj-atlanta-polo-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-atlanta-polo-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30321,
+    "sku": "JJ-ATLANTA-POLO-NAVY-BLUE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Atlanta Polo T-Shirt - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Atlanta Polo T-Shirt in Navy Blue. Material: 88% Cotton 12% Polyester Pique Knit, 240 GSM. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 88% Cotton 12% Polyester Pique Knit, 240 GSM",
+      "Colour: Navy Blue",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Color-Lock technology (near-zero bleed)",
+      "Bio-washed",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Navy Blue",
+      "Material": "88% Cotton 12% Polyester Pique Knit, 240 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1f2438"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-atlanta-polo-navy-blue.webp",
+    "img": "/catalog/jack-jones/jj-atlanta-polo-navy-blue.webp",
+    "images": [
+      "/catalog/jack-jones/jj-atlanta-polo-navy-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30322,
+    "sku": "JJ-COOLMAX-POLO-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones CoolMax Polo T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones CoolMax Polo T-Shirt in Black. Material: 60% Cotton 40% Polyester, 170 GSM. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 170 GSM",
+      "Colour: Black",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "CoolMax technology",
+      "Moisture-activated cooling",
+      "Safe on skin, soft to the touch"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "60% Cotton 40% Polyester, 170 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-coolmax-polo-black.webp",
+    "img": "/catalog/jack-jones/jj-coolmax-polo-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-coolmax-polo-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30323,
+    "sku": "JJ-AUSTIN-JACKET-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Austin Jacket - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Austin Jacket in Black. Material: 60% Cotton 40% Polyester, 280 GSM. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 280 GSM",
+      "Colour: Black",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Soft and luxurious hand feel",
+      "Bio-washed",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "60% Cotton 40% Polyester, 280 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-austin-jacket-black.webp",
+    "img": "/catalog/jack-jones/jj-austin-jacket-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-austin-jacket-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30324,
+    "sku": "VM-AUSTIN-JACKET-BLACK",
+    "brand": "Vero Moda",
+    "title": "Vero Moda Women's Austin Jacket - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Vero Moda Women's Austin Jacket in Black. Material: 60% Cotton 40% Polyester, 280 GSM. Available in sizes XS, S, M, L, XL, XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 280 GSM",
+      "Colour: Black",
+      "Sizes: XS, S, M, L, XL, XXL",
+      "Soft and luxurious hand feel",
+      "Bio-washed",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Vero Moda",
+      "Color": "Black",
+      "Material": "60% Cotton 40% Polyester, 280 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/vero-moda/vm-austin-jacket-black.webp",
+    "img": "/catalog/vero-moda/vm-austin-jacket-black.webp",
+    "images": [
+      "/catalog/vero-moda/vm-austin-jacket-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30325,
+    "sku": "VM-AUSTIN-JACKET-CHARCOAL-MELANGE-GREY",
+    "brand": "Vero Moda",
+    "title": "Vero Moda Women's Austin Jacket - Charcoal Melange Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Vero Moda Women's Austin Jacket in Charcoal Melange Grey. Material: 60% Cotton 40% Polyester, 280 GSM. Available in sizes XS, S, M, L, XL, XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 280 GSM",
+      "Colour: Charcoal Melange Grey",
+      "Sizes: XS, S, M, L, XL, XXL",
+      "Soft and luxurious hand feel",
+      "Bio-washed",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Vero Moda",
+      "Color": "Charcoal Melange Grey",
+      "Material": "60% Cotton 40% Polyester, 280 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal Melange Grey",
+        "hex": "#5d5e63"
+      }
+    ],
+    "image": "/catalog/vero-moda/vm-austin-jacket-charcoal-melange-grey.webp",
+    "img": "/catalog/vero-moda/vm-austin-jacket-charcoal-melange-grey.webp",
+    "images": [
+      "/catalog/vero-moda/vm-austin-jacket-charcoal-melange-grey.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30326,
+    "sku": "JJ-AUSTIN-ZIP-HOODIE-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Austin Zip Hoodie - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Austin Zip Hoodie in Black. Material: 60% Cotton 40% Polyester, 280 GSM. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 280 GSM",
+      "Colour: Black",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Soft and luxurious hand feel",
+      "Bio-washed",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "60% Cotton 40% Polyester, 280 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-austin-zip-hoodie-black.webp",
+    "img": "/catalog/jack-jones/jj-austin-zip-hoodie-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-austin-zip-hoodie-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30327,
+    "sku": "JJ-AUSTIN-ZIP-HOODIE-PETROL",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Austin Zip Hoodie - Petrol",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Austin Zip Hoodie in Petrol. Material: 60% Cotton 40% Polyester, 280 GSM. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 280 GSM",
+      "Colour: Petrol",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Soft and luxurious hand feel",
+      "Bio-washed",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Petrol",
+      "Material": "60% Cotton 40% Polyester, 280 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Petrol",
+        "hex": "#2b5f5d"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-austin-zip-hoodie-petrol.webp",
+    "img": "/catalog/jack-jones/jj-austin-zip-hoodie-petrol.webp",
+    "images": [
+      "/catalog/jack-jones/jj-austin-zip-hoodie-petrol.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30328,
+    "sku": "JJ-VILMAR-WINDCHEATER-JACKET-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Vilmar Windcheater Jacket - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Vilmar Windcheater Jacket in Black. Material: 100% Polyester 50D x 50D, 90 GSM. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester 50D x 50D, 90 GSM",
+      "Colour: Black",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Windproof",
+      "Water resistant with PU coating",
+      "Strong grip pullers"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "100% Polyester 50D x 50D, 90 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-vilmar-windcheater-jacket-black.webp",
+    "img": "/catalog/jack-jones/jj-vilmar-windcheater-jacket-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-vilmar-windcheater-jacket-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30329,
+    "sku": "JJ-VILMAR-WINDCHEATER-JACKET-NAVY-BLUE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Vilmar Windcheater Jacket - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Vilmar Windcheater Jacket in Navy Blue. Material: 100% Polyester 50D x 50D, 90 GSM. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester 50D x 50D, 90 GSM",
+      "Colour: Navy Blue",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Windproof",
+      "Water resistant with PU coating",
+      "Strong grip pullers"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Navy Blue",
+      "Material": "100% Polyester 50D x 50D, 90 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1f2438"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-vilmar-windcheater-jacket-navy-blue.webp",
+    "img": "/catalog/jack-jones/jj-vilmar-windcheater-jacket-navy-blue.webp",
+    "images": [
+      "/catalog/jack-jones/jj-vilmar-windcheater-jacket-navy-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30330,
+    "sku": "JJ-BONDED-FLEECE-JACKET-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Bonded Fleece Jacket - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Bonded Fleece Jacket in Black. Material: 100% Polyester, 395 GSM. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester, 395 GSM",
+      "Colour: Black",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Fleece-backed for warmth",
+      "Full-length premium zipper with chin guard",
+      "Dry fit and lightweight"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "100% Polyester, 395 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-bonded-fleece-jacket-black.webp",
+    "img": "/catalog/jack-jones/jj-bonded-fleece-jacket-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-bonded-fleece-jacket-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30331,
+    "sku": "JJ-KORNAD-PUFFER-JACKET-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Kornad Puffer Jacket - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Kornad Puffer Jacket in Black. Material: 100% Polyester. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Black",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Soft padding with diamond cut effect",
+      "PFC free",
+      "Strong grip pullers"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "100% Polyester",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-kornad-puffer-jacket-black.webp",
+    "img": "/catalog/jack-jones/jj-kornad-puffer-jacket-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-kornad-puffer-jacket-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30332,
+    "sku": "JJ-DANIEL-KNIT-BLAZER-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Daniel Knit Blazer - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Blazers",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Daniel Knit Blazer in Black. Material: 98% Polyester 2% Spandex Knit, 100% Polyester lining. Available in sizes XS, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 98% Polyester 2% Spandex Knit, 100% Polyester lining",
+      "Colour: Black",
+      "Sizes: XS, M, L, XL, XXL, 3XL",
+      "Notch lapel, tailored fit",
+      "Contrast lined pocket square",
+      "2 outer pockets and 1 inner pocket",
+      "Includes hanger and cover"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "98% Polyester 2% Spandex Knit, 100% Polyester lining",
+      "Sizes": "XS, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-daniel-knit-blazer-black.webp",
+    "img": "/catalog/jack-jones/jj-daniel-knit-blazer-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-daniel-knit-blazer-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30333,
+    "sku": "JJ-NASHVILLE-TRACK-PANTS-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Nashville Track Pants - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Track Pants",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Nashville Track Pants in Black. Material: 100% Polyester, 220 GSM. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester, 220 GSM",
+      "Colour: Black",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Texture finish",
+      "Dry fit and lightweight",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "100% Polyester, 220 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-nashville-track-pants-black.webp",
+    "img": "/catalog/jack-jones/jj-nashville-track-pants-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-nashville-track-pants-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30334,
+    "sku": "JJ-NASHVILLE-TRACK-PANTS-NAVY-BLUE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Nashville Track Pants - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Track Pants",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Nashville Track Pants in Navy Blue. Material: 100% Polyester, 220 GSM. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester, 220 GSM",
+      "Colour: Navy Blue",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Texture finish",
+      "Dry fit and lightweight",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Navy Blue",
+      "Material": "100% Polyester, 220 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1f2438"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-nashville-track-pants-navy-blue.webp",
+    "img": "/catalog/jack-jones/jj-nashville-track-pants-navy-blue.webp",
+    "images": [
+      "/catalog/jack-jones/jj-nashville-track-pants-navy-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30335,
+    "sku": "JJ-DEMIAN-PRO-SHIRT-WHITE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Demian Pro Formal Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Formal Shirts",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Demian Pro Formal Shirt in White. Material: 100% Cotton, 60s Satin. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton, 60s Satin",
+      "Colour: White",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "2-way stretch",
+      "Smooth satin sheen",
+      "Bio-washed",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "White",
+      "Material": "100% Cotton, 60s Satin",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-demian-pro-shirt-white.webp",
+    "img": "/catalog/jack-jones/jj-demian-pro-shirt-white.webp",
+    "images": [
+      "/catalog/jack-jones/jj-demian-pro-shirt-white.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30336,
+    "sku": "VM-CARLINE-SHIRT-BARELY-PINK",
+    "brand": "Vero Moda",
+    "title": "Vero Moda Women's Carline Formal Shirt - Barely Pink",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Formal Shirts",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Vero Moda Women's Carline Formal Shirt in Barely Pink. Material: 98% Cotton 2% Elastane Satin Stretch. Available in sizes XS, S, M, L, XL, XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 98% Cotton 2% Elastane Satin Stretch",
+      "Colour: Barely Pink",
+      "Sizes: XS, S, M, L, XL, XXL",
+      "2-way stretch",
+      "Smooth satin sheen",
+      "Bio-washed",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Vero Moda",
+      "Color": "Barely Pink",
+      "Material": "98% Cotton 2% Elastane Satin Stretch",
+      "Sizes": "XS, S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Barely Pink",
+        "hex": "#f3e6ea"
+      }
+    ],
+    "image": "/catalog/vero-moda/vm-carline-shirt-barely-pink.webp",
+    "img": "/catalog/vero-moda/vm-carline-shirt-barely-pink.webp",
+    "images": [
+      "/catalog/vero-moda/vm-carline-shirt-barely-pink.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30337,
+    "sku": "JJ-MADD-POLO-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Madd Polo T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Madd Polo T-Shirt in Black. Material: 60% Cotton 40% Polyester Pique, 230 GSM. Available in sizes S, M. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester Pique, 230 GSM",
+      "Colour: Black",
+      "Sizes: S, M",
+      "Wrinkle resistant",
+      "Anti-pilling",
+      "Moisture absorbing"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "60% Cotton 40% Polyester Pique, 230 GSM",
+      "Sizes": "S, M"
+    },
+    "sizes": [
+      "S",
+      "M"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-madd-polo-black.webp",
+    "img": "/catalog/jack-jones/jj-madd-polo-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-madd-polo-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30338,
+    "sku": "JJ-MADD-POLO-WHITE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Madd Polo T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Madd Polo T-Shirt in White. Material: 60% Cotton 40% Polyester Pique, 230 GSM. Available in sizes S, M, L, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester Pique, 230 GSM",
+      "Colour: White",
+      "Sizes: S, M, L, XXL, 3XL",
+      "Wrinkle resistant",
+      "Anti-pilling",
+      "Moisture absorbing"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "White",
+      "Material": "60% Cotton 40% Polyester Pique, 230 GSM",
+      "Sizes": "S, M, L, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-madd-polo-white.webp",
+    "img": "/catalog/jack-jones/jj-madd-polo-white.webp",
+    "images": [
+      "/catalog/jack-jones/jj-madd-polo-white.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30339,
+    "sku": "JJ-ICERO-WHITE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Icero Dry-Fit Crew Neck T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Icero Dry-Fit Crew Neck T-Shirt in White. Material: 100% Polyester, 150 GSM. Available in size S. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester, 150 GSM",
+      "Colour: White",
+      "Sizes: S",
+      "Raglan sleeves",
+      "Moisture absorbing and quick dry",
+      "Super stretch"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "White",
+      "Material": "100% Polyester, 150 GSM",
+      "Sizes": "S"
+    },
+    "sizes": [
+      "S"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-icero-white.webp",
+    "img": "/catalog/jack-jones/jj-icero-white.webp",
+    "images": [
+      "/catalog/jack-jones/jj-icero-white.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30340,
+    "sku": "JJ-JOREN-NAVY-BLUE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Joren Round Neck T-Shirt - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Joren Round Neck T-Shirt in Navy Blue. Material: 100% Combed Cotton, 180 GSM. Available in sizes XS, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Combed Cotton, 180 GSM",
+      "Colour: Navy Blue",
+      "Sizes: XS, M, L, XL, XXL, 3XL",
+      "Bio-washed",
+      "BCI sourced cotton (Better Cotton Initiative)",
+      "Elastic collar for comfort",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Navy Blue",
+      "Material": "100% Combed Cotton, 180 GSM",
+      "Sizes": "XS, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1f2438"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-joren-navy-blue.webp",
+    "img": "/catalog/jack-jones/jj-joren-navy-blue.webp",
+    "images": [
+      "/catalog/jack-jones/jj-joren-navy-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30341,
+    "sku": "JJ-PLAIN-POLO-ELECTRIC-BLUE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Plain Polo T-Shirt - Electric Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Plain Polo T-Shirt in Electric Blue. Material: 100% Cotton Pique, 230 GSM. Available in sizes XS, S, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton Pique, 230 GSM",
+      "Colour: Electric Blue",
+      "Sizes: XS, S, XXL, 3XL",
+      "Honeycomb finish",
+      "BCI sourced cotton (Better Cotton Initiative)",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Electric Blue",
+      "Material": "100% Cotton Pique, 230 GSM",
+      "Sizes": "XS, S, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Electric Blue",
+        "hex": "#2f62ad"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-plain-polo-electric-blue.webp",
+    "img": "/catalog/jack-jones/jj-plain-polo-electric-blue.webp",
+    "images": [
+      "/catalog/jack-jones/jj-plain-polo-electric-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30342,
+    "sku": "JJ-PLAIN-POLO-RED",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Plain Polo T-Shirt - Red",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Plain Polo T-Shirt in Red. Material: 100% Cotton Pique, 230 GSM. Available in sizes XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton Pique, 230 GSM",
+      "Colour: Red",
+      "Sizes: XL, XXL, 3XL",
+      "Honeycomb finish",
+      "BCI sourced cotton (Better Cotton Initiative)",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Red",
+      "Material": "100% Cotton Pique, 230 GSM",
+      "Sizes": "XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#c81020"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-plain-polo-red.webp",
+    "img": "/catalog/jack-jones/jj-plain-polo-red.webp",
+    "images": [
+      "/catalog/jack-jones/jj-plain-polo-red.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30343,
+    "sku": "JJ-JACQUARD-POLO-YELLOW",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Jacquard Tipping Polo T-Shirt - Yellow",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Jacquard Tipping Polo T-Shirt in Yellow. Material: 100% Cotton Pique, 230 GSM. Available in sizes XS, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton Pique, 230 GSM",
+      "Colour: Yellow",
+      "Sizes: XS, XXL, 3XL",
+      "Jacquard finish collar and sleeve with tipping",
+      "Bio-washed",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Yellow",
+      "Material": "100% Cotton Pique, 230 GSM",
+      "Sizes": "XS, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Yellow",
+        "hex": "#f0d98a"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-jacquard-polo-yellow.webp",
+    "img": "/catalog/jack-jones/jj-jacquard-polo-yellow.webp",
+    "images": [
+      "/catalog/jack-jones/jj-jacquard-polo-yellow.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30344,
+    "sku": "JJ-COOLMAX-POLO-WHITE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones CoolMax Polo T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones CoolMax Polo T-Shirt in White. Material: 60% Cotton 40% Polyester, 170 GSM. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 170 GSM",
+      "Colour: White",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "CoolMax technology",
+      "Moisture-activated cooling",
+      "Safe on skin, soft to the touch"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "White",
+      "Material": "60% Cotton 40% Polyester, 170 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-coolmax-polo-white.webp",
+    "img": "/catalog/jack-jones/jj-coolmax-polo-white.webp",
+    "images": [
+      "/catalog/jack-jones/jj-coolmax-polo-white.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30345,
+    "sku": "JJ-COOLMAX-POLO-NAVY-BLUE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones CoolMax Polo T-Shirt - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones CoolMax Polo T-Shirt in Navy Blue. Material: 60% Cotton 40% Polyester, 170 GSM. Available in sizes XS, S, M, L, XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 170 GSM",
+      "Colour: Navy Blue",
+      "Sizes: XS, S, M, L, XL",
+      "CoolMax technology",
+      "Moisture-activated cooling",
+      "Safe on skin, soft to the touch"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Navy Blue",
+      "Material": "60% Cotton 40% Polyester, 170 GSM",
+      "Sizes": "XS, S, M, L, XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1f2438"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-coolmax-polo-navy-blue.webp",
+    "img": "/catalog/jack-jones/jj-coolmax-polo-navy-blue.webp",
+    "images": [
+      "/catalog/jack-jones/jj-coolmax-polo-navy-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30346,
+    "sku": "JJ-INTERLOCK-POLO-TEAL-BLUE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Interlock Polo T-Shirt - Teal Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Interlock Polo T-Shirt in Teal Blue. Material: 100% Cotton Double Knit, 210 GSM. Available in sizes XS, XL, XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton Double Knit, 210 GSM",
+      "Colour: Teal Blue",
+      "Sizes: XS, XL, XXL",
+      "Soft and breathable",
+      "Lightweight fabric",
+      "Easy to iron"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Teal Blue",
+      "Material": "100% Cotton Double Knit, 210 GSM",
+      "Sizes": "XS, XL, XXL"
+    },
+    "sizes": [
+      "XS",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Teal Blue",
+        "hex": "#4c869f"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-interlock-polo-teal-blue.webp",
+    "img": "/catalog/jack-jones/jj-interlock-polo-teal-blue.webp",
+    "images": [
+      "/catalog/jack-jones/jj-interlock-polo-teal-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30347,
+    "sku": "JJ-INTERLOCK-POLO-OLIVE-GREEN",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Interlock Polo T-Shirt - Olive Green",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Interlock Polo T-Shirt in Olive Green. Material: 100% Cotton Double Knit, 210 GSM. Available in sizes XS, S, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton Double Knit, 210 GSM",
+      "Colour: Olive Green",
+      "Sizes: XS, S, XL, XXL, 3XL",
+      "Soft and breathable",
+      "Lightweight fabric",
+      "Easy to iron"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Olive Green",
+      "Material": "100% Cotton Double Knit, 210 GSM",
+      "Sizes": "XS, S, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Olive Green",
+        "hex": "#4a4d33"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-interlock-polo-olive-green.webp",
+    "img": "/catalog/jack-jones/jj-interlock-polo-olive-green.webp",
+    "images": [
+      "/catalog/jack-jones/jj-interlock-polo-olive-green.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30348,
+    "sku": "JJ-DEMIAN-SHIRT-WHITE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Demian Formal Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Formal Shirts",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Demian Formal Shirt in White. Material: 98% Cotton 2% Elastane Satin Stretch. Available in sizes XS, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 98% Cotton 2% Elastane Satin Stretch",
+      "Colour: White",
+      "Sizes: XS, XXL, 3XL",
+      "2-way stretch",
+      "Smooth satin sheen",
+      "Bio-washed",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "White",
+      "Material": "98% Cotton 2% Elastane Satin Stretch",
+      "Sizes": "XS, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-demian-shirt-white.webp",
+    "img": "/catalog/jack-jones/jj-demian-shirt-white.webp",
+    "images": [
+      "/catalog/jack-jones/jj-demian-shirt-white.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30349,
+    "sku": "VM-CARLINE-SHIRT-WHITE",
+    "brand": "Vero Moda",
+    "title": "Vero Moda Women's Carline Formal Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Formal Shirts",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Vero Moda Women's Carline Formal Shirt in White. Material: 98% Cotton 2% Elastane Satin Stretch. Available in sizes S, M, XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 98% Cotton 2% Elastane Satin Stretch",
+      "Colour: White",
+      "Sizes: S, M, XXL",
+      "2-way stretch",
+      "Smooth satin sheen",
+      "Bio-washed",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Vero Moda",
+      "Color": "White",
+      "Material": "98% Cotton 2% Elastane Satin Stretch",
+      "Sizes": "S, M, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/vero-moda/vm-carline-shirt-white.webp",
+    "img": "/catalog/vero-moda/vm-carline-shirt-white.webp",
+    "images": [
+      "/catalog/vero-moda/vm-carline-shirt-white.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30350,
+    "sku": "JJ-DEMIAN-SHIRT-LIGHT-BLUE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Demian Formal Shirt - Light Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Formal Shirts",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Demian Formal Shirt in Light Blue. Material: 98% Cotton 2% Elastane Satin Stretch. Available in sizes XS, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 98% Cotton 2% Elastane Satin Stretch",
+      "Colour: Light Blue",
+      "Sizes: XS, L, XL, XXL, 3XL",
+      "2-way stretch",
+      "Smooth satin sheen",
+      "Bio-washed",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Light Blue",
+      "Material": "98% Cotton 2% Elastane Satin Stretch",
+      "Sizes": "XS, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Light Blue",
+        "hex": "#a9b8dc"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-demian-shirt-light-blue.webp",
+    "img": "/catalog/jack-jones/jj-demian-shirt-light-blue.webp",
+    "images": [
+      "/catalog/jack-jones/jj-demian-shirt-light-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30351,
+    "sku": "JJ-DEMIAN-SHIRT-MIRAGE-GREY",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Demian Formal Shirt - Mirage Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Formal Shirts",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Demian Formal Shirt in Mirage Grey. Material: 98% Cotton 2% Elastane Satin Stretch. Available in sizes L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 98% Cotton 2% Elastane Satin Stretch",
+      "Colour: Mirage Grey",
+      "Sizes: L, XL, XXL, 3XL",
+      "2-way stretch",
+      "Smooth satin sheen",
+      "Bio-washed",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Mirage Grey",
+      "Material": "98% Cotton 2% Elastane Satin Stretch",
+      "Sizes": "L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Mirage Grey",
+        "hex": "#e2e3e4"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-demian-shirt-mirage-grey.webp",
+    "img": "/catalog/jack-jones/jj-demian-shirt-mirage-grey.webp",
+    "images": [
+      "/catalog/jack-jones/jj-demian-shirt-mirage-grey.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30352,
+    "sku": "JJ-DEMIAN-SHIRT-PETAL-PURPLE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Demian Formal Shirt - Petal Purple",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Formal Shirts",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Demian Formal Shirt in Petal Purple. Material: 98% Cotton 2% Elastane Satin Stretch. Available in sizes L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 98% Cotton 2% Elastane Satin Stretch",
+      "Colour: Petal Purple",
+      "Sizes: L, XL, XXL, 3XL",
+      "2-way stretch",
+      "Smooth satin sheen",
+      "Bio-washed",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Petal Purple",
+      "Material": "98% Cotton 2% Elastane Satin Stretch",
+      "Sizes": "L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Petal Purple",
+        "hex": "#e4d8ea"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-demian-shirt-petal-purple.webp",
+    "img": "/catalog/jack-jones/jj-demian-shirt-petal-purple.webp",
+    "images": [
+      "/catalog/jack-jones/jj-demian-shirt-petal-purple.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30353,
+    "sku": "JJ-DEMIAN-SHIRT-BARELY-PINK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Demian Formal Shirt - Barely Pink",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Formal Shirts",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Demian Formal Shirt in Barely Pink. Material: 98% Cotton 2% Elastane Satin Stretch. Available in sizes XS, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 98% Cotton 2% Elastane Satin Stretch",
+      "Colour: Barely Pink",
+      "Sizes: XS, L, XL, XXL, 3XL",
+      "2-way stretch",
+      "Smooth satin sheen",
+      "Bio-washed",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Barely Pink",
+      "Material": "98% Cotton 2% Elastane Satin Stretch",
+      "Sizes": "XS, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Barely Pink",
+        "hex": "#f3e6ea"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-demian-shirt-barely-pink.webp",
+    "img": "/catalog/jack-jones/jj-demian-shirt-barely-pink.webp",
+    "images": [
+      "/catalog/jack-jones/jj-demian-shirt-barely-pink.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30354,
+    "sku": "JJ-NASHVILLE-TRACK-JACKET-NAVY-BLUE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Nashville Track Jacket - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Nashville Track Jacket in Navy Blue. Material: 100% Polyester, 220 GSM. Available in sizes XS, S, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester, 220 GSM",
+      "Colour: Navy Blue",
+      "Sizes: XS, S, XXL, 3XL",
+      "Texture finish",
+      "Dry fit and lightweight",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Navy Blue",
+      "Material": "100% Polyester, 220 GSM",
+      "Sizes": "XS, S, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1f2438"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-nashville-track-jacket-navy-blue.webp",
+    "img": "/catalog/jack-jones/jj-nashville-track-jacket-navy-blue.webp",
+    "images": [
+      "/catalog/jack-jones/jj-nashville-track-jacket-navy-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30355,
+    "sku": "JJ-NASHVILLE-TRACK-JACKET-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Nashville Track Jacket - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Nashville Track Jacket in Black. Material: 100% Polyester, 220 GSM. Available in size S. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester, 220 GSM",
+      "Colour: Black",
+      "Sizes: S",
+      "Texture finish",
+      "Dry fit and lightweight",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "100% Polyester, 220 GSM",
+      "Sizes": "S"
+    },
+    "sizes": [
+      "S"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-nashville-track-jacket-black.webp",
+    "img": "/catalog/jack-jones/jj-nashville-track-jacket-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-nashville-track-jacket-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30356,
+    "sku": "JJ-ASGER-HOODIE-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Asger Hoodie - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Asger Hoodie in Black. Material: 100% Polyester, 220 GSM. Available in sizes XS, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester, 220 GSM",
+      "Colour: Black",
+      "Sizes: XS, 3XL",
+      "Kangaroo pocket",
+      "Soft and smooth fabric",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "100% Polyester, 220 GSM",
+      "Sizes": "XS, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-asger-hoodie-black.webp",
+    "img": "/catalog/jack-jones/jj-asger-hoodie-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-asger-hoodie-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30357,
+    "sku": "JJ-ASGER-HOODIE-NAVY-BLUE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Asger Hoodie - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Asger Hoodie in Navy Blue. Material: 100% Polyester, 220 GSM. Available in sizes XS, M, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester, 220 GSM",
+      "Colour: Navy Blue",
+      "Sizes: XS, M, XL, XXL, 3XL",
+      "Kangaroo pocket",
+      "Soft and smooth fabric",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Navy Blue",
+      "Material": "100% Polyester, 220 GSM",
+      "Sizes": "XS, M, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "M",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1f2438"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-asger-hoodie-navy-blue.webp",
+    "img": "/catalog/jack-jones/jj-asger-hoodie-navy-blue.webp",
+    "images": [
+      "/catalog/jack-jones/jj-asger-hoodie-navy-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30358,
+    "sku": "JJ-AUSTIN-JACKET-CHARCOAL-MELANGE-GREY",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Austin Jacket - Charcoal Melange Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Austin Jacket in Charcoal Melange Grey. Material: 60% Cotton 40% Polyester, 280 GSM. Available in sizes M, XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 280 GSM",
+      "Colour: Charcoal Melange Grey",
+      "Sizes: M, XXL",
+      "Soft and luxurious hand feel",
+      "Bio-washed",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Charcoal Melange Grey",
+      "Material": "60% Cotton 40% Polyester, 280 GSM",
+      "Sizes": "M, XXL"
+    },
+    "sizes": [
+      "M",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal Melange Grey",
+        "hex": "#5d5e63"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-austin-jacket-charcoal-melange-grey.webp",
+    "img": "/catalog/jack-jones/jj-austin-jacket-charcoal-melange-grey.webp",
+    "images": [
+      "/catalog/jack-jones/jj-austin-jacket-charcoal-melange-grey.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30359,
+    "sku": "JJ-AUSTIN-JACKET-NAVY-BLUE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Austin Jacket - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Austin Jacket in Navy Blue. Material: 60% Cotton 40% Polyester, 280 GSM. Available in sizes XS, S, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 280 GSM",
+      "Colour: Navy Blue",
+      "Sizes: XS, S, L, XL, XXL, 3XL",
+      "Soft and luxurious hand feel",
+      "Bio-washed",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Navy Blue",
+      "Material": "60% Cotton 40% Polyester, 280 GSM",
+      "Sizes": "XS, S, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1f2438"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-austin-jacket-navy-blue.webp",
+    "img": "/catalog/jack-jones/jj-austin-jacket-navy-blue.webp",
+    "images": [
+      "/catalog/jack-jones/jj-austin-jacket-navy-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30360,
+    "sku": "VM-AUSTIN-JACKET-NAVY-BLUE",
+    "brand": "Vero Moda",
+    "title": "Vero Moda Women's Austin Jacket - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Vero Moda Women's Austin Jacket in Navy Blue. Material: 60% Cotton 40% Polyester, 280 GSM. Available in sizes L, XL, XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 280 GSM",
+      "Colour: Navy Blue",
+      "Sizes: L, XL, XXL",
+      "Soft and luxurious hand feel",
+      "Bio-washed",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Vero Moda",
+      "Color": "Navy Blue",
+      "Material": "60% Cotton 40% Polyester, 280 GSM",
+      "Sizes": "L, XL, XXL"
+    },
+    "sizes": [
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1f2438"
+      }
+    ],
+    "image": "/catalog/vero-moda/vm-austin-jacket-navy-blue.webp",
+    "img": "/catalog/vero-moda/vm-austin-jacket-navy-blue.webp",
+    "images": [
+      "/catalog/vero-moda/vm-austin-jacket-navy-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30361,
+    "sku": "JJ-AUSTIN-ZIP-HOODIE-NAVY-BLUE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Austin Zip Hoodie - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Austin Zip Hoodie in Navy Blue. Material: 60% Cotton 40% Polyester, 280 GSM. Available in sizes XS, S, XL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 280 GSM",
+      "Colour: Navy Blue",
+      "Sizes: XS, S, XL, 3XL",
+      "Soft and luxurious hand feel",
+      "Bio-washed",
+      "Green facility product"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Navy Blue",
+      "Material": "60% Cotton 40% Polyester, 280 GSM",
+      "Sizes": "XS, S, XL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "XL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1f2438"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-austin-zip-hoodie-navy-blue.webp",
+    "img": "/catalog/jack-jones/jj-austin-zip-hoodie-navy-blue.webp",
+    "images": [
+      "/catalog/jack-jones/jj-austin-zip-hoodie-navy-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30362,
+    "sku": "JJ-ETHAN-SLEEVELESS-PUFFER-JACKET-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Ethan Sleeveless Puffer Jacket - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Ethan Sleeveless Puffer Jacket in Black. Material: Nylon shell with Polyester lining. Available in sizes S, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Nylon shell with Polyester lining",
+      "Colour: Black",
+      "Sizes: S, XL, XXL, 3XL",
+      "Soft padding",
+      "Featherweight quilting",
+      "PFC free",
+      "Strong grip pullers"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "Nylon shell with Polyester lining",
+      "Sizes": "S, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-ethan-sleeveless-puffer-jacket-black.webp",
+    "img": "/catalog/jack-jones/jj-ethan-sleeveless-puffer-jacket-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-ethan-sleeveless-puffer-jacket-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30363,
+    "sku": "JJ-ETHAN-SLEEVELESS-PUFFER-JACKET-NAVY-BLUE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Ethan Sleeveless Puffer Jacket - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Ethan Sleeveless Puffer Jacket in Navy Blue. Material: Nylon shell with Polyester lining. Available in size 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Nylon shell with Polyester lining",
+      "Colour: Navy Blue",
+      "Sizes: 3XL",
+      "Soft padding",
+      "Featherweight quilting",
+      "PFC free",
+      "Strong grip pullers"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Navy Blue",
+      "Material": "Nylon shell with Polyester lining",
+      "Sizes": "3XL"
+    },
+    "sizes": [
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1f2438"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-ethan-sleeveless-puffer-jacket-navy-blue.webp",
+    "img": "/catalog/jack-jones/jj-ethan-sleeveless-puffer-jacket-navy-blue.webp",
+    "images": [
+      "/catalog/jack-jones/jj-ethan-sleeveless-puffer-jacket-navy-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30364,
+    "sku": "JJ-ETHAN-SLEEVELESS-PUFFER-JACKET-PETROL",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Ethan Sleeveless Puffer Jacket - Petrol",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Ethan Sleeveless Puffer Jacket in Petrol. Material: Nylon shell with Polyester lining. Available in sizes XS, S, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Nylon shell with Polyester lining",
+      "Colour: Petrol",
+      "Sizes: XS, S, 3XL",
+      "Soft padding",
+      "Featherweight quilting",
+      "PFC free",
+      "Strong grip pullers"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Petrol",
+      "Material": "Nylon shell with Polyester lining",
+      "Sizes": "XS, S, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Petrol",
+        "hex": "#2b5f5d"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-ethan-sleeveless-puffer-jacket-petrol.webp",
+    "img": "/catalog/jack-jones/jj-ethan-sleeveless-puffer-jacket-petrol.webp",
+    "images": [
+      "/catalog/jack-jones/jj-ethan-sleeveless-puffer-jacket-petrol.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30365,
+    "sku": "JJ-KORNAD-PUFFER-JACKET-NAVY-BLUE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Kornad Puffer Jacket - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Kornad Puffer Jacket in Navy Blue. Material: 100% Polyester. Available in sizes XS, S. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Navy Blue",
+      "Sizes: XS, S",
+      "Soft padding with diamond cut effect",
+      "PFC free",
+      "Strong grip pullers"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Navy Blue",
+      "Material": "100% Polyester",
+      "Sizes": "XS, S"
+    },
+    "sizes": [
+      "XS",
+      "S"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1f2438"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-kornad-puffer-jacket-navy-blue.webp",
+    "img": "/catalog/jack-jones/jj-kornad-puffer-jacket-navy-blue.webp",
+    "images": [
+      "/catalog/jack-jones/jj-kornad-puffer-jacket-navy-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30366,
+    "sku": "JJ-VILMAR-WINDCHEATER-JACKET-OLIVE-GREEN",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Vilmar Windcheater Jacket - Olive Green",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Vilmar Windcheater Jacket in Olive Green. Material: 100% Polyester 50D x 50D, 90 GSM. Available in sizes XS, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester 50D x 50D, 90 GSM",
+      "Colour: Olive Green",
+      "Sizes: XS, XXL, 3XL",
+      "Windproof",
+      "Water resistant with PU coating",
+      "Strong grip pullers"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Olive Green",
+      "Material": "100% Polyester 50D x 50D, 90 GSM",
+      "Sizes": "XS, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Olive Green",
+        "hex": "#4a4d33"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-vilmar-windcheater-jacket-olive-green.webp",
+    "img": "/catalog/jack-jones/jj-vilmar-windcheater-jacket-olive-green.webp",
+    "images": [
+      "/catalog/jack-jones/jj-vilmar-windcheater-jacket-olive-green.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30367,
+    "sku": "JJ-FAUX-SUEDE-JACKET-WINE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Faux Suede Jacket - Wine",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Faux Suede Jacket in Wine. Material: Faux Suede Leather. Available in sizes L, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Faux Suede Leather",
+      "Colour: Wine",
+      "Sizes: L, XXL, 3XL",
+      "Soft and luxurious hand feel",
+      "YKK zipper",
+      "PFC free"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Wine",
+      "Material": "Faux Suede Leather",
+      "Sizes": "L, XXL, 3XL"
+    },
+    "sizes": [
+      "L",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Wine",
+        "hex": "#4d1838"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-faux-suede-jacket-wine.webp",
+    "img": "/catalog/jack-jones/jj-faux-suede-jacket-wine.webp",
+    "images": [
+      "/catalog/jack-jones/jj-faux-suede-jacket-wine.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30368,
+    "sku": "JJ-DANIEL-KNIT-BLAZER-NAVY-BLUE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Daniel Knit Blazer - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Blazers",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Daniel Knit Blazer in Navy Blue. Material: 98% Polyester 2% Spandex Knit, 100% Polyester lining. Available in sizes XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 98% Polyester 2% Spandex Knit, 100% Polyester lining",
+      "Colour: Navy Blue",
+      "Sizes: XXL, 3XL",
+      "Notch lapel, tailored fit",
+      "Contrast lined pocket square",
+      "2 outer pockets and 1 inner pocket",
+      "Includes hanger and cover"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Navy Blue",
+      "Material": "98% Polyester 2% Spandex Knit, 100% Polyester lining",
+      "Sizes": "XXL, 3XL"
+    },
+    "sizes": [
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1f2438"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-daniel-knit-blazer-navy-blue.webp",
+    "img": "/catalog/jack-jones/jj-daniel-knit-blazer-navy-blue.webp",
+    "images": [
+      "/catalog/jack-jones/jj-daniel-knit-blazer-navy-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30369,
+    "sku": "JJ-JEFF-MAX-BACKPACK-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Jeff Max Backpack - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Backpack",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Jeff Max Backpack in Black. Material: 100% Polyester. Capacity: 25 litres. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Black",
+      "Capacity: 25 litres",
+      "17 inch laptop and iPad compartment",
+      "Umbrella pocket and shoe compartment",
+      "Water resistant",
+      "Two main compartments"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "100% Polyester",
+      "Capacity": "25 litres"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-jeff-max-backpack-black.webp",
+    "img": "/catalog/jack-jones/jj-jeff-max-backpack-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-jeff-max-backpack-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30370,
+    "sku": "JJ-ODYSSEY-BACKPACK-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Odyssey Backpack - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Backpack",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Odyssey Backpack in Black. Material: Premium Vegan Leather. Capacity: 20 litres. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Premium Vegan Leather",
+      "Colour: Black",
+      "Capacity: 20 litres",
+      "Fits laptop up to 15 inch",
+      "USB charging port",
+      "Dual interior slip pocket",
+      "Back trolley pass-through strap",
+      "1 year warranty"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "Premium Vegan Leather",
+      "Capacity": "20 litres"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-odyssey-backpack-black.webp",
+    "img": "/catalog/jack-jones/jj-odyssey-backpack-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-odyssey-backpack-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30371,
+    "sku": "JJ-SOJURNA-BACKPACK-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Sojurna Backpack - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Backpack",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Sojurna Backpack in Black. Material: Heavy-Gauge Polyester and Vegan Leather. Capacity: 22 litres. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Heavy-Gauge Polyester and Vegan Leather",
+      "Colour: Black",
+      "Capacity: 22 litres",
+      "Fits laptop up to 15 inch",
+      "USB charging port",
+      "Side zipper pocket",
+      "Back trolley pass-through strap",
+      "1 year warranty"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "Heavy-Gauge Polyester and Vegan Leather",
+      "Capacity": "22 litres"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-sojurna-backpack-black.webp",
+    "img": "/catalog/jack-jones/jj-sojurna-backpack-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-sojurna-backpack-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30372,
+    "sku": "JJ-VENTURA-BACKPACK-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Ventura Backpack - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Backpack",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Ventura Backpack in Black. Material: Heavy-Gauge Polyester and Vegan Leather. Capacity: 20 litres. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Heavy-Gauge Polyester and Vegan Leather",
+      "Colour: Black",
+      "Capacity: 20 litres",
+      "Fits laptop up to 15 inch",
+      "USB charging port",
+      "Side zipper pocket",
+      "Back trolley pass-through strap",
+      "1 year warranty"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "Heavy-Gauge Polyester and Vegan Leather",
+      "Capacity": "20 litres"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-ventura-backpack-black.webp",
+    "img": "/catalog/jack-jones/jj-ventura-backpack-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-ventura-backpack-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30373,
+    "sku": "JJ-ARNE-DUFFLE-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Arne Duffle Bag - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Duffle Bag",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Arne Duffle Bag in Black. Material: 100% Polyester. Capacity: 20 litres. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Black",
+      "Capacity: 20 litres",
+      "Dimensions: H25 x W45 x L25",
+      "Shoe compartment",
+      "Shoulder strap",
+      "Comfortable and strong handle"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "100% Polyester",
+      "Capacity": "20 litres",
+      "Dimensions": "H25 x W45 x L25"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-arne-duffle-black.webp",
+    "img": "/catalog/jack-jones/jj-arne-duffle-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-arne-duffle-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30374,
+    "sku": "JJ-ARNE-DUFFLE-GREEN",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Arne Duffle Bag - Green",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Duffle Bag",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Arne Duffle Bag in Green. Material: 100% Polyester. Capacity: 20 litres. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Green",
+      "Capacity: 20 litres",
+      "Dimensions: H25 x W45 x L25",
+      "Shoe compartment",
+      "Shoulder strap",
+      "Comfortable and strong handle"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Green",
+      "Material": "100% Polyester",
+      "Capacity": "20 litres",
+      "Dimensions": "H25 x W45 x L25"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Green",
+        "hex": "#2f4a42"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-arne-duffle-green.webp",
+    "img": "/catalog/jack-jones/jj-arne-duffle-green.webp",
+    "images": [
+      "/catalog/jack-jones/jj-arne-duffle-green.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30375,
+    "sku": "JJ-MIKE-DUFFLE-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Mike Duffle Bag - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Duffle Bag",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Mike Duffle Bag in Black. Material: 100% PU Leather. Capacity: 32 litres. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% PU Leather",
+      "Colour: Black",
+      "Capacity: 32 litres",
+      "Dimensions: H26 x W40 x L20",
+      "Shoe compartment",
+      "Twin handle grip",
+      "Detachable and adjustable shoulder strap"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "100% PU Leather",
+      "Capacity": "32 litres",
+      "Dimensions": "H26 x W40 x L20"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-mike-duffle-black.webp",
+    "img": "/catalog/jack-jones/jj-mike-duffle-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-mike-duffle-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30376,
+    "sku": "JJ-ROGGER-DUFFLE-OLIVE-GREEN",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Rogger Duffle Bag - Olive Green",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Duffle Bag",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Rogger Duffle Bag in Olive Green. Material: 100% PU Leather. Capacity: 30 litres. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% PU Leather",
+      "Colour: Olive Green",
+      "Capacity: 30 litres",
+      "Dimensions: H26 x W40 x L20",
+      "Shoe compartment",
+      "Twin handle grip",
+      "Detachable and adjustable shoulder strap"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Olive Green",
+      "Material": "100% PU Leather",
+      "Capacity": "30 litres",
+      "Dimensions": "H26 x W40 x L20"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Olive Green",
+        "hex": "#4a4d33"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-rogger-duffle-olive-green.webp",
+    "img": "/catalog/jack-jones/jj-rogger-duffle-olive-green.webp",
+    "images": [
+      "/catalog/jack-jones/jj-rogger-duffle-olive-green.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30377,
+    "sku": "JJ-NOMAD-FILECASE-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Nomad Filecase Laptop Bag - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Laptop Bags",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Nomad Filecase Laptop Bag in Black. Material: Heavy-Gauge Polyester and Vegan Leather Trims. Capacity: 12 litres. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Heavy-Gauge Polyester and Vegan Leather Trims",
+      "Colour: Black",
+      "Capacity: 12 litres",
+      "Fits laptop up to 15 inch",
+      "Luggage sleeve",
+      "Detachable and adjustable shoulder strap",
+      "Pull-out grab handles",
+      "1 year warranty"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "Heavy-Gauge Polyester and Vegan Leather Trims",
+      "Capacity": "12 litres"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-nomad-filecase-black.webp",
+    "img": "/catalog/jack-jones/jj-nomad-filecase-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-nomad-filecase-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30378,
+    "sku": "JJ-HUGO-FILECASE-BLUE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Hugo Filecase Laptop Bag - Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Laptop Bags",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Hugo Filecase Laptop Bag in Blue. Material: 100% PU Leather. Capacity: 10 litres. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% PU Leather",
+      "Colour: Blue",
+      "Capacity: 10 litres",
+      "Fits laptop up to 15 inch",
+      "Luggage sleeve",
+      "Detachable and adjustable shoulder strap",
+      "Twin grip handle"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Blue",
+      "Material": "100% PU Leather",
+      "Capacity": "10 litres"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#26557a"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-hugo-filecase-blue.webp",
+    "img": "/catalog/jack-jones/jj-hugo-filecase-blue.webp",
+    "images": [
+      "/catalog/jack-jones/jj-hugo-filecase-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30379,
+    "sku": "JJ-VOYAGER-SLING-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Voyager Sling Bag - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Cross Body Bags",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Voyager Sling Bag in Black. Material: Heavy-Gauge Polyester and Vegan Leather Trims. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Heavy-Gauge Polyester and Vegan Leather Trims",
+      "Colour: Black",
+      "Spacious main compartment",
+      "Interior pockets with zip pocket",
+      "Adjustable and detachable strap",
+      "1 year warranty"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "Heavy-Gauge Polyester and Vegan Leather Trims"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-voyager-sling-black.webp",
+    "img": "/catalog/jack-jones/jj-voyager-sling-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-voyager-sling-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30380,
+    "sku": "JJ-ATLAS-TECH-POUCH-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Atlas Tech Pouch - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Travel Organizers",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Atlas Tech Pouch in Black. Material: Heavy-Gauge Polyester and Vegan Leather Trims. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Heavy-Gauge Polyester and Vegan Leather Trims",
+      "Colour: Black",
+      "Organized interior with 2 zips and 1 slip pocket",
+      "Rear grab handle",
+      "1 year warranty"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "Heavy-Gauge Polyester and Vegan Leather Trims"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-atlas-tech-pouch-black.webp",
+    "img": "/catalog/jack-jones/jj-atlas-tech-pouch-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-atlas-tech-pouch-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30381,
+    "sku": "JJ-ARTIS-SLING-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Artis Sling Bag - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Cross Body Bags",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Artis Sling Bag in Black. Material: PU Leather front, Polyester. Capacity: 3 litres. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: PU Leather front, Polyester",
+      "Colour: Black",
+      "Capacity: 3 litres",
+      "Dimensions: H24 x W18 x L5",
+      "Two zip compartments",
+      "Detachable shoulder strap"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "PU Leather front, Polyester",
+      "Capacity": "3 litres",
+      "Dimensions": "H24 x W18 x L5"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-artis-sling-black.webp",
+    "img": "/catalog/jack-jones/jj-artis-sling-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-artis-sling-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30382,
+    "sku": "JJ-WALTER-DUFFLE-NAVY-BLUE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Walter Duffle Pro Bag - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Duffle Bag",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Walter Duffle Pro Bag in Navy Blue. Material: 100% PU Leather. Capacity: 40 litres. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% PU Leather",
+      "Colour: Navy Blue",
+      "Capacity: 40 litres",
+      "Dimensions: H33 x W49 x L22",
+      "Shoe compartment",
+      "Twin handle grip",
+      "Detachable and adjustable shoulder strap"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Navy Blue",
+      "Material": "100% PU Leather",
+      "Capacity": "40 litres",
+      "Dimensions": "H33 x W49 x L22"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1f2438"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-walter-duffle-navy-blue.webp",
+    "img": "/catalog/jack-jones/jj-walter-duffle-navy-blue.webp",
+    "images": [
+      "/catalog/jack-jones/jj-walter-duffle-navy-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30383,
+    "sku": "JJ-ELON-DUFFLE-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Elon Duffle Bag - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Duffle Bag",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Elon Duffle Bag in Black. Material: 100% Polyester with Vegan Leather Trim. Capacity: 35 litres. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester with Vegan Leather Trim",
+      "Colour: Black",
+      "Capacity: 35 litres",
+      "Dimensions: H32 x W48 x L22",
+      "Twin handle grip",
+      "Height-adjustable padded shoulder strap",
+      "Internal zip pocket"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "100% Polyester with Vegan Leather Trim",
+      "Capacity": "35 litres",
+      "Dimensions": "H32 x W48 x L22"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-elon-duffle-black.webp",
+    "img": "/catalog/jack-jones/jj-elon-duffle-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-elon-duffle-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30384,
+    "sku": "JJ-VG-ANDREW-DUFFLE-BLACK",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones VG Andrew Duffle Bag - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Duffle Bag",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones VG Andrew Duffle Bag in Black. Material: 100% PU Leather. Capacity: 30 litres. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% PU Leather",
+      "Colour: Black",
+      "Capacity: 30 litres",
+      "Dimensions: H26 x W45 x L25",
+      "Shoe compartment",
+      "Side zipper pocket",
+      "Twin handle grip",
+      "Detachable and adjustable shoulder strap"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Black",
+      "Material": "100% PU Leather",
+      "Capacity": "30 litres",
+      "Dimensions": "H26 x W45 x L25"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-vg-andrew-duffle-black.webp",
+    "img": "/catalog/jack-jones/jj-vg-andrew-duffle-black.webp",
+    "images": [
+      "/catalog/jack-jones/jj-vg-andrew-duffle-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30385,
+    "sku": "JJ-SOREN-FILECASE-BLUE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Soren Filecase Laptop Bag - Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Laptop Bags",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Soren Filecase Laptop Bag in Blue. Material: 100% Premium Polyester. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Premium Polyester",
+      "Colour: Blue",
+      "Padded laptop compartment",
+      "Two main compartments with three front pockets",
+      "Luggage sleeve",
+      "Side sling belt"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Blue",
+      "Material": "100% Premium Polyester"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#26557a"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-soren-filecase-blue.webp",
+    "img": "/catalog/jack-jones/jj-soren-filecase-blue.webp",
+    "images": [
+      "/catalog/jack-jones/jj-soren-filecase-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30386,
+    "sku": "JJ-STEVE-TIE-NAVY-BLUE",
+    "brand": "Jack & Jones",
+    "title": "Jack & Jones Steve Tie with Gift Box - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Neck Ties",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Jack & Jones Steve Tie with Gift Box in Navy Blue. Material: 100% Jacquard Polyester. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Jacquard Polyester",
+      "Colour: Navy Blue",
+      "Check finish",
+      "Premium corporate wear",
+      "Lightweight and comfortable"
+    ],
+    "specs": {
+      "Brand": "Jack & Jones",
+      "Color": "Navy Blue",
+      "Material": "100% Jacquard Polyester"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1f2438"
+      }
+    ],
+    "image": "/catalog/jack-jones/jj-steve-tie-navy-blue.webp",
+    "img": "/catalog/jack-jones/jj-steve-tie-navy-blue.webp",
+    "images": [
+      "/catalog/jack-jones/jj-steve-tie-navy-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30387,
+    "sku": "UCB-BOMBER-BLACK",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Quilted Bomber Jacket - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Quilted Bomber Jacket in Black. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Black",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Full sleeves",
+      "Full front zipper"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Black",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-bomber-black.webp",
+    "img": "/catalog/ucb/ucb-bomber-black.webp",
+    "images": [
+      "/catalog/ucb/ucb-bomber-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30388,
+    "sku": "UCB-LY-BLACK",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Lycra Tipped Polo T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Lycra Tipped Polo T-Shirt in Black. Material: Lycra, 225 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Lycra, 225 GSM",
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Black",
+      "Material": "Lycra, 225 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-ly-black.webp",
+    "img": "/catalog/ucb/ucb-ly-black.webp",
+    "images": [
+      "/catalog/ucb/ucb-ly-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30389,
+    "sku": "UCB-LY-GOLDEN-YELLOW",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Lycra Tipped Polo T-Shirt - Golden Yellow",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Lycra Tipped Polo T-Shirt in Golden Yellow. Material: Lycra, 225 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Lycra, 225 GSM",
+      "Colour: Golden Yellow",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Golden Yellow",
+      "Material": "Lycra, 225 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Golden Yellow",
+        "hex": "#c79a50"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-ly-golden-yellow.webp",
+    "img": "/catalog/ucb/ucb-ly-golden-yellow.webp",
+    "images": [
+      "/catalog/ucb/ucb-ly-golden-yellow.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30390,
+    "sku": "UCB-LY-TURQUOISE-GREEN",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Lycra Tipped Polo T-Shirt - Turquoise Green",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Lycra Tipped Polo T-Shirt in Turquoise Green. Material: Lycra, 225 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Lycra, 225 GSM",
+      "Colour: Turquoise Green",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Turquoise Green",
+      "Material": "Lycra, 225 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Turquoise Green",
+        "hex": "#0fb5aa"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-ly-turquoise-green.webp",
+    "img": "/catalog/ucb/ucb-ly-turquoise-green.webp",
+    "images": [
+      "/catalog/ucb/ucb-ly-turquoise-green.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30391,
+    "sku": "UCB-LY-LEMON-YELLOW",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Lycra Tipped Polo T-Shirt - Lemon Yellow",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Lycra Tipped Polo T-Shirt in Lemon Yellow. Material: Lycra, 225 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Lycra, 225 GSM",
+      "Colour: Lemon Yellow",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Lemon Yellow",
+      "Material": "Lycra, 225 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Lemon Yellow",
+        "hex": "#d8e04e"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-ly-lemon-yellow.webp",
+    "img": "/catalog/ucb/ucb-ly-lemon-yellow.webp",
+    "images": [
+      "/catalog/ucb/ucb-ly-lemon-yellow.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30392,
+    "sku": "UCB-LY-GREY",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Lycra Tipped Polo T-Shirt - Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Lycra Tipped Polo T-Shirt in Grey. Material: Lycra, 225 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Lycra, 225 GSM",
+      "Colour: Grey",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Grey",
+      "Material": "Lycra, 225 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Grey",
+        "hex": "#8b8c8e"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-ly-grey.webp",
+    "img": "/catalog/ucb/ucb-ly-grey.webp",
+    "images": [
+      "/catalog/ucb/ucb-ly-grey.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30393,
+    "sku": "UCB-LY-TURQUOISE-BLUE",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Lycra Tipped Polo T-Shirt - Turquoise Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Lycra Tipped Polo T-Shirt in Turquoise Blue. Material: Lycra, 225 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Lycra, 225 GSM",
+      "Colour: Turquoise Blue",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Turquoise Blue",
+      "Material": "Lycra, 225 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Turquoise Blue",
+        "hex": "#12b0dd"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-ly-turquoise-blue.webp",
+    "img": "/catalog/ucb/ucb-ly-turquoise-blue.webp",
+    "images": [
+      "/catalog/ucb/ucb-ly-turquoise-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30394,
+    "sku": "UCB-PC-ROYAL-BLUE",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Poly Cotton Polo T-Shirt - Royal Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Poly Cotton Polo T-Shirt in Royal Blue. Material: 60% Cotton 40% Polyester, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Colour: Royal Blue",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Royal Blue",
+      "Material": "60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Royal Blue",
+        "hex": "#1c4fa8"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-pc-royal-blue.webp",
+    "img": "/catalog/ucb/ucb-pc-royal-blue.webp",
+    "images": [
+      "/catalog/ucb/ucb-pc-royal-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30395,
+    "sku": "UCB-PC-CHARCOAL-GREY",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Poly Cotton Polo T-Shirt - Charcoal Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Poly Cotton Polo T-Shirt in Charcoal Grey. Material: 60% Cotton 40% Polyester, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Colour: Charcoal Grey",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Charcoal Grey",
+      "Material": "60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal Grey",
+        "hex": "#4b4a4e"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-pc-charcoal-grey.webp",
+    "img": "/catalog/ucb/ucb-pc-charcoal-grey.webp",
+    "images": [
+      "/catalog/ucb/ucb-pc-charcoal-grey.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30396,
+    "sku": "UCB-PC-BOTTLE-GREEN",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Poly Cotton Polo T-Shirt - Bottle Green",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Poly Cotton Polo T-Shirt in Bottle Green. Material: 60% Cotton 40% Polyester, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Colour: Bottle Green",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Bottle Green",
+      "Material": "60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Bottle Green",
+        "hex": "#1f5a3a"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-pc-bottle-green.webp",
+    "img": "/catalog/ucb/ucb-pc-bottle-green.webp",
+    "images": [
+      "/catalog/ucb/ucb-pc-bottle-green.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30397,
+    "sku": "UCB-PC-RED",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Poly Cotton Polo T-Shirt - Red",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Poly Cotton Polo T-Shirt in Red. Material: 60% Cotton 40% Polyester, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Colour: Red",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Red",
+      "Material": "60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#c81020"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-pc-red.webp",
+    "img": "/catalog/ucb/ucb-pc-red.webp",
+    "images": [
+      "/catalog/ucb/ucb-pc-red.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30398,
+    "sku": "UCB-PC-WHITE",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Poly Cotton Polo T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Poly Cotton Polo T-Shirt in White. Material: 60% Cotton 40% Polyester, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Colour: White",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "White",
+      "Material": "60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-pc-white.webp",
+    "img": "/catalog/ucb/ucb-pc-white.webp",
+    "images": [
+      "/catalog/ucb/ucb-pc-white.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30399,
+    "sku": "UCB-PC-YELLOW",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Poly Cotton Polo T-Shirt - Yellow",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Poly Cotton Polo T-Shirt in Yellow. Material: 60% Cotton 40% Polyester, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Colour: Yellow",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Yellow",
+      "Material": "60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Yellow",
+        "hex": "#f0d98a"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-pc-yellow.webp",
+    "img": "/catalog/ucb/ucb-pc-yellow.webp",
+    "images": [
+      "/catalog/ucb/ucb-pc-yellow.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30400,
+    "sku": "UCB-PC-NAVY-BLUE",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Poly Cotton Polo T-Shirt - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Poly Cotton Polo T-Shirt in Navy Blue. Material: 60% Cotton 40% Polyester, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Colour: Navy Blue",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Navy Blue",
+      "Material": "60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1f2438"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-pc-navy-blue.webp",
+    "img": "/catalog/ucb/ucb-pc-navy-blue.webp",
+    "images": [
+      "/catalog/ucb/ucb-pc-navy-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30401,
+    "sku": "UCB-PC-BLACK",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Poly Cotton Polo T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Poly Cotton Polo T-Shirt in Black. Material: 60% Cotton 40% Polyester, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Black",
+      "Material": "60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-pc-black.webp",
+    "img": "/catalog/ucb/ucb-pc-black.webp",
+    "images": [
+      "/catalog/ucb/ucb-pc-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30402,
+    "sku": "UCB-FLEECE-BLACK",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Bonded Fleece Jacket - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Bonded Fleece Jacket in Black. Material: Bonded Fleece. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Bonded Fleece",
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL, 3XL",
+      "Full front zipper"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Black",
+      "Material": "Bonded Fleece",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-fleece-black.webp",
+    "img": "/catalog/ucb/ucb-fleece-black.webp",
+    "images": [
+      "/catalog/ucb/ucb-fleece-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30403,
+    "sku": "UCB-SLEEVELESS-BLACK",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Sleeveless Jacket - Black Grey with Red/White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Sleeveless Jacket in Black Grey with Red/White. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Black Grey with Red/White",
+      "Sizes: S, M, L, XL, XXL, 3XL",
+      "Quilted sleeveless design"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Black Grey with Red/White",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black Grey with Red/White",
+        "hex": "#3a3d47"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-sleeveless-black.webp",
+    "img": "/catalog/ucb/ucb-sleeveless-black.webp",
+    "images": [
+      "/catalog/ucb/ucb-sleeveless-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30404,
+    "sku": "UCB-WIND-BLUE",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Windcheater Jacket - Blue with Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Windcheater Jacket in Blue with Navy Blue. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Blue with Navy Blue",
+      "Sizes: S, M, L, XL, XXL, 3XL",
+      "Full front zipper"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Blue with Navy Blue",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Blue with Navy Blue",
+        "hex": "#2f7fd0"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-wind-blue.webp",
+    "img": "/catalog/ucb/ucb-wind-blue.webp",
+    "images": [
+      "/catalog/ucb/ucb-wind-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30405,
+    "sku": "UCB-CO-BLACK",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Cotton Tipped Polo T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Cotton Tipped Polo T-Shirt in Black. Material: Cotton, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Cotton, 200 to 220 GSM",
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Black",
+      "Material": "Cotton, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-co-black.webp",
+    "img": "/catalog/ucb/ucb-co-black.webp",
+    "images": [
+      "/catalog/ucb/ucb-co-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30406,
+    "sku": "UCB-CO-WHITE",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Cotton Tipped Polo T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Cotton Tipped Polo T-Shirt in White. Material: Cotton, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Cotton, 200 to 220 GSM",
+      "Colour: White",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "White",
+      "Material": "Cotton, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-co-white.webp",
+    "img": "/catalog/ucb/ucb-co-white.webp",
+    "images": [
+      "/catalog/ucb/ucb-co-white.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30407,
+    "sku": "UCB-CO-CHARCOAL-GREY",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Cotton Tipped Polo T-Shirt - Charcoal Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Cotton Tipped Polo T-Shirt in Charcoal Grey. Material: Cotton, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Cotton, 200 to 220 GSM",
+      "Colour: Charcoal Grey",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Charcoal Grey",
+      "Material": "Cotton, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal Grey",
+        "hex": "#4b4a4e"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-co-charcoal-grey.webp",
+    "img": "/catalog/ucb/ucb-co-charcoal-grey.webp",
+    "images": [
+      "/catalog/ucb/ucb-co-charcoal-grey.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30408,
+    "sku": "UCB-CO-ROYAL-BLUE",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Cotton Tipped Polo T-Shirt - Royal Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Cotton Tipped Polo T-Shirt in Royal Blue. Material: Cotton, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Cotton, 200 to 220 GSM",
+      "Colour: Royal Blue",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Royal Blue",
+      "Material": "Cotton, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Royal Blue",
+        "hex": "#1c4fa8"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-co-royal-blue.webp",
+    "img": "/catalog/ucb/ucb-co-royal-blue.webp",
+    "images": [
+      "/catalog/ucb/ucb-co-royal-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30409,
+    "sku": "UCB-CO-GREY",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Cotton Tipped Polo T-Shirt - Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Cotton Tipped Polo T-Shirt in Grey. Material: Cotton, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Cotton, 200 to 220 GSM",
+      "Colour: Grey",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Grey",
+      "Material": "Cotton, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Grey",
+        "hex": "#8b8c8e"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-co-grey.webp",
+    "img": "/catalog/ucb/ucb-co-grey.webp",
+    "images": [
+      "/catalog/ucb/ucb-co-grey.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30410,
+    "sku": "UCB-CO-LIGHT-BLUE",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Cotton Tipped Polo T-Shirt - Light Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Cotton Tipped Polo T-Shirt in Light Blue. Material: Cotton, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Cotton, 200 to 220 GSM",
+      "Colour: Light Blue",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Light Blue",
+      "Material": "Cotton, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Light Blue",
+        "hex": "#a9b8dc"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-co-light-blue.webp",
+    "img": "/catalog/ucb/ucb-co-light-blue.webp",
+    "images": [
+      "/catalog/ucb/ucb-co-light-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30411,
+    "sku": "UCB-PC-W-WHITE",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Women's Poly Cotton Polo T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Women's Poly Cotton Polo T-Shirt in White. Material: 60% Cotton 40% Polyester, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Colour: White",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "White",
+      "Material": "60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-pc-w-white.webp",
+    "img": "/catalog/ucb/ucb-pc-w-white.webp",
+    "images": [
+      "/catalog/ucb/ucb-pc-w-white.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30412,
+    "sku": "UCB-PC-W-ROYAL-BLUE",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Women's Poly Cotton Polo T-Shirt - Royal Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Women's Poly Cotton Polo T-Shirt in Royal Blue. Material: 60% Cotton 40% Polyester, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Colour: Royal Blue",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Royal Blue",
+      "Material": "60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Royal Blue",
+        "hex": "#1c4fa8"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-pc-w-royal-blue.webp",
+    "img": "/catalog/ucb/ucb-pc-w-royal-blue.webp",
+    "images": [
+      "/catalog/ucb/ucb-pc-w-royal-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30413,
+    "sku": "UCB-PC-W-RED",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Women's Poly Cotton Polo T-Shirt - Red",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Women's Poly Cotton Polo T-Shirt in Red. Material: 60% Cotton 40% Polyester, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Colour: Red",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Red",
+      "Material": "60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#c81020"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-pc-w-red.webp",
+    "img": "/catalog/ucb/ucb-pc-w-red.webp",
+    "images": [
+      "/catalog/ucb/ucb-pc-w-red.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30414,
+    "sku": "UCB-PC-W-CHARCOAL-GREY",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Women's Poly Cotton Polo T-Shirt - Charcoal Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Women's Poly Cotton Polo T-Shirt in Charcoal Grey. Material: 60% Cotton 40% Polyester, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Colour: Charcoal Grey",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Charcoal Grey",
+      "Material": "60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal Grey",
+        "hex": "#4b4a4e"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-pc-w-charcoal-grey.webp",
+    "img": "/catalog/ucb/ucb-pc-w-charcoal-grey.webp",
+    "images": [
+      "/catalog/ucb/ucb-pc-w-charcoal-grey.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30415,
+    "sku": "UCB-PC-W-NAVY-BLUE",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Women's Poly Cotton Polo T-Shirt - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Women's Poly Cotton Polo T-Shirt in Navy Blue. Material: 60% Cotton 40% Polyester, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Colour: Navy Blue",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Navy Blue",
+      "Material": "60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1f2438"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-pc-w-navy-blue.webp",
+    "img": "/catalog/ucb/ucb-pc-w-navy-blue.webp",
+    "images": [
+      "/catalog/ucb/ucb-pc-w-navy-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30416,
+    "sku": "UCB-PC-W-BOTTLE-GREEN",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Women's Poly Cotton Polo T-Shirt - Bottle Green",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Women's Poly Cotton Polo T-Shirt in Bottle Green. Material: 60% Cotton 40% Polyester, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Colour: Bottle Green",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Bottle Green",
+      "Material": "60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Bottle Green",
+        "hex": "#1f5a3a"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-pc-w-bottle-green.webp",
+    "img": "/catalog/ucb/ucb-pc-w-bottle-green.webp",
+    "images": [
+      "/catalog/ucb/ucb-pc-w-bottle-green.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30417,
+    "sku": "UCB-PC-W-BLACK",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Women's Poly Cotton Polo T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Women's Poly Cotton Polo T-Shirt in Black. Material: 60% Cotton 40% Polyester, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Black",
+      "Material": "60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-pc-w-black.webp",
+    "img": "/catalog/ucb/ucb-pc-w-black.webp",
+    "images": [
+      "/catalog/ucb/ucb-pc-w-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30418,
+    "sku": "UCB-PC-W-YELLOW",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Women's Poly Cotton Polo T-Shirt - Yellow",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Women's Poly Cotton Polo T-Shirt in Yellow. Material: 60% Cotton 40% Polyester, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Colour: Yellow",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Yellow",
+      "Material": "60% Cotton 40% Polyester, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Yellow",
+        "hex": "#f0d98a"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-pc-w-yellow.webp",
+    "img": "/catalog/ucb/ucb-pc-w-yellow.webp",
+    "images": [
+      "/catalog/ucb/ucb-pc-w-yellow.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30419,
+    "sku": "UCB-LY-W-YELLOW",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Women's Lycra Tipped Polo T-Shirt - Yellow",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Women's Lycra Tipped Polo T-Shirt in Yellow. Material: Lycra, 225 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Lycra, 225 GSM",
+      "Colour: Yellow",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Yellow",
+      "Material": "Lycra, 225 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Yellow",
+        "hex": "#f0d98a"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-ly-w-yellow.webp",
+    "img": "/catalog/ucb/ucb-ly-w-yellow.webp",
+    "images": [
+      "/catalog/ucb/ucb-ly-w-yellow.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30420,
+    "sku": "UCB-CO-W-WHITE",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Women's Cotton Tipped Polo T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Women's Cotton Tipped Polo T-Shirt in White. Material: Cotton, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Cotton, 200 to 220 GSM",
+      "Colour: White",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "White",
+      "Material": "Cotton, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-co-w-white.webp",
+    "img": "/catalog/ucb/ucb-co-w-white.webp",
+    "images": [
+      "/catalog/ucb/ucb-co-w-white.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30421,
+    "sku": "UCB-CO-W-ROYAL-BLUE",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Women's Cotton Tipped Polo T-Shirt - Royal Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Women's Cotton Tipped Polo T-Shirt in Royal Blue. Material: Cotton, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Cotton, 200 to 220 GSM",
+      "Colour: Royal Blue",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Royal Blue",
+      "Material": "Cotton, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Royal Blue",
+        "hex": "#1c4fa8"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-co-w-royal-blue.webp",
+    "img": "/catalog/ucb/ucb-co-w-royal-blue.webp",
+    "images": [
+      "/catalog/ucb/ucb-co-w-royal-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30422,
+    "sku": "UCB-CO-W-NAVY-BLUE",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Women's Cotton Tipped Polo T-Shirt - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Women's Cotton Tipped Polo T-Shirt in Navy Blue. Material: Cotton, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Cotton, 200 to 220 GSM",
+      "Colour: Navy Blue",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Navy Blue",
+      "Material": "Cotton, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1f2438"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-co-w-navy-blue.webp",
+    "img": "/catalog/ucb/ucb-co-w-navy-blue.webp",
+    "images": [
+      "/catalog/ucb/ucb-co-w-navy-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30423,
+    "sku": "UCB-CO-W-LIGHT-BLUE",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Women's Cotton Tipped Polo T-Shirt - Light Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Women's Cotton Tipped Polo T-Shirt in Light Blue. Material: Cotton, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Cotton, 200 to 220 GSM",
+      "Colour: Light Blue",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Light Blue",
+      "Material": "Cotton, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Light Blue",
+        "hex": "#a9b8dc"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-co-w-light-blue.webp",
+    "img": "/catalog/ucb/ucb-co-w-light-blue.webp",
+    "images": [
+      "/catalog/ucb/ucb-co-w-light-blue.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30424,
+    "sku": "UCB-CO-W-GREY",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Women's Cotton Tipped Polo T-Shirt - Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Women's Cotton Tipped Polo T-Shirt in Grey. Material: Cotton, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Cotton, 200 to 220 GSM",
+      "Colour: Grey",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Grey",
+      "Material": "Cotton, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Grey",
+        "hex": "#8b8c8e"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-co-w-grey.webp",
+    "img": "/catalog/ucb/ucb-co-w-grey.webp",
+    "images": [
+      "/catalog/ucb/ucb-co-w-grey.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30425,
+    "sku": "UCB-CO-W-CHARCOAL-GREY",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Women's Cotton Tipped Polo T-Shirt - Charcoal Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Women's Cotton Tipped Polo T-Shirt in Charcoal Grey. Material: Cotton, 200 to 220 GSM. Available in sizes S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Cotton, 200 to 220 GSM",
+      "Colour: Charcoal Grey",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Charcoal Grey",
+      "Material": "Cotton, 200 to 220 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal Grey",
+        "hex": "#4b4a4e"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-co-w-charcoal-grey.webp",
+    "img": "/catalog/ucb/ucb-co-w-charcoal-grey.webp",
+    "images": [
+      "/catalog/ucb/ucb-co-w-charcoal-grey.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30426,
+    "sku": "UCB-CO-W-BLACK",
+    "brand": "United Colors of Benetton",
+    "title": "UCB Women's Cotton Tipped Polo T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "UCB Women's Cotton Tipped Polo T-Shirt in Black. Material: Cotton, 200 to 220 GSM. Available in sizes XS, S, M, L, XL, XXL, 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Cotton, 200 to 220 GSM",
+      "Colour: Black",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "United Colors of Benetton",
+      "Color": "Black",
+      "Material": "Cotton, 200 to 220 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/ucb/ucb-co-w-black.webp",
+    "img": "/catalog/ucb/ucb-co-w-black.webp",
+    "images": [
+      "/catalog/ucb/ucb-co-w-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
     "id": 30101,
     "sku": "SM-TSH77",
     "brand": "Swiss Military",

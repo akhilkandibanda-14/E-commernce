@@ -202,10 +202,10 @@ test("everything is still there after a restart, and the project files are untou
 });
 
 test("a shop that is already live gets newly shipped products once, and keeps the admin's changes", { skip }, async () => {
-  const isNew = { "data.id": { $gte: 30001, $lte: 30279 } };
-  const added = 81 + 179;
+  const isNew = { "data.id": { $gte: 30001, $lte: 30426 } };
+  const added = 81 + 179 + 126;
   const newSubcategories = {
-    apparels: ["Sweatshirts", "Track Pants", "Caps", "Track Suits", "Shorts", "Socks"],
+    apparels: ["Sweatshirts", "Track Pants", "Caps", "Track Suits", "Shorts", "Socks", "Formal Shirts", "Blazers", "Neck Ties"],
     bags: ["Waist Pouch"],
   };
   const site = () => db.collection("gw_site_content").findOne({ _id: "site" });
@@ -220,7 +220,7 @@ test("a shop that is already live gets newly shipped products once, and keeps th
 
   // The shop as it was before the products were shipped.
   await db.collection("gw_catalog").deleteMany(isNew);
-  await db.collection("gw_meta").deleteMany({ _id: { $in: ["_added:puma-reebok-2026", "_added:swiss-military-adidas-2026"] } });
+  await db.collection("gw_meta").deleteMany({ _id: { $in: ["_added:puma-reebok-2026", "_added:swiss-military-adidas-2026", "_added:jack-jones-ucb-2026"] } });
   await db.collection("gw_site_content").updateOne({ _id: "site" }, { $pull: { "data.giftingCategories": { id: { $in: ["sports-gifts", "footwear"] } } } });
   for (const [id, names] of Object.entries(newSubcategories)) {
     await db.collection("gw_site_content").updateOne(
@@ -247,16 +247,17 @@ test("a shop that is already live gets newly shipped products once, and keeps th
   assert.equal((await call(A, "GET", "/api/products/30001")).status, 404);
   assert.equal((await call(B, "GET", "/api/products/30002")).body.product.price, 999);
 
-  // The live shop today: it already has the first addition and only gets the newer one.
-  await db.collection("gw_catalog").deleteMany({ "data.id": { $gte: 30101, $lte: 30279 } });
-  await db.collection("gw_meta").deleteOne({ _id: "_added:swiss-military-adidas-2026" });
+  // The live shop today: it already has the earlier additions and only gets the newest one.
+  const newest = ["Formal Shirts", "Blazers", "Neck Ties"];
+  await db.collection("gw_catalog").deleteMany({ "data.id": { $gte: 30301, $lte: 30426 } });
+  await db.collection("gw_meta").deleteOne({ _id: "_added:jack-jones-ucb-2026" });
   await db.collection("gw_site_content").updateOne(
-    { _id: "site", "data.giftingCategories.id": "sports-gifts" },
-    { $pull: { "data.giftingCategories.$.subcategories": { name: { $in: ["Football", "Wrist Bands"] } } } }
+    { _id: "site", "data.giftingCategories.id": "apparels" },
+    { $pull: { "data.giftingCategories.$.subcategories": { name: { $in: newest } } } }
   );
   assert.deepEqual(await restart(), [before + added - 1, before + added - 1]);
   assert.equal((await call(A, "GET", "/api/products/30001")).status, 404);
   assert.equal((await call(B, "GET", "/api/products/30002")).body.product.price, 999);
-  const sports = (await site()).data.giftingCategories.find((c) => c.id === "sports-gifts");
-  assert.deepEqual(sports.subcategories.map((s) => s.name), ["Cricket", "Football", "Wrist Bands"]);
+  const apparels = (await site()).data.giftingCategories.find((c) => c.id === "apparels");
+  assert.deepEqual(apparels.subcategories.map((s) => s.name).slice(-3), newest);
 });

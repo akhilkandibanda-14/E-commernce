@@ -27,6 +27,12 @@ const ADDITIONS = [
     },
     categories: ["footwear"],
   },
+  {
+    name: "jack-jones-ucb-2026",
+    products: (p) => p.id >= 30301 && p.id <= 30426,
+    subcategories: { apparels: ["Formal Shirts", "Blazers", "Neck Ties"] },
+    categories: [],
+  },
 ];
 
 const CATALOG_FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), "catalog.json");

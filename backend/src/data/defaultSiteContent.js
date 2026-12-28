@@ -302,6 +302,9 @@ export const DEFAULT_SITE_CONTENT = {
         { id: "sub-apparel-9", name: "Track Suits", query: "Track Suits", icon: "fa-solid fa-person-running" },
         { id: "sub-apparel-10", name: "Shorts", query: "Shorts", icon: "fa-solid fa-person-walking" },
         { id: "sub-apparel-11", name: "Socks", query: "Socks", icon: "fa-solid fa-socks" },
+        { id: "sub-apparel-12", name: "Formal Shirts", query: "Formal Shirts", icon: "fa-solid fa-shirt" },
+        { id: "sub-apparel-13", name: "Blazers", query: "Blazers", icon: "fa-solid fa-user-tie" },
+        { id: "sub-apparel-14", name: "Neck Ties", query: "Neck Ties", icon: "fa-brands fa-black-tie" },
       ],
     },
     {
