@@ -404,6 +404,18 @@
           "name": "Waist Pouch",
           "query": "Waist Pouch",
           "icon": "fa-solid fa-bag-shopping"
+        },
+        {
+          "id": "sub-bags-12",
+          "name": "Kids Luggage",
+          "query": "Kids Luggage",
+          "icon": "fa-solid fa-child"
+        },
+        {
+          "id": "sub-bags-13",
+          "name": "Travel Pillows",
+          "query": "Travel Pillows",
+          "icon": "fa-solid fa-plane"
         }
       ]
     },
@@ -746,6 +758,24 @@
           "name": "Neck Ties",
           "query": "Neck Ties",
           "icon": "fa-brands fa-black-tie"
+        },
+        {
+          "id": "sub-apparel-15",
+          "name": "Casual Shirts",
+          "query": "Casual Shirts",
+          "icon": "fa-solid fa-shirt"
+        },
+        {
+          "id": "sub-apparel-16",
+          "name": "Jeans",
+          "query": "Jeans",
+          "icon": "fa-solid fa-user"
+        },
+        {
+          "id": "sub-apparel-17",
+          "name": "Sunglasses",
+          "query": "Sunglasses",
+          "icon": "fa-solid fa-glasses"
         }
       ]
     },

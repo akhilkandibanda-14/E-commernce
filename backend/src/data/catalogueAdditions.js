@@ -45,6 +45,15 @@ const ADDITIONS = [
     subcategories: { "electrical-gadgets": ["Earbuds", "Neckbands", "Soundbars", "Party Speakers", "Smart Rings & Trackers"] },
     categories: [],
   },
+  {
+    name: "american-tourister-apparel-2026",
+    products: (p) => p.id >= 30701 && p.id <= 30847,
+    subcategories: {
+      bags: ["Kids Luggage", "Travel Pillows"],
+      apparels: ["Casual Shirts", "Jeans", "Sunglasses"],
+    },
+    categories: [],
+  },
 ];
 
 const CATALOG_FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), "catalog.json");

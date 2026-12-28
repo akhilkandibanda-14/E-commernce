@@ -169,6 +169,8 @@ export const DEFAULT_SITE_CONTENT = {
         { id: "sub-bags-10", name: "Travel Organizers", query: "Travel Organizers", icon: "fa-solid fa-suitcase" },
         { id: "sub-bags-11", name: "Cross Body Bags", query: "Cross Body Bags", icon: "fa-solid fa-bag-shopping" },
         { id: "sub-bag-waist-pouch", name: "Waist Pouch", query: "Waist Pouch", icon: "fa-solid fa-bag-shopping" },
+        { id: "sub-bags-12", name: "Kids Luggage", query: "Kids Luggage", icon: "fa-solid fa-child" },
+        { id: "sub-bags-13", name: "Travel Pillows", query: "Travel Pillows", icon: "fa-solid fa-plane" },
       ],
     },
     {
@@ -306,6 +308,9 @@ export const DEFAULT_SITE_CONTENT = {
         { id: "sub-apparel-12", name: "Formal Shirts", query: "Formal Shirts", icon: "fa-solid fa-shirt" },
         { id: "sub-apparel-13", name: "Blazers", query: "Blazers", icon: "fa-solid fa-user-tie" },
         { id: "sub-apparel-14", name: "Neck Ties", query: "Neck Ties", icon: "fa-brands fa-black-tie" },
+        { id: "sub-apparel-15", name: "Casual Shirts", query: "Casual Shirts", icon: "fa-solid fa-shirt" },
+        { id: "sub-apparel-16", name: "Jeans", query: "Jeans", icon: "fa-solid fa-user" },
+        { id: "sub-apparel-17", name: "Sunglasses", query: "Sunglasses", icon: "fa-solid fa-glasses" },
       ],
     },
     {
