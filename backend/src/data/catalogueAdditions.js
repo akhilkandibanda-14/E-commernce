@@ -17,6 +17,16 @@ const ADDITIONS = [
     subcategories: { apparels: ["Sweatshirts", "Track Pants", "Caps"] },
     categories: ["sports-gifts"],
   },
+  {
+    name: "swiss-military-adidas-2026",
+    products: (p) => p.id >= 30101 && p.id <= 30279,
+    subcategories: {
+      apparels: ["Track Suits", "Shorts", "Socks"],
+      bags: ["Waist Pouch"],
+      "sports-gifts": ["Football", "Wrist Bands"],
+    },
+    categories: ["footwear"],
+  },
 ];
 
 const CATALOG_FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), "catalog.json");

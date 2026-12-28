@@ -168,6 +168,7 @@ export const DEFAULT_SITE_CONTENT = {
         { id: "sub-bags-9", name: "Laptop Bags", query: "Laptop Bags", icon: "fa-solid fa-laptop" },
         { id: "sub-bags-10", name: "Travel Organizers", query: "Travel Organizers", icon: "fa-solid fa-suitcase" },
         { id: "sub-bags-11", name: "Cross Body Bags", query: "Cross Body Bags", icon: "fa-solid fa-bag-shopping" },
+        { id: "sub-bag-waist-pouch", name: "Waist Pouch", query: "Waist Pouch", icon: "fa-solid fa-bag-shopping" },
       ],
     },
     {
@@ -298,6 +299,9 @@ export const DEFAULT_SITE_CONTENT = {
         { id: "sub-apparel-6", name: "Sweatshirts", query: "Sweatshirt", icon: "fa-solid fa-shirt" },
         { id: "sub-apparel-7", name: "Track Pants", query: "Track Pants", icon: "fa-solid fa-person-running" },
         { id: "sub-apparel-8", name: "Caps", query: "Cap", icon: "fa-solid fa-hat-cowboy" },
+        { id: "sub-apparel-9", name: "Track Suits", query: "Track Suits", icon: "fa-solid fa-person-running" },
+        { id: "sub-apparel-10", name: "Shorts", query: "Shorts", icon: "fa-solid fa-person-walking" },
+        { id: "sub-apparel-11", name: "Socks", query: "Socks", icon: "fa-solid fa-socks" },
       ],
     },
     {
@@ -600,6 +604,36 @@ export const DEFAULT_SITE_CONTENT = {
           name: "Cricket",
           query: "Cricket",
           icon: "fa-solid fa-baseball-bat-ball"
+        },
+        { id: "sub-sports-gifts-2", name: "Football", query: "Football", icon: "fa-regular fa-futbol" },
+        { id: "sub-sports-gifts-3", name: "Wrist Bands", query: "Wrist Bands", icon: "fa-solid fa-ring" },
+      ]
+    },
+    {
+      id: "footwear",
+      name: "Footwear",
+      icon: "fa-solid fa-shoe-prints",
+      badge: "New",
+      description: "Sports and casual shoes for teams, events and employee gifts.",
+      leadTime: "Sizes on Request",
+      highlightImg: "/catalog/adidas/adi-ig9031.webp",
+      brandingPromo: {
+        title: "Footwear for Teams and Events",
+        text: "Share your sizes and quantity and our team will confirm availability and pricing.",
+        buttonText: "Get Bulk Quotation"
+      },
+      subcategories: [
+        {
+          id: "sub-footwear-1",
+          name: "Sports Shoes",
+          query: "Sports Shoes",
+          icon: "fa-solid fa-person-running"
+        },
+        {
+          id: "sub-footwear-2",
+          name: "Casual Shoes",
+          query: "Casual Shoes",
+          icon: "fa-solid fa-shoe-prints"
         }
       ]
     },

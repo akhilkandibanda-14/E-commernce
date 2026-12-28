@@ -1,6 +1,9643 @@
 // Auto-generated production catalog containing all products from corporate PDF catalogues
 export const PRODUCTS_DATA = [
   {
+    "id": 30101,
+    "sku": "SM-TSH77",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Supreme Polo T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Supreme Polo T-Shirt in White. Material: 100% Combed Cotton, 230-240 GSM. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Combed Cotton, 230-240 GSM",
+      "Colour: White",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Men's regular fit",
+      "Bio-washed for a soft feel",
+      "Stretchable collar and sleeve rib",
+      "Swiss cross logo on yoke",
+      "Slits on bottom hem"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "TSH-77",
+      "Color": "White",
+      "Material": "100% Combed Cotton, 230-240 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-tsh77.webp",
+    "img": "/catalog/swiss-military/sm-tsh77.webp",
+    "images": [
+      "/catalog/swiss-military/sm-tsh77.webp",
+      "/catalog/swiss-military/sm-tsh77-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30102,
+    "sku": "SM-TSH78",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Supreme Polo T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Supreme Polo T-Shirt in Black. Material: 100% Combed Cotton, 230-240 GSM. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Combed Cotton, 230-240 GSM",
+      "Colour: Black",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Men's regular fit",
+      "Bio-washed for a soft feel",
+      "Stretchable collar and sleeve rib",
+      "Swiss cross logo on yoke",
+      "Slits on bottom hem"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "TSH-78",
+      "Color": "Black",
+      "Material": "100% Combed Cotton, 230-240 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-tsh78.webp",
+    "img": "/catalog/swiss-military/sm-tsh78.webp",
+    "images": [
+      "/catalog/swiss-military/sm-tsh78.webp",
+      "/catalog/swiss-military/sm-tsh78-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30103,
+    "sku": "SM-TSH79",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Supreme Polo T-Shirt - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Supreme Polo T-Shirt in Navy Blue. Material: 100% Combed Cotton, 230-240 GSM. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Combed Cotton, 230-240 GSM",
+      "Colour: Navy Blue",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Men's regular fit",
+      "Bio-washed for a soft feel",
+      "Stretchable collar and sleeve rib",
+      "Swiss cross logo on yoke",
+      "Slits on bottom hem"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "TSH-79",
+      "Color": "Navy Blue",
+      "Material": "100% Combed Cotton, 230-240 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1c2b4a"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-tsh79.webp",
+    "img": "/catalog/swiss-military/sm-tsh79.webp",
+    "images": [
+      "/catalog/swiss-military/sm-tsh79.webp",
+      "/catalog/swiss-military/sm-tsh79-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30104,
+    "sku": "SM-TSH91",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Supreme Polo T-Shirt - Mint",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Supreme Polo T-Shirt in Mint. Material: 100% Combed Cotton, 230-240 GSM. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Combed Cotton, 230-240 GSM",
+      "Colour: Mint",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Men's regular fit",
+      "Bio-washed for a soft feel",
+      "Stretchable collar and sleeve rib",
+      "Swiss cross logo on yoke",
+      "Slits on bottom hem"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "TSH-91",
+      "Color": "Mint",
+      "Material": "100% Combed Cotton, 230-240 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Mint",
+        "hex": "#0fa3a3"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-tsh91.webp",
+    "img": "/catalog/swiss-military/sm-tsh91.webp",
+    "images": [
+      "/catalog/swiss-military/sm-tsh91.webp",
+      "/catalog/swiss-military/sm-tsh91-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30105,
+    "sku": "SM-TSH92",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Supreme Polo T-Shirt - Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Supreme Polo T-Shirt in Blue. Material: 100% Combed Cotton, 230-240 GSM. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Combed Cotton, 230-240 GSM",
+      "Colour: Blue",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Men's regular fit",
+      "Bio-washed for a soft feel",
+      "Stretchable collar and sleeve rib",
+      "Swiss cross logo on yoke",
+      "Slits on bottom hem"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "TSH-92",
+      "Color": "Blue",
+      "Material": "100% Combed Cotton, 230-240 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#2a6fc4"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-tsh92.webp",
+    "img": "/catalog/swiss-military/sm-tsh92.webp",
+    "images": [
+      "/catalog/swiss-military/sm-tsh92.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30106,
+    "sku": "SM-TSH93",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Supreme Polo T-Shirt - Sea Green",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Supreme Polo T-Shirt in Sea Green. Material: 100% Combed Cotton, 230-240 GSM. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Combed Cotton, 230-240 GSM",
+      "Colour: Sea Green",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Men's regular fit",
+      "Bio-washed for a soft feel",
+      "Stretchable collar and sleeve rib",
+      "Swiss cross logo on yoke",
+      "Slits on bottom hem"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "TSH-93",
+      "Color": "Sea Green",
+      "Material": "100% Combed Cotton, 230-240 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Sea Green",
+        "hex": "#7fb497"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-tsh93.webp",
+    "img": "/catalog/swiss-military/sm-tsh93.webp",
+    "images": [
+      "/catalog/swiss-military/sm-tsh93.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30107,
+    "sku": "SM-TSH94",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Supreme Polo T-Shirt - Red",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Supreme Polo T-Shirt in Red. Material: 100% Combed Cotton, 230-240 GSM. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Combed Cotton, 230-240 GSM",
+      "Colour: Red",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Men's regular fit",
+      "Bio-washed for a soft feel",
+      "Stretchable collar and sleeve rib",
+      "Swiss cross logo on yoke",
+      "Slits on bottom hem"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "TSH-94",
+      "Color": "Red",
+      "Material": "100% Combed Cotton, 230-240 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#d0202a"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-tsh94.webp",
+    "img": "/catalog/swiss-military/sm-tsh94.webp",
+    "images": [
+      "/catalog/swiss-military/sm-tsh94.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30108,
+    "sku": "SM-TSH102",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Supreme Polo T-Shirt - Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Supreme Polo T-Shirt in Grey. Material: 100% Combed Cotton, 230-240 GSM. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Combed Cotton, 230-240 GSM",
+      "Colour: Grey",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Men's regular fit",
+      "Bio-washed for a soft feel",
+      "Stretchable collar and sleeve rib",
+      "Swiss cross logo on yoke",
+      "Slits on bottom hem"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "TSH-102",
+      "Color": "Grey",
+      "Material": "100% Combed Cotton, 230-240 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Grey",
+        "hex": "#8b8d90"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-tsh102.webp",
+    "img": "/catalog/swiss-military/sm-tsh102.webp",
+    "images": [
+      "/catalog/swiss-military/sm-tsh102.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30109,
+    "sku": "SM-TSH90",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Super Supreme Polo T-Shirt - Purple",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Super Supreme Polo T-Shirt in Purple. Material: Blended Cotton, 230-240 GSM. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Blended Cotton, 230-240 GSM",
+      "Colour: Purple",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Men's regular fit",
+      "Minimal wrinkles after long working hours",
+      "Stretchable collar and sleeve rib",
+      "Swiss cross logo",
+      "Slits on bottom hem"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "TSH-90",
+      "Color": "Purple",
+      "Material": "Blended Cotton, 230-240 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#4b0a8c"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-tsh90.webp",
+    "img": "/catalog/swiss-military/sm-tsh90.webp",
+    "images": [
+      "/catalog/swiss-military/sm-tsh90.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30110,
+    "sku": "SM-TSH5",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Elite Tipped Polo T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Elite Tipped Polo T-Shirt in White. Material: 80% Cotton 20% Polyester Pique, 230-240 GSM. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 80% Cotton 20% Polyester Pique, 230-240 GSM",
+      "Colour: White",
+      "Sizes: S, M, L, XL, XXL",
+      "Men's regular fit",
+      "Multi-colour tipping, placket and buttons",
+      "Ribbed cuffs",
+      "Embroidered Swiss cross logo on yoke",
+      "Bio-washed for a silky feel"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "TSH-5",
+      "Color": "White",
+      "Material": "80% Cotton 20% Polyester Pique, 230-240 GSM",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-tsh5.webp",
+    "img": "/catalog/swiss-military/sm-tsh5.webp",
+    "images": [
+      "/catalog/swiss-military/sm-tsh5.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30111,
+    "sku": "SM-TSH4",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Elite Tipped Polo T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Elite Tipped Polo T-Shirt in Black. Material: 80% Cotton 20% Polyester Pique, 230-240 GSM. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 80% Cotton 20% Polyester Pique, 230-240 GSM",
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL",
+      "Men's regular fit",
+      "Multi-colour tipping, placket and buttons",
+      "Ribbed cuffs",
+      "Embroidered Swiss cross logo on yoke",
+      "Bio-washed for a silky feel"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "TSH-4",
+      "Color": "Black",
+      "Material": "80% Cotton 20% Polyester Pique, 230-240 GSM",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-tsh4.webp",
+    "img": "/catalog/swiss-military/sm-tsh4.webp",
+    "images": [
+      "/catalog/swiss-military/sm-tsh4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30112,
+    "sku": "SM-TSH7",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Elite Tipped Polo T-Shirt - Navy",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Elite Tipped Polo T-Shirt in Navy. Material: 80% Cotton 20% Polyester Pique, 230-240 GSM. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 80% Cotton 20% Polyester Pique, 230-240 GSM",
+      "Colour: Navy",
+      "Sizes: S, M, L, XL, XXL",
+      "Men's regular fit",
+      "Multi-colour tipping, placket and buttons",
+      "Ribbed cuffs",
+      "Embroidered Swiss cross logo on yoke",
+      "Bio-washed for a silky feel"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "TSH-7",
+      "Color": "Navy",
+      "Material": "80% Cotton 20% Polyester Pique, 230-240 GSM",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#1b2440"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-tsh7.webp",
+    "img": "/catalog/swiss-military/sm-tsh7.webp",
+    "images": [
+      "/catalog/swiss-military/sm-tsh7.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30113,
+    "sku": "SM-TSH80",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Dynamic Round Neck T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Dynamic Round Neck T-Shirt in White. Material: 100% Cotton, 180 GSM. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton, 180 GSM",
+      "Colour: White",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Men's round neck",
+      "Bio-washed for a soft feel",
+      "Swiss cross logo on yoke",
+      "Knitted neck tape on collar seam"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "TSH-80",
+      "Color": "White",
+      "Material": "100% Cotton, 180 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-tsh80.webp",
+    "img": "/catalog/swiss-military/sm-tsh80.webp",
+    "images": [
+      "/catalog/swiss-military/sm-tsh80.webp",
+      "/catalog/swiss-military/sm-tsh80-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30114,
+    "sku": "SM-TSH81",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Dynamic Round Neck T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Dynamic Round Neck T-Shirt in Black. Material: 100% Cotton, 180 GSM. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton, 180 GSM",
+      "Colour: Black",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Men's round neck",
+      "Bio-washed for a soft feel",
+      "Swiss cross logo on yoke",
+      "Knitted neck tape on collar seam"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "TSH-81",
+      "Color": "Black",
+      "Material": "100% Cotton, 180 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-tsh81.webp",
+    "img": "/catalog/swiss-military/sm-tsh81.webp",
+    "images": [
+      "/catalog/swiss-military/sm-tsh81.webp",
+      "/catalog/swiss-military/sm-tsh81-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30115,
+    "sku": "SM-TSH82",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Dynamic Round Neck T-Shirt - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Dynamic Round Neck T-Shirt in Navy Blue. Material: 100% Cotton, 180 GSM. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton, 180 GSM",
+      "Colour: Navy Blue",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Men's round neck",
+      "Bio-washed for a soft feel",
+      "Swiss cross logo on yoke",
+      "Knitted neck tape on collar seam"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "TSH-82",
+      "Color": "Navy Blue",
+      "Material": "100% Cotton, 180 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1c2b4a"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-tsh82.webp",
+    "img": "/catalog/swiss-military/sm-tsh82.webp",
+    "images": [
+      "/catalog/swiss-military/sm-tsh82.webp",
+      "/catalog/swiss-military/sm-tsh82-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30116,
+    "sku": "SM-TSH83",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Dynamic Round Neck T-Shirt - Grey Melange",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Dynamic Round Neck T-Shirt in Grey Melange. Material: 100% Cotton, 180 GSM. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton, 180 GSM",
+      "Colour: Grey Melange",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Men's round neck",
+      "Bio-washed for a soft feel",
+      "Swiss cross logo on yoke",
+      "Knitted neck tape on collar seam"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "TSH-83",
+      "Color": "Grey Melange",
+      "Material": "100% Cotton, 180 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Grey Melange",
+        "hex": "#8d929c"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-tsh83.webp",
+    "img": "/catalog/swiss-military/sm-tsh83.webp",
+    "images": [
+      "/catalog/swiss-military/sm-tsh83.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30117,
+    "sku": "SM-TSH84",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Dynamic Round Neck T-Shirt - Charcoal Melange",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Dynamic Round Neck T-Shirt in Charcoal Melange. Material: 100% Cotton, 180 GSM. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton, 180 GSM",
+      "Colour: Charcoal Melange",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Men's round neck",
+      "Bio-washed for a soft feel",
+      "Swiss cross logo on yoke",
+      "Knitted neck tape on collar seam"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "TSH-84",
+      "Color": "Charcoal Melange",
+      "Material": "100% Cotton, 180 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal Melange",
+        "hex": "#4a4b4c"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-tsh84.webp",
+    "img": "/catalog/swiss-military/sm-tsh84.webp",
+    "images": [
+      "/catalog/swiss-military/sm-tsh84.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30118,
+    "sku": "SM-TSH85",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Dynamic Round Neck T-Shirt - Royal Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Dynamic Round Neck T-Shirt in Royal Blue. Material: 100% Cotton, 180 GSM. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton, 180 GSM",
+      "Colour: Royal Blue",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Men's round neck",
+      "Bio-washed for a soft feel",
+      "Swiss cross logo on yoke",
+      "Knitted neck tape on collar seam"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "TSH-85",
+      "Color": "Royal Blue",
+      "Material": "100% Cotton, 180 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Royal Blue",
+        "hex": "#1f45a8"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-tsh85.webp",
+    "img": "/catalog/swiss-military/sm-tsh85.webp",
+    "images": [
+      "/catalog/swiss-military/sm-tsh85.webp",
+      "/catalog/swiss-military/sm-tsh85-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30119,
+    "sku": "SM-TSH86",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Dynamic Round Neck T-Shirt - Red",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Dynamic Round Neck T-Shirt in Red. Material: 100% Cotton, 180 GSM. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton, 180 GSM",
+      "Colour: Red",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Men's round neck",
+      "Bio-washed for a soft feel",
+      "Swiss cross logo on yoke",
+      "Knitted neck tape on collar seam"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "TSH-86",
+      "Color": "Red",
+      "Material": "100% Cotton, 180 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#d0202a"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-tsh86.webp",
+    "img": "/catalog/swiss-military/sm-tsh86.webp",
+    "images": [
+      "/catalog/swiss-military/sm-tsh86.webp",
+      "/catalog/swiss-military/sm-tsh86-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30120,
+    "sku": "SM-TSH87",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Dynamic Round Neck T-Shirt - Light Yellow",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Dynamic Round Neck T-Shirt in Light Yellow. Material: 100% Cotton, 180 GSM. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton, 180 GSM",
+      "Colour: Light Yellow",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Men's round neck",
+      "Bio-washed for a soft feel",
+      "Swiss cross logo on yoke",
+      "Knitted neck tape on collar seam"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "TSH-87",
+      "Color": "Light Yellow",
+      "Material": "100% Cotton, 180 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Light Yellow",
+        "hex": "#e0ab14"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-tsh87.webp",
+    "img": "/catalog/swiss-military/sm-tsh87.webp",
+    "images": [
+      "/catalog/swiss-military/sm-tsh87.webp",
+      "/catalog/swiss-military/sm-tsh87-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30121,
+    "sku": "SM-TSH88",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Dynamic Round Neck T-Shirt - Orange",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Dynamic Round Neck T-Shirt in Orange. Material: 100% Cotton, 180 GSM. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton, 180 GSM",
+      "Colour: Orange",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Men's round neck",
+      "Bio-washed for a soft feel",
+      "Swiss cross logo on yoke",
+      "Knitted neck tape on collar seam"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "TSH-88",
+      "Color": "Orange",
+      "Material": "100% Cotton, 180 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Orange",
+        "hex": "#f0641e"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-tsh88.webp",
+    "img": "/catalog/swiss-military/sm-tsh88.webp",
+    "images": [
+      "/catalog/swiss-military/sm-tsh88.webp",
+      "/catalog/swiss-military/sm-tsh88-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30122,
+    "sku": "SM-TSH89",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Dynamic Round Neck T-Shirt - Forest Green",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Dynamic Round Neck T-Shirt in Forest Green. Material: 100% Cotton, 180 GSM. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton, 180 GSM",
+      "Colour: Forest Green",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Men's round neck",
+      "Bio-washed for a soft feel",
+      "Swiss cross logo on yoke",
+      "Knitted neck tape on collar seam"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "TSH-89",
+      "Color": "Forest Green",
+      "Material": "100% Cotton, 180 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Forest Green",
+        "hex": "#122b1a"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-tsh89.webp",
+    "img": "/catalog/swiss-military/sm-tsh89.webp",
+    "images": [
+      "/catalog/swiss-military/sm-tsh89.webp",
+      "/catalog/swiss-military/sm-tsh89-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30123,
+    "sku": "SM-TSH99",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Dynamic Dry-Fit Polo T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Dynamic Dry-Fit Polo T-Shirt in Black. Material: 100% Polyester, 200 GSM. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester, 200 GSM",
+      "Colour: Black",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Anti-microbial, moisture-managing fabric",
+      "Stretchable collar and sleeve rib",
+      "Swiss cross logo on yoke",
+      "Slits on bottom hem"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "TSH-99",
+      "Color": "Black",
+      "Material": "100% Polyester, 200 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-tsh99.webp",
+    "img": "/catalog/swiss-military/sm-tsh99.webp",
+    "images": [
+      "/catalog/swiss-military/sm-tsh99.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30124,
+    "sku": "SM-TSH98",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Dynamic Dry-Fit Polo T-Shirt - Lavender",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Dynamic Dry-Fit Polo T-Shirt in Lavender. Material: 100% Polyester, 200 GSM. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester, 200 GSM",
+      "Colour: Lavender",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Anti-microbial, moisture-managing fabric",
+      "Stretchable collar and sleeve rib",
+      "Swiss cross logo on yoke",
+      "Slits on bottom hem"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "TSH-98",
+      "Color": "Lavender",
+      "Material": "100% Polyester, 200 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Lavender",
+        "hex": "#7a5bb5"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-tsh98.webp",
+    "img": "/catalog/swiss-military/sm-tsh98.webp",
+    "images": [
+      "/catalog/swiss-military/sm-tsh98.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30125,
+    "sku": "SM-JAC7",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Dynamic Full Zipper Jacket - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Dynamic Full Zipper Jacket in Black. Material: 80% Cotton 20% Polyester, 280 GSM. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 80% Cotton 20% Polyester, 280 GSM",
+      "Colour: Black",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "YKK zipper with branded puller",
+      "Stretchable ribbed cuffs and bottom",
+      "Swiss cross logo at back"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "JAC-7",
+      "Color": "Black",
+      "Material": "80% Cotton 20% Polyester, 280 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-jac7.webp",
+    "img": "/catalog/swiss-military/sm-jac7.webp",
+    "images": [
+      "/catalog/swiss-military/sm-jac7.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30126,
+    "sku": "SM-JAC4",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Alpine Interlock Full Zipper Jacket - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Alpine Interlock Full Zipper Jacket in Black. Material: 100% Polyester Interlock, 290 GSM. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester Interlock, 290 GSM",
+      "Colour: Black",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Regular fit with side-entry pockets",
+      "Metal puller with Vislon zip",
+      "Micro poly fibre yoke patch",
+      "Swiss cross logo at neck yoke"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "JAC-4",
+      "Color": "Black",
+      "Material": "100% Polyester Interlock, 290 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-jac4.webp",
+    "img": "/catalog/swiss-military/sm-jac4.webp",
+    "images": [
+      "/catalog/swiss-military/sm-jac4.webp",
+      "/catalog/swiss-military/sm-jac4-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30127,
+    "sku": "SM-JAC14",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Alpine Interlock Full Zipper Jacket - Grey Melange",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Alpine Interlock Full Zipper Jacket in Grey Melange. Material: 100% Polyester Interlock. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester Interlock",
+      "Colour: Grey Melange",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Lightweight with front zipper",
+      "Branded metal zip puller",
+      "Micro poly fibre yoke patch",
+      "Swiss cross logo at back"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "JAC-14",
+      "Color": "Grey Melange",
+      "Material": "100% Polyester Interlock",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Grey Melange",
+        "hex": "#8d929c"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-jac14.webp",
+    "img": "/catalog/swiss-military/sm-jac14.webp",
+    "images": [
+      "/catalog/swiss-military/sm-jac14.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30128,
+    "sku": "SM-JAC6",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Dynamic Full Zipper Hoodie - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Dynamic Full Zipper Hoodie in Black. Material: 80% Cotton 20% Polyester, 280 GSM. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 80% Cotton 20% Polyester, 280 GSM",
+      "Colour: Black",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "YKK zipper with branded puller",
+      "Stretchable ribbed cuffs and bottom",
+      "Swiss cross logo at back"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "JAC-6",
+      "Color": "Black",
+      "Material": "80% Cotton 20% Polyester, 280 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-jac6.webp",
+    "img": "/catalog/swiss-military/sm-jac6.webp",
+    "images": [
+      "/catalog/swiss-military/sm-jac6.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30129,
+    "sku": "SM-JAC16",
+    "brand": "Swiss Military",
+    "title": "Swiss Military Dynamic Pullover Hoodie - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Swiss Military Dynamic Pullover Hoodie in Black. Material: 60% Cotton 40% Polyester, 300 GSM. Available in sizes XS to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton 40% Polyester, 300 GSM",
+      "Colour: Black",
+      "Sizes: XS, S, M, L, XL, XXL, 3XL",
+      "Stretchable ribbed cuffs and bottom",
+      "Swiss cross logo on yoke",
+      "Eyelets with thick drawcord"
+    ],
+    "specs": {
+      "Brand": "Swiss Military",
+      "Article No": "JAC-16",
+      "Color": "Black",
+      "Material": "60% Cotton 40% Polyester, 300 GSM",
+      "Sizes": "XS, S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/swiss-military/sm-jac16.webp",
+    "img": "/catalog/swiss-military/sm-jac16.webp",
+    "images": [
+      "/catalog/swiss-military/sm-jac16.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30130,
+    "sku": "ADI-B30903",
+    "brand": "Adidas",
+    "title": "Adidas Dryfit Polo T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Dryfit Polo T-Shirt in Black. Material: 100% Polyester. Available in sizes S to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "B30903",
+      "Color": "Black",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-b30903.webp",
+    "img": "/catalog/adidas/adi-b30903.webp",
+    "images": [
+      "/catalog/adidas/adi-b30903.webp",
+      "/catalog/adidas/adi-b30903-2.webp",
+      "/catalog/adidas/adi-b30903-3.webp",
+      "/catalog/adidas/adi-b30903-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30131,
+    "sku": "ADI-B30904",
+    "brand": "Adidas",
+    "title": "Adidas Dryfit Polo T-Shirt - Navy",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Dryfit Polo T-Shirt in Navy. Material: 100% Polyester. Available in sizes S to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Navy",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "B30904",
+      "Color": "Navy",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#1b2440"
+      }
+    ],
+    "image": "/catalog/adidas/adi-b30904.webp",
+    "img": "/catalog/adidas/adi-b30904.webp",
+    "images": [
+      "/catalog/adidas/adi-b30904.webp",
+      "/catalog/adidas/adi-b30904-2.webp",
+      "/catalog/adidas/adi-b30904-3.webp",
+      "/catalog/adidas/adi-b30904-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30132,
+    "sku": "ADI-B30905",
+    "brand": "Adidas",
+    "title": "Adidas Dryfit Polo T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Dryfit Polo T-Shirt in White. Material: 100% Polyester. Available in sizes S to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: White",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "B30905",
+      "Color": "White",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-b30905.webp",
+    "img": "/catalog/adidas/adi-b30905.webp",
+    "images": [
+      "/catalog/adidas/adi-b30905.webp",
+      "/catalog/adidas/adi-b30905-2.webp",
+      "/catalog/adidas/adi-b30905-3.webp",
+      "/catalog/adidas/adi-b30905-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30133,
+    "sku": "ADI-B30906",
+    "brand": "Adidas",
+    "title": "Adidas Dryfit Polo T-Shirt - Dark Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Dryfit Polo T-Shirt in Dark Grey. Material: 100% Polyester. Available in sizes S to 3XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Dark Grey",
+      "Sizes: S, M, L, XL, XXL, 3XL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "B30906",
+      "Color": "Dark Grey",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL, 3XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "colors": [
+      {
+        "name": "Dark Grey",
+        "hex": "#3d434d"
+      }
+    ],
+    "image": "/catalog/adidas/adi-b30906.webp",
+    "img": "/catalog/adidas/adi-b30906.webp",
+    "images": [
+      "/catalog/adidas/adi-b30906.webp",
+      "/catalog/adidas/adi-b30906-2.webp",
+      "/catalog/adidas/adi-b30906-3.webp",
+      "/catalog/adidas/adi-b30906-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30134,
+    "sku": "ADI-B30907",
+    "brand": "Adidas",
+    "title": "Adidas Dryfit Polo T-Shirt - Red",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Dryfit Polo T-Shirt in Red. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Red",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "B30907",
+      "Color": "Red",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#d0202a"
+      }
+    ],
+    "image": "/catalog/adidas/adi-b30907.webp",
+    "img": "/catalog/adidas/adi-b30907.webp",
+    "images": [
+      "/catalog/adidas/adi-b30907.webp",
+      "/catalog/adidas/adi-b30907-2.webp",
+      "/catalog/adidas/adi-b30907-3.webp",
+      "/catalog/adidas/adi-b30907-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30135,
+    "sku": "ADI-S89139",
+    "brand": "Adidas",
+    "title": "Adidas Dryfit Polo T-Shirt - Red",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Dryfit Polo T-Shirt in Red. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Red",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "S89139",
+      "Color": "Red",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#d0202a"
+      }
+    ],
+    "image": "/catalog/adidas/adi-s89139.webp",
+    "img": "/catalog/adidas/adi-s89139.webp",
+    "images": [
+      "/catalog/adidas/adi-s89139.webp",
+      "/catalog/adidas/adi-s89139-2.webp",
+      "/catalog/adidas/adi-s89139-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30136,
+    "sku": "ADI-S89140",
+    "brand": "Adidas",
+    "title": "Adidas Dryfit Polo T-Shirt - Royal Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Dryfit Polo T-Shirt in Royal Blue. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Royal Blue",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "S89140",
+      "Color": "Royal Blue",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Royal Blue",
+        "hex": "#1f45a8"
+      }
+    ],
+    "image": "/catalog/adidas/adi-s89140.webp",
+    "img": "/catalog/adidas/adi-s89140.webp",
+    "images": [
+      "/catalog/adidas/adi-s89140.webp",
+      "/catalog/adidas/adi-s89140-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30137,
+    "sku": "ADI-S89143",
+    "brand": "Adidas",
+    "title": "Adidas Dryfit Polo T-Shirt - Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Dryfit Polo T-Shirt in Grey. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Grey",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "S89143",
+      "Color": "Grey",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Grey",
+        "hex": "#8b8d90"
+      }
+    ],
+    "image": "/catalog/adidas/adi-s89143.webp",
+    "img": "/catalog/adidas/adi-s89143.webp",
+    "images": [
+      "/catalog/adidas/adi-s89143.webp",
+      "/catalog/adidas/adi-s89143-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30138,
+    "sku": "ADI-S89144",
+    "brand": "Adidas",
+    "title": "Adidas Dryfit Polo T-Shirt - Navy",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Dryfit Polo T-Shirt in Navy. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Navy",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "S89144",
+      "Color": "Navy",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#1b2440"
+      }
+    ],
+    "image": "/catalog/adidas/adi-s89144.webp",
+    "img": "/catalog/adidas/adi-s89144.webp",
+    "images": [
+      "/catalog/adidas/adi-s89144.webp",
+      "/catalog/adidas/adi-s89144-2.webp",
+      "/catalog/adidas/adi-s89144-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30139,
+    "sku": "ADI-S89145",
+    "brand": "Adidas",
+    "title": "Adidas Dryfit Polo T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Dryfit Polo T-Shirt in White. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: White",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "S89145",
+      "Color": "White",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-s89145.webp",
+    "img": "/catalog/adidas/adi-s89145.webp",
+    "images": [
+      "/catalog/adidas/adi-s89145.webp",
+      "/catalog/adidas/adi-s89145-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30140,
+    "sku": "ADI-FI0637",
+    "brand": "Adidas",
+    "title": "Adidas Dryfit Polo T-Shirt - Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Dryfit Polo T-Shirt in Blue. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Blue",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "FI0637",
+      "Color": "Blue",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#2a6fc4"
+      }
+    ],
+    "image": "/catalog/adidas/adi-fi0637.webp",
+    "img": "/catalog/adidas/adi-fi0637.webp",
+    "images": [
+      "/catalog/adidas/adi-fi0637.webp",
+      "/catalog/adidas/adi-fi0637-2.webp",
+      "/catalog/adidas/adi-fi0637-3.webp",
+      "/catalog/adidas/adi-fi0637-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30141,
+    "sku": "ADI-FI0638",
+    "brand": "Adidas",
+    "title": "Adidas Dryfit Polo T-Shirt - Yellow",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Dryfit Polo T-Shirt in Yellow. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Yellow",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "FI0638",
+      "Color": "Yellow",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Yellow",
+        "hex": "#f2c21a"
+      }
+    ],
+    "image": "/catalog/adidas/adi-fi0638.webp",
+    "img": "/catalog/adidas/adi-fi0638.webp",
+    "images": [
+      "/catalog/adidas/adi-fi0638.webp",
+      "/catalog/adidas/adi-fi0638-2.webp",
+      "/catalog/adidas/adi-fi0638-3.webp",
+      "/catalog/adidas/adi-fi0638-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30142,
+    "sku": "ADI-DN3093",
+    "brand": "Adidas",
+    "title": "Adidas Climalite Polo T-Shirt - Navy",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Climalite Polo T-Shirt in Navy. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Navy",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "DN3093",
+      "Color": "Navy",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#1b2440"
+      }
+    ],
+    "image": "/catalog/adidas/adi-dn3093.webp",
+    "img": "/catalog/adidas/adi-dn3093.webp",
+    "images": [
+      "/catalog/adidas/adi-dn3093.webp",
+      "/catalog/adidas/adi-dn3093-2.webp",
+      "/catalog/adidas/adi-dn3093-3.webp",
+      "/catalog/adidas/adi-dn3093-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30143,
+    "sku": "ADI-DN3094",
+    "brand": "Adidas",
+    "title": "Adidas Climalite Polo T-Shirt - Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Climalite Polo T-Shirt in Grey. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Grey",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "DN3094",
+      "Color": "Grey",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Grey",
+        "hex": "#8b8d90"
+      }
+    ],
+    "image": "/catalog/adidas/adi-dn3094.webp",
+    "img": "/catalog/adidas/adi-dn3094.webp",
+    "images": [
+      "/catalog/adidas/adi-dn3094.webp",
+      "/catalog/adidas/adi-dn3094-2.webp",
+      "/catalog/adidas/adi-dn3094-3.webp",
+      "/catalog/adidas/adi-dn3094-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30144,
+    "sku": "ADI-DN3095",
+    "brand": "Adidas",
+    "title": "Adidas Climalite Polo T-Shirt - Royal Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Climalite Polo T-Shirt in Royal Blue. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Royal Blue",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "DN3095",
+      "Color": "Royal Blue",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Royal Blue",
+        "hex": "#1f45a8"
+      }
+    ],
+    "image": "/catalog/adidas/adi-dn3095.webp",
+    "img": "/catalog/adidas/adi-dn3095.webp",
+    "images": [
+      "/catalog/adidas/adi-dn3095.webp",
+      "/catalog/adidas/adi-dn3095-2.webp",
+      "/catalog/adidas/adi-dn3095-3.webp",
+      "/catalog/adidas/adi-dn3095-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30145,
+    "sku": "ADI-DP6034",
+    "brand": "Adidas",
+    "title": "Adidas Climalite Polo T-Shirt - Black/White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Climalite Polo T-Shirt in Black/White. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Black/White",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "DP6034",
+      "Color": "Black/White",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black/White",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-dp6034.webp",
+    "img": "/catalog/adidas/adi-dp6034.webp",
+    "images": [
+      "/catalog/adidas/adi-dp6034.webp",
+      "/catalog/adidas/adi-dp6034-2.webp",
+      "/catalog/adidas/adi-dp6034-3.webp",
+      "/catalog/adidas/adi-dp6034-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30146,
+    "sku": "ADI-DP6035",
+    "brand": "Adidas",
+    "title": "Adidas Climalite Polo T-Shirt - White/Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Climalite Polo T-Shirt in White/Black. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: White/Black",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "DP6035",
+      "Color": "White/Black",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "White/Black",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-dp6035.webp",
+    "img": "/catalog/adidas/adi-dp6035.webp",
+    "images": [
+      "/catalog/adidas/adi-dp6035.webp",
+      "/catalog/adidas/adi-dp6035-2.webp",
+      "/catalog/adidas/adi-dp6035-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30147,
+    "sku": "ADI-FJ6260",
+    "brand": "Adidas",
+    "title": "Adidas Climalite Polo T-Shirt - Yellow",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Climalite Polo T-Shirt in Yellow. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Yellow",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "FJ6260",
+      "Color": "Yellow",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Yellow",
+        "hex": "#f2c21a"
+      }
+    ],
+    "image": "/catalog/adidas/adi-fj6260.webp",
+    "img": "/catalog/adidas/adi-fj6260.webp",
+    "images": [
+      "/catalog/adidas/adi-fj6260.webp",
+      "/catalog/adidas/adi-fj6260-2.webp",
+      "/catalog/adidas/adi-fj6260-3.webp",
+      "/catalog/adidas/adi-fj6260-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30148,
+    "sku": "ADI-DN3224",
+    "brand": "Adidas",
+    "title": "Adidas Round Neck T-Shirt - Neon Yellow",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Round Neck T-Shirt in Neon Yellow. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Neon Yellow",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "DN3224 / JE9489",
+      "Color": "Neon Yellow",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Neon Yellow",
+        "hex": "#dff56a"
+      }
+    ],
+    "image": "/catalog/adidas/adi-dn3224.webp",
+    "img": "/catalog/adidas/adi-dn3224.webp",
+    "images": [
+      "/catalog/adidas/adi-dn3224.webp",
+      "/catalog/adidas/adi-dn3224-2.webp",
+      "/catalog/adidas/adi-dn3224-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30149,
+    "sku": "ADI-DN3225",
+    "brand": "Adidas",
+    "title": "Adidas Round Neck T-Shirt - Energy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Round Neck T-Shirt in Energy Blue. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Energy Blue",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "DN3225 / JE9490",
+      "Color": "Energy Blue",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Energy Blue",
+        "hex": "#1fa9c4"
+      }
+    ],
+    "image": "/catalog/adidas/adi-dn3225.webp",
+    "img": "/catalog/adidas/adi-dn3225.webp",
+    "images": [
+      "/catalog/adidas/adi-dn3225.webp",
+      "/catalog/adidas/adi-dn3225-2.webp",
+      "/catalog/adidas/adi-dn3225-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30150,
+    "sku": "ADI-DN3226",
+    "brand": "Adidas",
+    "title": "Adidas Round Neck T-Shirt - Navy",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Round Neck T-Shirt in Navy. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Navy",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "DN3226 / JE9491",
+      "Color": "Navy",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#1b2440"
+      }
+    ],
+    "image": "/catalog/adidas/adi-dn3226.webp",
+    "img": "/catalog/adidas/adi-dn3226.webp",
+    "images": [
+      "/catalog/adidas/adi-dn3226.webp",
+      "/catalog/adidas/adi-dn3226-2.webp",
+      "/catalog/adidas/adi-dn3226-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30151,
+    "sku": "ADI-DN3227",
+    "brand": "Adidas",
+    "title": "Adidas Round Neck T-Shirt - Orange",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Round Neck T-Shirt in Orange. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Orange",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "DN3227",
+      "Color": "Orange",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Orange",
+        "hex": "#f0641e"
+      }
+    ],
+    "image": "/catalog/adidas/adi-dn3227.webp",
+    "img": "/catalog/adidas/adi-dn3227.webp",
+    "images": [
+      "/catalog/adidas/adi-dn3227.webp",
+      "/catalog/adidas/adi-dn3227-2.webp",
+      "/catalog/adidas/adi-dn3227-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30152,
+    "sku": "ADI-IY3820",
+    "brand": "Adidas",
+    "title": "Adidas Cotton Round Neck T-Shirt - Bright Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Cotton Round Neck T-Shirt in Bright Blue. Material: 100% Cotton, 170 GSM. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton, 170 GSM",
+      "Colour: Bright Blue",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IY3820",
+      "Color": "Bright Blue",
+      "Material": "100% Cotton, 170 GSM",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Bright Blue",
+        "hex": "#1283d6"
+      }
+    ],
+    "image": "/catalog/adidas/adi-iy3820.webp",
+    "img": "/catalog/adidas/adi-iy3820.webp",
+    "images": [
+      "/catalog/adidas/adi-iy3820.webp",
+      "/catalog/adidas/adi-iy3820-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30153,
+    "sku": "ADI-IY3821",
+    "brand": "Adidas",
+    "title": "Adidas Cotton Round Neck T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Cotton Round Neck T-Shirt in Black. Material: 100% Cotton, 170 GSM. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton, 170 GSM",
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IY3821",
+      "Color": "Black",
+      "Material": "100% Cotton, 170 GSM",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-iy3821.webp",
+    "img": "/catalog/adidas/adi-iy3821.webp",
+    "images": [
+      "/catalog/adidas/adi-iy3821.webp",
+      "/catalog/adidas/adi-iy3821-2.webp",
+      "/catalog/adidas/adi-iy3821-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30154,
+    "sku": "ADI-IY3822",
+    "brand": "Adidas",
+    "title": "Adidas Cotton Round Neck T-Shirt - Royal Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Cotton Round Neck T-Shirt in Royal Blue. Material: 100% Cotton, 170 GSM. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton, 170 GSM",
+      "Colour: Royal Blue",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IY3822",
+      "Color": "Royal Blue",
+      "Material": "100% Cotton, 170 GSM",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Royal Blue",
+        "hex": "#1f45a8"
+      }
+    ],
+    "image": "/catalog/adidas/adi-iy3822.webp",
+    "img": "/catalog/adidas/adi-iy3822.webp",
+    "images": [
+      "/catalog/adidas/adi-iy3822.webp",
+      "/catalog/adidas/adi-iy3822-2.webp",
+      "/catalog/adidas/adi-iy3822-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30155,
+    "sku": "ADI-IY3823",
+    "brand": "Adidas",
+    "title": "Adidas Cotton Round Neck T-Shirt - Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Cotton Round Neck T-Shirt in Blue. Material: 100% Cotton, 170 GSM. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton, 170 GSM",
+      "Colour: Blue",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IY3823",
+      "Color": "Blue",
+      "Material": "100% Cotton, 170 GSM",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#2a6fc4"
+      }
+    ],
+    "image": "/catalog/adidas/adi-iy3823.webp",
+    "img": "/catalog/adidas/adi-iy3823.webp",
+    "images": [
+      "/catalog/adidas/adi-iy3823.webp",
+      "/catalog/adidas/adi-iy3823-2.webp",
+      "/catalog/adidas/adi-iy3823-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30156,
+    "sku": "ADI-IY3824",
+    "brand": "Adidas",
+    "title": "Adidas Cotton Round Neck T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Cotton Round Neck T-Shirt in White. Material: 100% Cotton, 170 GSM. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton, 170 GSM",
+      "Colour: White",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IY3824",
+      "Color": "White",
+      "Material": "100% Cotton, 170 GSM",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-iy3824.webp",
+    "img": "/catalog/adidas/adi-iy3824.webp",
+    "images": [
+      "/catalog/adidas/adi-iy3824.webp",
+      "/catalog/adidas/adi-iy3824-2.webp",
+      "/catalog/adidas/adi-iy3824-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30157,
+    "sku": "ADI-HZ5390",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - Navy",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in Navy. Material: 60% Cotton, 40% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Polyester",
+      "Colour: Navy",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "HZ5390",
+      "Color": "Navy",
+      "Material": "60% Cotton, 40% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#1b2440"
+      }
+    ],
+    "image": "/catalog/adidas/adi-hz5390.webp",
+    "img": "/catalog/adidas/adi-hz5390.webp",
+    "images": [
+      "/catalog/adidas/adi-hz5390.webp",
+      "/catalog/adidas/adi-hz5390-2.webp",
+      "/catalog/adidas/adi-hz5390-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30158,
+    "sku": "ADI-HZ5392",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in Black. Material: 60% Cotton, 40% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Polyester",
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "HZ5392",
+      "Color": "Black",
+      "Material": "60% Cotton, 40% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-hz5392.webp",
+    "img": "/catalog/adidas/adi-hz5392.webp",
+    "images": [
+      "/catalog/adidas/adi-hz5392.webp",
+      "/catalog/adidas/adi-hz5392-2.webp",
+      "/catalog/adidas/adi-hz5392-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30159,
+    "sku": "ADI-DP6041",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in Black. Material: 60% Cotton, 40% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Polyester",
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "DP6041",
+      "Color": "Black",
+      "Material": "60% Cotton, 40% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-dp6041.webp",
+    "img": "/catalog/adidas/adi-dp6041.webp",
+    "images": [
+      "/catalog/adidas/adi-dp6041.webp",
+      "/catalog/adidas/adi-dp6041-2.webp",
+      "/catalog/adidas/adi-dp6041-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30160,
+    "sku": "ADI-DP6042",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - Navy",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in Navy. Material: 60% Cotton, 40% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Polyester",
+      "Colour: Navy",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "DP6042",
+      "Color": "Navy",
+      "Material": "60% Cotton, 40% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#1b2440"
+      }
+    ],
+    "image": "/catalog/adidas/adi-dp6042.webp",
+    "img": "/catalog/adidas/adi-dp6042.webp",
+    "images": [
+      "/catalog/adidas/adi-dp6042.webp",
+      "/catalog/adidas/adi-dp6042-2.webp",
+      "/catalog/adidas/adi-dp6042-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30161,
+    "sku": "ADI-DP6043",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - Sage Green",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in Sage Green. Material: 60% Cotton, 40% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Polyester",
+      "Colour: Sage Green",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "DP6043",
+      "Color": "Sage Green",
+      "Material": "60% Cotton, 40% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Sage Green",
+        "hex": "#7f958a"
+      }
+    ],
+    "image": "/catalog/adidas/adi-dp6043.webp",
+    "img": "/catalog/adidas/adi-dp6043.webp",
+    "images": [
+      "/catalog/adidas/adi-dp6043.webp",
+      "/catalog/adidas/adi-dp6043-2.webp",
+      "/catalog/adidas/adi-dp6043-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30162,
+    "sku": "ADI-DP6044",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in White. Material: 60% Cotton, 40% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Polyester",
+      "Colour: White",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "DP6044",
+      "Color": "White",
+      "Material": "60% Cotton, 40% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-dp6044.webp",
+    "img": "/catalog/adidas/adi-dp6044.webp",
+    "images": [
+      "/catalog/adidas/adi-dp6044.webp",
+      "/catalog/adidas/adi-dp6044-2.webp",
+      "/catalog/adidas/adi-dp6044-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30163,
+    "sku": "ADI-DN3097",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - Grey Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in Grey Blue. Material: 60% Cotton, 40% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Polyester",
+      "Colour: Grey Blue",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "DN3097 / FI0560",
+      "Color": "Grey Blue",
+      "Material": "60% Cotton, 40% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Grey Blue",
+        "hex": "#a3adb5"
+      }
+    ],
+    "image": "/catalog/adidas/adi-dn3097.webp",
+    "img": "/catalog/adidas/adi-dn3097.webp",
+    "images": [
+      "/catalog/adidas/adi-dn3097.webp",
+      "/catalog/adidas/adi-dn3097-2.webp",
+      "/catalog/adidas/adi-dn3097-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30164,
+    "sku": "ADI-DN3098",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in Blue. Material: 60% Cotton, 40% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Polyester",
+      "Colour: Blue",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "DN3098 / FI0559",
+      "Color": "Blue",
+      "Material": "60% Cotton, 40% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#2a6fc4"
+      }
+    ],
+    "image": "/catalog/adidas/adi-dn3098.webp",
+    "img": "/catalog/adidas/adi-dn3098.webp",
+    "images": [
+      "/catalog/adidas/adi-dn3098.webp",
+      "/catalog/adidas/adi-dn3098-2.webp",
+      "/catalog/adidas/adi-dn3098-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30165,
+    "sku": "ADI-HI5591",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - Green",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in Green. Material: 60% Cotton, 40% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Polyester",
+      "Colour: Green",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "HI5591",
+      "Color": "Green",
+      "Material": "60% Cotton, 40% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Green",
+        "hex": "#0f5a4f"
+      }
+    ],
+    "image": "/catalog/adidas/adi-hi5591.webp",
+    "img": "/catalog/adidas/adi-hi5591.webp",
+    "images": [
+      "/catalog/adidas/adi-hi5591.webp",
+      "/catalog/adidas/adi-hi5591-2.webp",
+      "/catalog/adidas/adi-hi5591-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30166,
+    "sku": "ADI-HI5592",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - Haze Coral",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in Haze Coral. Material: 60% Cotton, 40% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Polyester",
+      "Colour: Haze Coral",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "HI5592",
+      "Color": "Haze Coral",
+      "Material": "60% Cotton, 40% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Haze Coral",
+        "hex": "#f2b8a8"
+      }
+    ],
+    "image": "/catalog/adidas/adi-hi5592.webp",
+    "img": "/catalog/adidas/adi-hi5592.webp",
+    "images": [
+      "/catalog/adidas/adi-hi5592.webp",
+      "/catalog/adidas/adi-hi5592-2.webp",
+      "/catalog/adidas/adi-hi5592-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30167,
+    "sku": "ADI-HI5593",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - Maroon",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in Maroon. Material: 60% Cotton, 40% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Polyester",
+      "Colour: Maroon",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "HI5593",
+      "Color": "Maroon",
+      "Material": "60% Cotton, 40% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Maroon",
+        "hex": "#7a1520"
+      }
+    ],
+    "image": "/catalog/adidas/adi-hi5593.webp",
+    "img": "/catalog/adidas/adi-hi5593.webp",
+    "images": [
+      "/catalog/adidas/adi-hi5593.webp",
+      "/catalog/adidas/adi-hi5593-2.webp",
+      "/catalog/adidas/adi-hi5593-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30168,
+    "sku": "ADI-HI5594",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - Navy",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in Navy. Material: 60% Cotton, 40% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Polyester",
+      "Colour: Navy",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "HI5594",
+      "Color": "Navy",
+      "Material": "60% Cotton, 40% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#1b2440"
+      }
+    ],
+    "image": "/catalog/adidas/adi-hi5594.webp",
+    "img": "/catalog/adidas/adi-hi5594.webp",
+    "images": [
+      "/catalog/adidas/adi-hi5594.webp",
+      "/catalog/adidas/adi-hi5594-2.webp",
+      "/catalog/adidas/adi-hi5594-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30169,
+    "sku": "ADI-HI5595",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in White. Material: 60% Cotton, 40% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Polyester",
+      "Colour: White",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "HI5595",
+      "Color": "White",
+      "Material": "60% Cotton, 40% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-hi5595.webp",
+    "img": "/catalog/adidas/adi-hi5595.webp",
+    "images": [
+      "/catalog/adidas/adi-hi5595.webp",
+      "/catalog/adidas/adi-hi5595-2.webp",
+      "/catalog/adidas/adi-hi5595-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30170,
+    "sku": "ADI-HI5596",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in Black. Material: 60% Cotton, 40% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Polyester",
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "HI5596",
+      "Color": "Black",
+      "Material": "60% Cotton, 40% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-hi5596.webp",
+    "img": "/catalog/adidas/adi-hi5596.webp",
+    "images": [
+      "/catalog/adidas/adi-hi5596.webp",
+      "/catalog/adidas/adi-hi5596-2.webp",
+      "/catalog/adidas/adi-hi5596-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30171,
+    "sku": "ADI-BS0674",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in White. Material: 60% Cotton, 40% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Polyester",
+      "Colour: White",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "BS0674",
+      "Color": "White",
+      "Material": "60% Cotton, 40% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-bs0674.webp",
+    "img": "/catalog/adidas/adi-bs0674.webp",
+    "images": [
+      "/catalog/adidas/adi-bs0674.webp",
+      "/catalog/adidas/adi-bs0674-2.webp",
+      "/catalog/adidas/adi-bs0674-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30172,
+    "sku": "ADI-BS0677",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - Red",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in Red. Material: 60% Cotton, 40% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Polyester",
+      "Colour: Red",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "BS0677",
+      "Color": "Red",
+      "Material": "60% Cotton, 40% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#d0202a"
+      }
+    ],
+    "image": "/catalog/adidas/adi-bs0677.webp",
+    "img": "/catalog/adidas/adi-bs0677.webp",
+    "images": [
+      "/catalog/adidas/adi-bs0677.webp",
+      "/catalog/adidas/adi-bs0677-2.webp",
+      "/catalog/adidas/adi-bs0677-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30173,
+    "sku": "ADI-BS0682",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in Blue. Material: 60% Cotton, 40% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Polyester",
+      "Colour: Blue",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "BS0682",
+      "Color": "Blue",
+      "Material": "60% Cotton, 40% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#2a6fc4"
+      }
+    ],
+    "image": "/catalog/adidas/adi-bs0682.webp",
+    "img": "/catalog/adidas/adi-bs0682.webp",
+    "images": [
+      "/catalog/adidas/adi-bs0682.webp",
+      "/catalog/adidas/adi-bs0682-2.webp",
+      "/catalog/adidas/adi-bs0682-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30174,
+    "sku": "ADI-BS0685",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - Bright Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in Bright Blue. Material: 60% Cotton, 40% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Polyester",
+      "Colour: Bright Blue",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "BS0685",
+      "Color": "Bright Blue",
+      "Material": "60% Cotton, 40% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Bright Blue",
+        "hex": "#1283d6"
+      }
+    ],
+    "image": "/catalog/adidas/adi-bs0685.webp",
+    "img": "/catalog/adidas/adi-bs0685.webp",
+    "images": [
+      "/catalog/adidas/adi-bs0685.webp",
+      "/catalog/adidas/adi-bs0685-2.webp",
+      "/catalog/adidas/adi-bs0685-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30175,
+    "sku": "ADI-BS0693",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in White. Material: 60% Cotton, 40% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Polyester",
+      "Colour: White",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "BS0693",
+      "Color": "White",
+      "Material": "60% Cotton, 40% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-bs0693.webp",
+    "img": "/catalog/adidas/adi-bs0693.webp",
+    "images": [
+      "/catalog/adidas/adi-bs0693.webp",
+      "/catalog/adidas/adi-bs0693-2.webp",
+      "/catalog/adidas/adi-bs0693-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30176,
+    "sku": "ADI-BS0699",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in Blue. Material: 60% Cotton, 40% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Polyester",
+      "Colour: Blue",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "BS0699",
+      "Color": "Blue",
+      "Material": "60% Cotton, 40% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#2a6fc4"
+      }
+    ],
+    "image": "/catalog/adidas/adi-bs0699.webp",
+    "img": "/catalog/adidas/adi-bs0699.webp",
+    "images": [
+      "/catalog/adidas/adi-bs0699.webp",
+      "/catalog/adidas/adi-bs0699-2.webp",
+      "/catalog/adidas/adi-bs0699-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30177,
+    "sku": "ADI-IX3306",
+    "brand": "Adidas",
+    "title": "Adidas Cotton Tipping Polo T-Shirt - Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Cotton Tipping Polo T-Shirt in Grey. Material: 100% Cotton, 210 GSM. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton, 210 GSM",
+      "Colour: Grey",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IX3306",
+      "Color": "Grey",
+      "Material": "100% Cotton, 210 GSM",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Grey",
+        "hex": "#8b8d90"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ix3306.webp",
+    "img": "/catalog/adidas/adi-ix3306.webp",
+    "images": [
+      "/catalog/adidas/adi-ix3306.webp",
+      "/catalog/adidas/adi-ix3306-2.webp",
+      "/catalog/adidas/adi-ix3306-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30178,
+    "sku": "ADI-IX3307",
+    "brand": "Adidas",
+    "title": "Adidas Cotton Tipping Polo T-Shirt - Off White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Cotton Tipping Polo T-Shirt in Off White. Material: 100% Cotton, 210 GSM. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton, 210 GSM",
+      "Colour: Off White",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IX3307",
+      "Color": "Off White",
+      "Material": "100% Cotton, 210 GSM",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Off White",
+        "hex": "#f3eee4"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ix3307.webp",
+    "img": "/catalog/adidas/adi-ix3307.webp",
+    "images": [
+      "/catalog/adidas/adi-ix3307.webp",
+      "/catalog/adidas/adi-ix3307-2.webp",
+      "/catalog/adidas/adi-ix3307-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30179,
+    "sku": "ADI-IX3309",
+    "brand": "Adidas",
+    "title": "Adidas Cotton Tipping Polo T-Shirt - Navy",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Cotton Tipping Polo T-Shirt in Navy. Material: 100% Cotton, 210 GSM. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton, 210 GSM",
+      "Colour: Navy",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IX3309",
+      "Color": "Navy",
+      "Material": "100% Cotton, 210 GSM",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#1b2440"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ix3309.webp",
+    "img": "/catalog/adidas/adi-ix3309.webp",
+    "images": [
+      "/catalog/adidas/adi-ix3309.webp",
+      "/catalog/adidas/adi-ix3309-2.webp",
+      "/catalog/adidas/adi-ix3309-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30180,
+    "sku": "ADI-IX3310",
+    "brand": "Adidas",
+    "title": "Adidas Cotton Tipping Polo T-Shirt - Green",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Cotton Tipping Polo T-Shirt in Green. Material: 100% Cotton, 210 GSM. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton, 210 GSM",
+      "Colour: Green",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IX3310",
+      "Color": "Green",
+      "Material": "100% Cotton, 210 GSM",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Green",
+        "hex": "#0f5a4f"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ix3310.webp",
+    "img": "/catalog/adidas/adi-ix3310.webp",
+    "images": [
+      "/catalog/adidas/adi-ix3310.webp",
+      "/catalog/adidas/adi-ix3310-2.webp",
+      "/catalog/adidas/adi-ix3310-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30181,
+    "sku": "ADI-IX3311",
+    "brand": "Adidas",
+    "title": "Adidas Cotton Tipping Polo T-Shirt - Royal Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Cotton Tipping Polo T-Shirt in Royal Blue. Material: 100% Cotton, 210 GSM. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton, 210 GSM",
+      "Colour: Royal Blue",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IX3311",
+      "Color": "Royal Blue",
+      "Material": "100% Cotton, 210 GSM",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Royal Blue",
+        "hex": "#1f45a8"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ix3311.webp",
+    "img": "/catalog/adidas/adi-ix3311.webp",
+    "images": [
+      "/catalog/adidas/adi-ix3311.webp",
+      "/catalog/adidas/adi-ix3311-2.webp",
+      "/catalog/adidas/adi-ix3311-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30182,
+    "sku": "ADI-IX3313",
+    "brand": "Adidas",
+    "title": "Adidas Cotton Tipping Polo T-Shirt - Red",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Cotton Tipping Polo T-Shirt in Red. Material: 100% Cotton, 210 GSM. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Cotton, 210 GSM",
+      "Colour: Red",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IX3313",
+      "Color": "Red",
+      "Material": "100% Cotton, 210 GSM",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#d0202a"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ix3313.webp",
+    "img": "/catalog/adidas/adi-ix3313.webp",
+    "images": [
+      "/catalog/adidas/adi-ix3313.webp",
+      "/catalog/adidas/adi-ix3313-2.webp",
+      "/catalog/adidas/adi-ix3313-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30183,
+    "sku": "ADI-JI9649",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in Grey. Material: 60% Cotton, 40% Recycled Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Recycled Polyester",
+      "Colour: Grey",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JI9649",
+      "Color": "Grey",
+      "Material": "60% Cotton, 40% Recycled Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Grey",
+        "hex": "#8b8d90"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ji9649.webp",
+    "img": "/catalog/adidas/adi-ji9649.webp",
+    "images": [
+      "/catalog/adidas/adi-ji9649.webp",
+      "/catalog/adidas/adi-ji9649-2.webp",
+      "/catalog/adidas/adi-ji9649-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30184,
+    "sku": "ADI-JI9650",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - Royal Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in Royal Blue. Material: 60% Cotton, 40% Recycled Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Recycled Polyester",
+      "Colour: Royal Blue",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JI9650",
+      "Color": "Royal Blue",
+      "Material": "60% Cotton, 40% Recycled Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Royal Blue",
+        "hex": "#1f45a8"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ji9650.webp",
+    "img": "/catalog/adidas/adi-ji9650.webp",
+    "images": [
+      "/catalog/adidas/adi-ji9650.webp",
+      "/catalog/adidas/adi-ji9650-2.webp",
+      "/catalog/adidas/adi-ji9650-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30185,
+    "sku": "ADI-JI9651",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - Navy",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in Navy. Material: 60% Cotton, 40% Recycled Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Recycled Polyester",
+      "Colour: Navy",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JI9651",
+      "Color": "Navy",
+      "Material": "60% Cotton, 40% Recycled Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#1b2440"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ji9651.webp",
+    "img": "/catalog/adidas/adi-ji9651.webp",
+    "images": [
+      "/catalog/adidas/adi-ji9651.webp",
+      "/catalog/adidas/adi-ji9651-2.webp",
+      "/catalog/adidas/adi-ji9651-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30186,
+    "sku": "ADI-JI5759",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in White. Material: 60% Cotton, 40% Recycled Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Recycled Polyester",
+      "Colour: White",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JI5759",
+      "Color": "White",
+      "Material": "60% Cotton, 40% Recycled Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ji5759.webp",
+    "img": "/catalog/adidas/adi-ji5759.webp",
+    "images": [
+      "/catalog/adidas/adi-ji5759.webp",
+      "/catalog/adidas/adi-ji5759-2.webp",
+      "/catalog/adidas/adi-ji5759-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30187,
+    "sku": "ADI-JI5760",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - Sky Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in Sky Blue. Material: 60% Cotton, 40% Recycled Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Recycled Polyester",
+      "Colour: Sky Blue",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JI5760",
+      "Color": "Sky Blue",
+      "Material": "60% Cotton, 40% Recycled Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Sky Blue",
+        "hex": "#c6d8e8"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ji5760.webp",
+    "img": "/catalog/adidas/adi-ji5760.webp",
+    "images": [
+      "/catalog/adidas/adi-ji5760.webp",
+      "/catalog/adidas/adi-ji5760-2.webp",
+      "/catalog/adidas/adi-ji5760-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30188,
+    "sku": "ADI-JI7199",
+    "brand": "Adidas",
+    "title": "Adidas Poly Cotton Polo T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Poly Cotton Polo T-Shirt in Black. Material: 60% Cotton, 40% Recycled Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Recycled Polyester",
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JI7199",
+      "Color": "Black",
+      "Material": "60% Cotton, 40% Recycled Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ji7199.webp",
+    "img": "/catalog/adidas/adi-ji7199.webp",
+    "images": [
+      "/catalog/adidas/adi-ji7199.webp",
+      "/catalog/adidas/adi-ji7199-2.webp",
+      "/catalog/adidas/adi-ji7199-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30189,
+    "sku": "ADI-CW1481",
+    "brand": "Adidas",
+    "title": "Adidas Jacket - Black/White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Jacket in Black/White. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Black/White",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "CW1481 / JE7968",
+      "Color": "Black/White",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black/White",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-cw1481.webp",
+    "img": "/catalog/adidas/adi-cw1481.webp",
+    "images": [
+      "/catalog/adidas/adi-cw1481.webp",
+      "/catalog/adidas/adi-cw1481-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30190,
+    "sku": "ADI-CW1482",
+    "brand": "Adidas",
+    "title": "Adidas Jacket - Navy/White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Jacket in Navy/White. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Navy/White",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "CW1482 / JE7967",
+      "Color": "Navy/White",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy/White",
+        "hex": "#1b2440"
+      }
+    ],
+    "image": "/catalog/adidas/adi-cw1482.webp",
+    "img": "/catalog/adidas/adi-cw1482.webp",
+    "images": [
+      "/catalog/adidas/adi-cw1482.webp",
+      "/catalog/adidas/adi-cw1482-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30191,
+    "sku": "ADI-DP5111",
+    "brand": "Adidas",
+    "title": "Adidas Jacket - Bright Blue/White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Jacket in Bright Blue/White. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Bright Blue/White",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "DP5111 / JE7966",
+      "Color": "Bright Blue/White",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Bright Blue/White",
+        "hex": "#1283d6"
+      }
+    ],
+    "image": "/catalog/adidas/adi-dp5111.webp",
+    "img": "/catalog/adidas/adi-dp5111.webp",
+    "images": [
+      "/catalog/adidas/adi-dp5111.webp",
+      "/catalog/adidas/adi-dp5111-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30192,
+    "sku": "ADI-JD3596",
+    "brand": "Adidas",
+    "title": "Adidas Track Top - Navy",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Track Top in Navy. Material: 100% Recycled Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Recycled Polyester",
+      "Colour: Navy",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JD3596",
+      "Color": "Navy",
+      "Material": "100% Recycled Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#1b2440"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jd3596.webp",
+    "img": "/catalog/adidas/adi-jd3596.webp",
+    "images": [
+      "/catalog/adidas/adi-jd3596.webp",
+      "/catalog/adidas/adi-jd3596-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30193,
+    "sku": "ADI-JD3597",
+    "brand": "Adidas",
+    "title": "Adidas Track Top - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Jackets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Track Top in Black. Material: 100% Recycled Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Recycled Polyester",
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JD3597",
+      "Color": "Black",
+      "Material": "100% Recycled Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jd3597.webp",
+    "img": "/catalog/adidas/adi-jd3597.webp",
+    "images": [
+      "/catalog/adidas/adi-jd3597.webp",
+      "/catalog/adidas/adi-jd3597-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30194,
+    "sku": "ADI-CW1434",
+    "brand": "Adidas",
+    "title": "Adidas Hoodie Jacket - Black/White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Hoodie Jacket in Black/White. Material: 60% Cotton, 40% Recycled Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Recycled Polyester",
+      "Colour: Black/White",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "CW1434 / JE7961",
+      "Color": "Black/White",
+      "Material": "60% Cotton, 40% Recycled Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black/White",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-cw1434.webp",
+    "img": "/catalog/adidas/adi-cw1434.webp",
+    "images": [
+      "/catalog/adidas/adi-cw1434.webp",
+      "/catalog/adidas/adi-cw1434-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30195,
+    "sku": "ADI-CW1435",
+    "brand": "Adidas",
+    "title": "Adidas Hoodie Jacket - Medium Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Hoodie Jacket in Medium Grey. Material: 60% Cotton, 40% Recycled Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Recycled Polyester",
+      "Colour: Medium Grey",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "CW1435 / JE7962",
+      "Color": "Medium Grey",
+      "Material": "60% Cotton, 40% Recycled Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Medium Grey",
+        "hex": "#cfd2d6"
+      }
+    ],
+    "image": "/catalog/adidas/adi-cw1435.webp",
+    "img": "/catalog/adidas/adi-cw1435.webp",
+    "images": [
+      "/catalog/adidas/adi-cw1435.webp",
+      "/catalog/adidas/adi-cw1435-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30196,
+    "sku": "ADI-DP4277",
+    "brand": "Adidas",
+    "title": "Adidas Hoodie Jacket - Cargo/Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Hoodie Jacket in Cargo/Black. Material: 60% Cotton, 40% Recycled Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Recycled Polyester",
+      "Colour: Cargo/Black",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "DP4277 / JE7963",
+      "Color": "Cargo/Black",
+      "Material": "60% Cotton, 40% Recycled Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Cargo/Black",
+        "hex": "#8a8573"
+      }
+    ],
+    "image": "/catalog/adidas/adi-dp4277.webp",
+    "img": "/catalog/adidas/adi-dp4277.webp",
+    "images": [
+      "/catalog/adidas/adi-dp4277.webp",
+      "/catalog/adidas/adi-dp4277-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30197,
+    "sku": "ADI-DP4278",
+    "brand": "Adidas",
+    "title": "Adidas Hoodie Jacket - Navy/White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Hoodie Jacket in Navy/White. Material: 60% Cotton, 40% Recycled Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 60% Cotton, 40% Recycled Polyester",
+      "Colour: Navy/White",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "DP4278 / JE7964",
+      "Color": "Navy/White",
+      "Material": "60% Cotton, 40% Recycled Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy/White",
+        "hex": "#1b2440"
+      }
+    ],
+    "image": "/catalog/adidas/adi-dp4278.webp",
+    "img": "/catalog/adidas/adi-dp4278.webp",
+    "images": [
+      "/catalog/adidas/adi-dp4278.webp",
+      "/catalog/adidas/adi-dp4278-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30198,
+    "sku": "ADI-B47003",
+    "brand": "Adidas",
+    "title": "Adidas Track Suit - Black/White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Track Suits",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Track Suit in Black/White. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Black/White",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "B47003 / IT5476",
+      "Color": "Black/White",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black/White",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-b47003.webp",
+    "img": "/catalog/adidas/adi-b47003.webp",
+    "images": [
+      "/catalog/adidas/adi-b47003.webp",
+      "/catalog/adidas/adi-b47003-2.webp",
+      "/catalog/adidas/adi-b47003-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30199,
+    "sku": "ADI-CF1838",
+    "brand": "Adidas",
+    "title": "Adidas Track Suit - Navy/White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Track Suits",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Track Suit in Navy/White. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Navy/White",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "CF1838 / IT5477 / IW9416",
+      "Color": "Navy/White",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy/White",
+        "hex": "#1b2440"
+      }
+    ],
+    "image": "/catalog/adidas/adi-cf1838.webp",
+    "img": "/catalog/adidas/adi-cf1838.webp",
+    "images": [
+      "/catalog/adidas/adi-cf1838.webp",
+      "/catalog/adidas/adi-cf1838-2.webp",
+      "/catalog/adidas/adi-cf1838-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30200,
+    "sku": "ADI-JN2083",
+    "brand": "Adidas",
+    "title": "Adidas Track Suit - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Track Suits",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Track Suit in White. Material: 100% Recycled Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Recycled Polyester",
+      "Colour: White",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JN2083",
+      "Color": "White",
+      "Material": "100% Recycled Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jn2083.webp",
+    "img": "/catalog/adidas/adi-jn2083.webp",
+    "images": [
+      "/catalog/adidas/adi-jn2083.webp",
+      "/catalog/adidas/adi-jn2083-2.webp",
+      "/catalog/adidas/adi-jn2083-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30201,
+    "sku": "ADI-JN2084",
+    "brand": "Adidas",
+    "title": "Adidas Track Suit - Navy",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Track Suits",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Track Suit in Navy. Material: 100% Recycled Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Recycled Polyester",
+      "Colour: Navy",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JN2084",
+      "Color": "Navy",
+      "Material": "100% Recycled Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#1b2440"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jn2084.webp",
+    "img": "/catalog/adidas/adi-jn2084.webp",
+    "images": [
+      "/catalog/adidas/adi-jn2084.webp",
+      "/catalog/adidas/adi-jn2084-2.webp",
+      "/catalog/adidas/adi-jn2084-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30202,
+    "sku": "ADI-JN2085",
+    "brand": "Adidas",
+    "title": "Adidas Track Suit - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Track Suits",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Track Suit in Black. Material: 100% Recycled Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Recycled Polyester",
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JN2085",
+      "Color": "Black",
+      "Material": "100% Recycled Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jn2085.webp",
+    "img": "/catalog/adidas/adi-jn2085.webp",
+    "images": [
+      "/catalog/adidas/adi-jn2085.webp",
+      "/catalog/adidas/adi-jn2085-2.webp",
+      "/catalog/adidas/adi-jn2085-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30203,
+    "sku": "ADI-CD3041",
+    "brand": "Adidas",
+    "title": "Adidas Dryfit Cap - Red",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Caps",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Dryfit Cap in Red. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Red"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "CD3041",
+      "Color": "Red"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#d0202a"
+      }
+    ],
+    "image": "/catalog/adidas/adi-cd3041.webp",
+    "img": "/catalog/adidas/adi-cd3041.webp",
+    "images": [
+      "/catalog/adidas/adi-cd3041.webp",
+      "/catalog/adidas/adi-cd3041-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30204,
+    "sku": "ADI-CD3042",
+    "brand": "Adidas",
+    "title": "Adidas Dryfit Cap - Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Caps",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Dryfit Cap in Blue. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Blue"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "CD3042",
+      "Color": "Blue"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#2a6fc4"
+      }
+    ],
+    "image": "/catalog/adidas/adi-cd3042.webp",
+    "img": "/catalog/adidas/adi-cd3042.webp",
+    "images": [
+      "/catalog/adidas/adi-cd3042.webp",
+      "/catalog/adidas/adi-cd3042-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30205,
+    "sku": "ADI-IL6983",
+    "brand": "Adidas",
+    "title": "Adidas Dryfit Cap - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Caps",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Dryfit Cap in Black. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IL6983",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-il6983.webp",
+    "img": "/catalog/adidas/adi-il6983.webp",
+    "images": [
+      "/catalog/adidas/adi-il6983.webp",
+      "/catalog/adidas/adi-il6983-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30206,
+    "sku": "ADI-IV7034",
+    "brand": "Adidas",
+    "title": "Adidas Dryfit Cap - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Caps",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Dryfit Cap in White. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: White"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IV7034",
+      "Color": "White"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-iv7034.webp",
+    "img": "/catalog/adidas/adi-iv7034.webp",
+    "images": [
+      "/catalog/adidas/adi-iv7034.webp",
+      "/catalog/adidas/adi-iv7034-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30207,
+    "sku": "ADI-DZ5612",
+    "brand": "Adidas",
+    "title": "Adidas Dryfit Cap - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Caps",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Dryfit Cap in Black. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "DZ5612",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-dz5612.webp",
+    "img": "/catalog/adidas/adi-dz5612.webp",
+    "images": [
+      "/catalog/adidas/adi-dz5612.webp",
+      "/catalog/adidas/adi-dz5612-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30208,
+    "sku": "ADI-IN6903",
+    "brand": "Adidas",
+    "title": "Adidas Dryfit Cap - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Caps",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Dryfit Cap in White. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: White"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IN6903",
+      "Color": "White"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-in6903.webp",
+    "img": "/catalog/adidas/adi-in6903.webp",
+    "images": [
+      "/catalog/adidas/adi-in6903.webp",
+      "/catalog/adidas/adi-in6903-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30209,
+    "sku": "ADI-IN6909",
+    "brand": "Adidas",
+    "title": "Adidas Dryfit Cap - Neon Orange",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Caps",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Dryfit Cap in Neon Orange. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Neon Orange"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IN6909",
+      "Color": "Neon Orange"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Neon Orange",
+        "hex": "#f04a22"
+      }
+    ],
+    "image": "/catalog/adidas/adi-in6909.webp",
+    "img": "/catalog/adidas/adi-in6909.webp",
+    "images": [
+      "/catalog/adidas/adi-in6909.webp",
+      "/catalog/adidas/adi-in6909-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30210,
+    "sku": "ADI-FS6452",
+    "brand": "Adidas",
+    "title": "Adidas Cotton Cap - Navy",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Caps",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Cotton Cap in Navy. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Navy"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "FS6452",
+      "Color": "Navy"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#1b2440"
+      }
+    ],
+    "image": "/catalog/adidas/adi-fs6452.webp",
+    "img": "/catalog/adidas/adi-fs6452.webp",
+    "images": [
+      "/catalog/adidas/adi-fs6452.webp",
+      "/catalog/adidas/adi-fs6452-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30211,
+    "sku": "ADI-FS6453",
+    "brand": "Adidas",
+    "title": "Adidas Cotton Cap - Orange",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Caps",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Cotton Cap in Orange. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Orange"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "FS6453",
+      "Color": "Orange"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Orange",
+        "hex": "#f0641e"
+      }
+    ],
+    "image": "/catalog/adidas/adi-fs6453.webp",
+    "img": "/catalog/adidas/adi-fs6453.webp",
+    "images": [
+      "/catalog/adidas/adi-fs6453.webp",
+      "/catalog/adidas/adi-fs6453-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30212,
+    "sku": "ADI-FS6454",
+    "brand": "Adidas",
+    "title": "Adidas Cotton Cap - Black/White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Caps",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Cotton Cap in Black/White. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Black/White"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "FS6454",
+      "Color": "Black/White"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black/White",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-fs6454.webp",
+    "img": "/catalog/adidas/adi-fs6454.webp",
+    "images": [
+      "/catalog/adidas/adi-fs6454.webp",
+      "/catalog/adidas/adi-fs6454-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30213,
+    "sku": "ADI-IN6899",
+    "brand": "Adidas",
+    "title": "Adidas Cotton Cap - Night Marine",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Caps",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Cotton Cap in Night Marine. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Night Marine"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IN6899",
+      "Color": "Night Marine"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Night Marine",
+        "hex": "#2f4a6b"
+      }
+    ],
+    "image": "/catalog/adidas/adi-in6899.webp",
+    "img": "/catalog/adidas/adi-in6899.webp",
+    "images": [
+      "/catalog/adidas/adi-in6899.webp",
+      "/catalog/adidas/adi-in6899-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30214,
+    "sku": "ADI-IN6900",
+    "brand": "Adidas",
+    "title": "Adidas Cotton Cap - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Caps",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Cotton Cap in Black. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IN6900",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-in6900.webp",
+    "img": "/catalog/adidas/adi-in6900.webp",
+    "images": [
+      "/catalog/adidas/adi-in6900.webp",
+      "/catalog/adidas/adi-in6900-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30215,
+    "sku": "ADI-IN6902",
+    "brand": "Adidas",
+    "title": "Adidas Cotton Cap - Orange",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Caps",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Cotton Cap in Orange. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Orange"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IN6902",
+      "Color": "Orange"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Orange",
+        "hex": "#f0641e"
+      }
+    ],
+    "image": "/catalog/adidas/adi-in6902.webp",
+    "img": "/catalog/adidas/adi-in6902.webp",
+    "images": [
+      "/catalog/adidas/adi-in6902.webp",
+      "/catalog/adidas/adi-in6902-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30216,
+    "sku": "ADI-IN6905",
+    "brand": "Adidas",
+    "title": "Adidas Cotton Cap - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Caps",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Cotton Cap in White. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: White"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IN6905",
+      "Color": "White"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-in6905.webp",
+    "img": "/catalog/adidas/adi-in6905.webp",
+    "images": [
+      "/catalog/adidas/adi-in6905.webp",
+      "/catalog/adidas/adi-in6905-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30217,
+    "sku": "ADI-KE2232",
+    "brand": "Adidas",
+    "title": "Adidas Beanie Cap - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Caps",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Beanie Cap in Black. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "KE2232",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ke2232.webp",
+    "img": "/catalog/adidas/adi-ke2232.webp",
+    "images": [
+      "/catalog/adidas/adi-ke2232.webp",
+      "/catalog/adidas/adi-ke2232-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30218,
+    "sku": "ADI-KE2233",
+    "brand": "Adidas",
+    "title": "Adidas Beanie Cap - Off White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Caps",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Beanie Cap in Off White. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Off White"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "KE2233",
+      "Color": "Off White"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Off White",
+        "hex": "#f3eee4"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ke2233.webp",
+    "img": "/catalog/adidas/adi-ke2233.webp",
+    "images": [
+      "/catalog/adidas/adi-ke2233.webp",
+      "/catalog/adidas/adi-ke2233-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30219,
+    "sku": "ADI-FS0635",
+    "brand": "Adidas",
+    "title": "Adidas Socks - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Socks",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Socks in White. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: White"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "FS0635",
+      "Color": "White"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-fs0635.webp",
+    "img": "/catalog/adidas/adi-fs0635.webp",
+    "images": [
+      "/catalog/adidas/adi-fs0635.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30220,
+    "sku": "ADI-IC1333",
+    "brand": "Adidas",
+    "title": "Adidas Socks - Grey/White/Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Socks",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Socks in Grey/White/Black. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Grey/White/Black"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IC1333",
+      "Color": "Grey/White/Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Grey/White/Black",
+        "hex": "#8b8d90"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ic1333.webp",
+    "img": "/catalog/adidas/adi-ic1333.webp",
+    "images": [
+      "/catalog/adidas/adi-ic1333.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30221,
+    "sku": "ADI-IP4828",
+    "brand": "Adidas",
+    "title": "Adidas Socks - Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Socks",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Socks in Grey. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Grey"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IP4828",
+      "Color": "Grey"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Grey",
+        "hex": "#8b8d90"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ip4828.webp",
+    "img": "/catalog/adidas/adi-ip4828.webp",
+    "images": [
+      "/catalog/adidas/adi-ip4828.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30222,
+    "sku": "ADI-IP4829",
+    "brand": "Adidas",
+    "title": "Adidas Socks - Night Marine",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Socks",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Socks in Night Marine. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Night Marine"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IP4829",
+      "Color": "Night Marine"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Night Marine",
+        "hex": "#2f4a6b"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ip4829.webp",
+    "img": "/catalog/adidas/adi-ip4829.webp",
+    "images": [
+      "/catalog/adidas/adi-ip4829.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30223,
+    "sku": "ADI-IP4830",
+    "brand": "Adidas",
+    "title": "Adidas Socks - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Socks",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Socks in White. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: White"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IP4830",
+      "Color": "White"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ip4830.webp",
+    "img": "/catalog/adidas/adi-ip4830.webp",
+    "images": [
+      "/catalog/adidas/adi-ip4830.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30224,
+    "sku": "ADI-S15529",
+    "brand": "Adidas",
+    "title": "Adidas Socks - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Socks",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Socks in White. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: White"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "S15529",
+      "Color": "White"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-s15529.webp",
+    "img": "/catalog/adidas/adi-s15529.webp",
+    "images": [
+      "/catalog/adidas/adi-s15529.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30225,
+    "sku": "ADI-S15532",
+    "brand": "Adidas",
+    "title": "Adidas Socks - Navy",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Socks",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Socks in Navy. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Navy"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "S15532",
+      "Color": "Navy"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#1b2440"
+      }
+    ],
+    "image": "/catalog/adidas/adi-s15532.webp",
+    "img": "/catalog/adidas/adi-s15532.webp",
+    "images": [
+      "/catalog/adidas/adi-s15532.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30226,
+    "sku": "ADI-GQ2172",
+    "brand": "Adidas",
+    "title": "Adidas Trio Socks - Navy/Black/White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Socks",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Trio Socks in Navy/Black/White. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Navy/Black/White"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "GQ2172",
+      "Color": "Navy/Black/White"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Navy/Black/White",
+        "hex": "#1b2440"
+      }
+    ],
+    "image": "/catalog/adidas/adi-gq2172.webp",
+    "img": "/catalog/adidas/adi-gq2172.webp",
+    "images": [
+      "/catalog/adidas/adi-gq2172.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30227,
+    "sku": "ADI-KH1999",
+    "brand": "Adidas",
+    "title": "Adidas Socks - Black/Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Socks",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Socks in Black/Grey. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Black/Grey"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "KH1999",
+      "Color": "Black/Grey"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black/Grey",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-kh1999.webp",
+    "img": "/catalog/adidas/adi-kh1999.webp",
+    "images": [
+      "/catalog/adidas/adi-kh1999.webp",
+      "/catalog/adidas/adi-kh1999-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30228,
+    "sku": "ADI-KH2004",
+    "brand": "Adidas",
+    "title": "Adidas Socks - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Socks",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Socks in White. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: White"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "KH2004",
+      "Color": "White"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-kh2004.webp",
+    "img": "/catalog/adidas/adi-kh2004.webp",
+    "images": [
+      "/catalog/adidas/adi-kh2004.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30229,
+    "sku": "ADI-KF5677",
+    "brand": "Adidas",
+    "title": "Adidas Socks - Grey/White/Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Socks",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Socks in Grey/White/Black. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Grey/White/Black"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "KF5677",
+      "Color": "Grey/White/Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Grey/White/Black",
+        "hex": "#8b8d90"
+      }
+    ],
+    "image": "/catalog/adidas/adi-kf5677.webp",
+    "img": "/catalog/adidas/adi-kf5677.webp",
+    "images": [
+      "/catalog/adidas/adi-kf5677.webp",
+      "/catalog/adidas/adi-kf5677-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30230,
+    "sku": "ADI-KG9523",
+    "brand": "Adidas",
+    "title": "Adidas Socks - Grey/White/Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Socks",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Socks in Grey/White/Black. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Grey/White/Black"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "KG9523",
+      "Color": "Grey/White/Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Grey/White/Black",
+        "hex": "#8b8d90"
+      }
+    ],
+    "image": "/catalog/adidas/adi-kg9523.webp",
+    "img": "/catalog/adidas/adi-kg9523.webp",
+    "images": [
+      "/catalog/adidas/adi-kg9523.webp",
+      "/catalog/adidas/adi-kg9523-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30231,
+    "sku": "ADI-KG9539",
+    "brand": "Adidas",
+    "title": "Adidas Socks - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Socks",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Socks in Black. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "KG9539",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-kg9539.webp",
+    "img": "/catalog/adidas/adi-kg9539.webp",
+    "images": [
+      "/catalog/adidas/adi-kg9539.webp",
+      "/catalog/adidas/adi-kg9539-2.webp",
+      "/catalog/adidas/adi-kg9539-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30232,
+    "sku": "ADI-KS1152",
+    "brand": "Adidas",
+    "title": "Adidas Socks - Navy/White/Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Socks",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Socks in Navy/White/Grey. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Navy/White/Grey"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "KS1152",
+      "Color": "Navy/White/Grey"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Navy/White/Grey",
+        "hex": "#1b2440"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ks1152.webp",
+    "img": "/catalog/adidas/adi-ks1152.webp",
+    "images": [
+      "/catalog/adidas/adi-ks1152.webp",
+      "/catalog/adidas/adi-ks1152-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30233,
+    "sku": "ADI-CF6279",
+    "brand": "Adidas",
+    "title": "Adidas Wrist Band - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Sports Gifts",
+    "subcategory": "Wrist Bands",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Wrist Band in White. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: White"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "CF6279",
+      "Color": "White"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-cf6279.webp",
+    "img": "/catalog/adidas/adi-cf6279.webp",
+    "images": [
+      "/catalog/adidas/adi-cf6279.webp",
+      "/catalog/adidas/adi-cf6279-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30234,
+    "sku": "ADI-E43573",
+    "brand": "Adidas",
+    "title": "Adidas Waist Pouch - Olive/Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Waist Pouch",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Waist Pouch in Olive/Black. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Olive/Black"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "E43573",
+      "Color": "Olive/Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Olive/Black",
+        "hex": "#6f7446"
+      }
+    ],
+    "image": "/catalog/adidas/adi-e43573.webp",
+    "img": "/catalog/adidas/adi-e43573.webp",
+    "images": [
+      "/catalog/adidas/adi-e43573.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30235,
+    "sku": "ADI-AH9098",
+    "brand": "Adidas",
+    "title": "Adidas Backpack - Navy/Orange",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Backpack",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Backpack in Navy/Orange. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Navy/Orange"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "AH9098",
+      "Color": "Navy/Orange"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Navy/Orange",
+        "hex": "#1b2440"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ah9098.webp",
+    "img": "/catalog/adidas/adi-ah9098.webp",
+    "images": [
+      "/catalog/adidas/adi-ah9098.webp",
+      "/catalog/adidas/adi-ah9098-2.webp",
+      "/catalog/adidas/adi-ah9098-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30236,
+    "sku": "ADI-JY8348",
+    "brand": "Adidas",
+    "title": "Adidas Backpack - Dark Blue/Cyan",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Backpack",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Backpack in Dark Blue/Cyan. Material: 100% Recycled Polyester. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Recycled Polyester",
+      "Colour: Dark Blue/Cyan",
+      "Dimensions: W 35 cm x D 19 cm x H 48 cm"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JY8348",
+      "Color": "Dark Blue/Cyan",
+      "Material": "100% Recycled Polyester",
+      "Dimensions": "W 35 cm x D 19 cm x H 48 cm"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Dark Blue/Cyan",
+        "hex": "#22245a"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jy8348.webp",
+    "img": "/catalog/adidas/adi-jy8348.webp",
+    "images": [
+      "/catalog/adidas/adi-jy8348.webp",
+      "/catalog/adidas/adi-jy8348-2.webp",
+      "/catalog/adidas/adi-jy8348-3.webp",
+      "/catalog/adidas/adi-jy8348-4.webp",
+      "/catalog/adidas/adi-jy8348-5.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30237,
+    "sku": "ADI-JY8349",
+    "brand": "Adidas",
+    "title": "Adidas Backpack - Light Brown",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Backpack",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Backpack in Light Brown. Material: 100% Recycled Polyester. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Recycled Polyester",
+      "Colour: Light Brown",
+      "Dimensions: W 35 cm x D 19 cm x H 48 cm"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JY8349",
+      "Color": "Light Brown",
+      "Material": "100% Recycled Polyester",
+      "Dimensions": "W 35 cm x D 19 cm x H 48 cm"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Light Brown",
+        "hex": "#cbb8a3"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jy8349.webp",
+    "img": "/catalog/adidas/adi-jy8349.webp",
+    "images": [
+      "/catalog/adidas/adi-jy8349.webp",
+      "/catalog/adidas/adi-jy8349-2.webp",
+      "/catalog/adidas/adi-jy8349-3.webp",
+      "/catalog/adidas/adi-jy8349-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30238,
+    "sku": "ADI-JY8344",
+    "brand": "Adidas",
+    "title": "Adidas Duffle Bag - Dark Blue/Cyan",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Duffle Bag",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Duffle Bag in Dark Blue/Cyan. Material: 100% Recycled Polyester. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Recycled Polyester",
+      "Colour: Dark Blue/Cyan",
+      "Dimensions: W 46 cm x D 24 cm x H 23 cm"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JY8344",
+      "Color": "Dark Blue/Cyan",
+      "Material": "100% Recycled Polyester",
+      "Dimensions": "W 46 cm x D 24 cm x H 23 cm"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Dark Blue/Cyan",
+        "hex": "#22245a"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jy8344.webp",
+    "img": "/catalog/adidas/adi-jy8344.webp",
+    "images": [
+      "/catalog/adidas/adi-jy8344.webp",
+      "/catalog/adidas/adi-jy8344-2.webp",
+      "/catalog/adidas/adi-jy8344-3.webp",
+      "/catalog/adidas/adi-jy8344-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30239,
+    "sku": "ADI-JY8345",
+    "brand": "Adidas",
+    "title": "Adidas Duffle Bag - Navy/Yellow",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Duffle Bag",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Duffle Bag in Navy/Yellow. Material: 100% Recycled Polyester. Capacity: 25 litres. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Recycled Polyester",
+      "Colour: Navy/Yellow",
+      "Capacity: 25 litres",
+      "Dimensions: W 46 cm x D 24 cm x H 23 cm"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JY8345",
+      "Color": "Navy/Yellow",
+      "Material": "100% Recycled Polyester",
+      "Capacity": "25 litres",
+      "Dimensions": "W 46 cm x D 24 cm x H 23 cm"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Navy/Yellow",
+        "hex": "#1b2440"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jy8345.webp",
+    "img": "/catalog/adidas/adi-jy8345.webp",
+    "images": [
+      "/catalog/adidas/adi-jy8345.webp",
+      "/catalog/adidas/adi-jy8345-2.webp",
+      "/catalog/adidas/adi-jy8345-3.webp",
+      "/catalog/adidas/adi-jy8345-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30240,
+    "sku": "ADI-JY8346",
+    "brand": "Adidas",
+    "title": "Adidas Duffle Bag - Khaki/Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Duffle Bag",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Duffle Bag in Khaki/Black. Material: 100% Recycled Polyester. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Recycled Polyester",
+      "Colour: Khaki/Black",
+      "Dimensions: W 46 cm x D 24 cm x H 23 cm"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JY8346",
+      "Color": "Khaki/Black",
+      "Material": "100% Recycled Polyester",
+      "Dimensions": "W 46 cm x D 24 cm x H 23 cm"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Khaki/Black",
+        "hex": "#b08c4a"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jy8346.webp",
+    "img": "/catalog/adidas/adi-jy8346.webp",
+    "images": [
+      "/catalog/adidas/adi-jy8346.webp",
+      "/catalog/adidas/adi-jy8346-2.webp",
+      "/catalog/adidas/adi-jy8346-3.webp",
+      "/catalog/adidas/adi-jy8346-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30241,
+    "sku": "ADI-JY8338",
+    "brand": "Adidas",
+    "title": "Adidas Duffle Bag - Black/Yellow",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Duffle Bag",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Duffle Bag in Black/Yellow. Material: 100% Recycled Polyester. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Recycled Polyester",
+      "Colour: Black/Yellow",
+      "Dimensions: W 42 cm x D 25 cm x H 25 cm"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JY8338",
+      "Color": "Black/Yellow",
+      "Material": "100% Recycled Polyester",
+      "Dimensions": "W 42 cm x D 25 cm x H 25 cm"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black/Yellow",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jy8338.webp",
+    "img": "/catalog/adidas/adi-jy8338.webp",
+    "images": [
+      "/catalog/adidas/adi-jy8338.webp",
+      "/catalog/adidas/adi-jy8338-2.webp",
+      "/catalog/adidas/adi-jy8338-3.webp",
+      "/catalog/adidas/adi-jy8338-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30242,
+    "sku": "ADI-JY8339",
+    "brand": "Adidas",
+    "title": "Adidas Duffle Bag - Beige/Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Duffle Bag",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Duffle Bag in Beige/Black. Material: 100% Recycled Polyester. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Recycled Polyester",
+      "Colour: Beige/Black",
+      "Dimensions: W 42 cm x D 25 cm x H 25 cm"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JY8339",
+      "Color": "Beige/Black",
+      "Material": "100% Recycled Polyester",
+      "Dimensions": "W 42 cm x D 25 cm x H 25 cm"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Beige/Black",
+        "hex": "#c2a176"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jy8339.webp",
+    "img": "/catalog/adidas/adi-jy8339.webp",
+    "images": [
+      "/catalog/adidas/adi-jy8339.webp",
+      "/catalog/adidas/adi-jy8339-2.webp",
+      "/catalog/adidas/adi-jy8339-3.webp",
+      "/catalog/adidas/adi-jy8339-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30243,
+    "sku": "ADI-JY8343",
+    "brand": "Adidas",
+    "title": "Adidas Duffle Bag - Red/Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Duffle Bag",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Duffle Bag in Red/Black. Material: 100% Recycled Polyester. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Recycled Polyester",
+      "Colour: Red/Black",
+      "Dimensions: W 42 cm x D 25 cm x H 25 cm"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JY8343",
+      "Color": "Red/Black",
+      "Material": "100% Recycled Polyester",
+      "Dimensions": "W 42 cm x D 25 cm x H 25 cm"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Red/Black",
+        "hex": "#d0202a"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jy8343.webp",
+    "img": "/catalog/adidas/adi-jy8343.webp",
+    "images": [
+      "/catalog/adidas/adi-jy8343.webp",
+      "/catalog/adidas/adi-jy8343-2.webp",
+      "/catalog/adidas/adi-jy8343-3.webp",
+      "/catalog/adidas/adi-jy8343-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30244,
+    "sku": "ADI-JZ4969",
+    "brand": "Adidas",
+    "title": "Adidas Duffle Bag - Black/White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Duffle Bag",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Duffle Bag in Black/White. Material: 100% Recycled Polyester. Capacity: 36 litres. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Recycled Polyester",
+      "Colour: Black/White",
+      "Capacity: 36 litres",
+      "Dimensions: W 51 cm x D 25 cm x H 29 cm"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JZ4969",
+      "Color": "Black/White",
+      "Material": "100% Recycled Polyester",
+      "Capacity": "36 litres",
+      "Dimensions": "W 51 cm x D 25 cm x H 29 cm"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black/White",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jz4969.webp",
+    "img": "/catalog/adidas/adi-jz4969.webp",
+    "images": [
+      "/catalog/adidas/adi-jz4969.webp",
+      "/catalog/adidas/adi-jz4969-2.webp",
+      "/catalog/adidas/adi-jz4969-3.webp",
+      "/catalog/adidas/adi-jz4969-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30245,
+    "sku": "ADI-JZ4970",
+    "brand": "Adidas",
+    "title": "Adidas Duffle Bag - Cardboard Brown",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Duffle Bag",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Duffle Bag in Cardboard Brown. Material: 100% Recycled Polyester. Capacity: 36 litres. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Recycled Polyester",
+      "Colour: Cardboard Brown",
+      "Capacity: 36 litres",
+      "Dimensions: W 51 cm x D 25 cm x H 29 cm"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JZ4970",
+      "Color": "Cardboard Brown",
+      "Material": "100% Recycled Polyester",
+      "Capacity": "36 litres",
+      "Dimensions": "W 51 cm x D 25 cm x H 29 cm"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Cardboard Brown",
+        "hex": "#c08a4c"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jz4970.webp",
+    "img": "/catalog/adidas/adi-jz4970.webp",
+    "images": [
+      "/catalog/adidas/adi-jz4970.webp",
+      "/catalog/adidas/adi-jz4970-2.webp",
+      "/catalog/adidas/adi-jz4970-3.webp",
+      "/catalog/adidas/adi-jz4970-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30246,
+    "sku": "ADI-FT6048",
+    "brand": "Adidas",
+    "title": "Adidas Duffle Bag - Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Duffle Bag",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Duffle Bag in Blue. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Blue",
+      "Dimensions: H 29 cm x W 48 cm x D 18 cm"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "FT6048",
+      "Color": "Blue",
+      "Dimensions": "H 29 cm x W 48 cm x D 18 cm"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#2a6fc4"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ft6048.webp",
+    "img": "/catalog/adidas/adi-ft6048.webp",
+    "images": [
+      "/catalog/adidas/adi-ft6048.webp",
+      "/catalog/adidas/adi-ft6048-2.webp",
+      "/catalog/adidas/adi-ft6048-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30247,
+    "sku": "ADI-FT6049",
+    "brand": "Adidas",
+    "title": "Adidas Duffle Bag - Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Duffle Bag",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Duffle Bag in Blue. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Blue",
+      "Dimensions: H 29 cm x W 48 cm x D 18 cm"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "FT6049",
+      "Color": "Blue",
+      "Dimensions": "H 29 cm x W 48 cm x D 18 cm"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#2a6fc4"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ft6049.webp",
+    "img": "/catalog/adidas/adi-ft6049.webp",
+    "images": [
+      "/catalog/adidas/adi-ft6049.webp",
+      "/catalog/adidas/adi-ft6049-2.webp",
+      "/catalog/adidas/adi-ft6049-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30248,
+    "sku": "ADI-A42114",
+    "brand": "Adidas",
+    "title": "Adidas Duffle Bag with Shoe Case - Red/Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Duffle Bag",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Duffle Bag with Shoe Case in Red/Black. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Red/Black",
+      "Dimensions: H 30 cm x W 53 cm x D 25 cm"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "A42114",
+      "Color": "Red/Black",
+      "Dimensions": "H 30 cm x W 53 cm x D 25 cm"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Red/Black",
+        "hex": "#d0202a"
+      }
+    ],
+    "image": "/catalog/adidas/adi-a42114.webp",
+    "img": "/catalog/adidas/adi-a42114.webp",
+    "images": [
+      "/catalog/adidas/adi-a42114.webp",
+      "/catalog/adidas/adi-a42114-2.webp",
+      "/catalog/adidas/adi-a42114-3.webp",
+      "/catalog/adidas/adi-a42114-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30249,
+    "sku": "ADI-A42115",
+    "brand": "Adidas",
+    "title": "Adidas Duffle Bag with Shoe Case - Blue/Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bags",
+    "subcategory": "Duffle Bag",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Duffle Bag with Shoe Case in Blue/Black. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Blue/Black",
+      "Dimensions: H 30 cm x W 53 cm x D 25 cm"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "A42115",
+      "Color": "Blue/Black",
+      "Dimensions": "H 30 cm x W 53 cm x D 25 cm"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Blue/Black",
+        "hex": "#2a6fc4"
+      }
+    ],
+    "image": "/catalog/adidas/adi-a42115.webp",
+    "img": "/catalog/adidas/adi-a42115.webp",
+    "images": [
+      "/catalog/adidas/adi-a42115.webp",
+      "/catalog/adidas/adi-a42115-2.webp",
+      "/catalog/adidas/adi-a42115-3.webp",
+      "/catalog/adidas/adi-a42115-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30250,
+    "sku": "ADI-FM9931",
+    "brand": "Adidas",
+    "title": "Adidas Sipper Bottle - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bottles",
+    "subcategory": "Plastic Bottles",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Sipper Bottle in Black. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "FM9931",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-fm9931.webp",
+    "img": "/catalog/adidas/adi-fm9931.webp",
+    "images": [
+      "/catalog/adidas/adi-fm9931.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30251,
+    "sku": "ADI-FM9932",
+    "brand": "Adidas",
+    "title": "Adidas Sipper Bottle - Transparent",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bottles",
+    "subcategory": "Plastic Bottles",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Sipper Bottle in Transparent. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Transparent"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "FM9932",
+      "Color": "Transparent"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Transparent",
+        "hex": "#b9bab6"
+      }
+    ],
+    "image": "/catalog/adidas/adi-fm9932.webp",
+    "img": "/catalog/adidas/adi-fm9932.webp",
+    "images": [
+      "/catalog/adidas/adi-fm9932.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30252,
+    "sku": "ADI-HE9746",
+    "brand": "Adidas",
+    "title": "Adidas Sipper Bottle - Royal Blue/White/Red",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Bottles",
+    "subcategory": "Plastic Bottles",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Sipper Bottle in Royal Blue/White/Red. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Royal Blue/White/Red"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "HE9746",
+      "Color": "Royal Blue/White/Red"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Royal Blue/White/Red",
+        "hex": "#1f45a8"
+      }
+    ],
+    "image": "/catalog/adidas/adi-he9746.webp",
+    "img": "/catalog/adidas/adi-he9746.webp",
+    "images": [
+      "/catalog/adidas/adi-he9746.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30253,
+    "sku": "ADI-IE4034",
+    "brand": "Adidas",
+    "title": "Adidas Duramo Shoes - Black/Yellow",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Footwear",
+    "subcategory": "Sports Shoes",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Duramo Shoes in Black/Yellow. Contact us for available sizes. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Black/Yellow"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IE4034",
+      "Color": "Black/Yellow"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black/Yellow",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ie4034.webp",
+    "img": "/catalog/adidas/adi-ie4034.webp",
+    "images": [
+      "/catalog/adidas/adi-ie4034.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30254,
+    "sku": "ADI-FX5501",
+    "brand": "Adidas",
+    "title": "Adidas Stan Smith Shoes - White/Navy",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Footwear",
+    "subcategory": "Casual Shoes",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Stan Smith Shoes in White/Navy. Contact us for available sizes. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: White/Navy"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "FX5501",
+      "Color": "White/Navy"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "White/Navy",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-fx5501.webp",
+    "img": "/catalog/adidas/adi-fx5501.webp",
+    "images": [
+      "/catalog/adidas/adi-fx5501.webp",
+      "/catalog/adidas/adi-fx5501-2.webp",
+      "/catalog/adidas/adi-fx5501-3.webp",
+      "/catalog/adidas/adi-fx5501-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30255,
+    "sku": "ADI-IR3518",
+    "brand": "Adidas",
+    "title": "Adidas Shoes - White/Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Footwear",
+    "subcategory": "Sports Shoes",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Shoes in White/Grey. Contact us for available sizes. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: White/Grey"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IR3518",
+      "Color": "White/Grey"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "White/Grey",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ir3518.webp",
+    "img": "/catalog/adidas/adi-ir3518.webp",
+    "images": [
+      "/catalog/adidas/adi-ir3518.webp",
+      "/catalog/adidas/adi-ir3518-2.webp",
+      "/catalog/adidas/adi-ir3518-3.webp",
+      "/catalog/adidas/adi-ir3518-4.webp",
+      "/catalog/adidas/adi-ir3518-5.webp",
+      "/catalog/adidas/adi-ir3518-6.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30256,
+    "sku": "ADI-IR3519",
+    "brand": "Adidas",
+    "title": "Adidas Shoes - White/Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Footwear",
+    "subcategory": "Sports Shoes",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Shoes in White/Grey. Contact us for available sizes. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: White/Grey"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IR3519",
+      "Color": "White/Grey"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "White/Grey",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ir3519.webp",
+    "img": "/catalog/adidas/adi-ir3519.webp",
+    "images": [
+      "/catalog/adidas/adi-ir3519.webp",
+      "/catalog/adidas/adi-ir3519-2.webp",
+      "/catalog/adidas/adi-ir3519-3.webp",
+      "/catalog/adidas/adi-ir3519-4.webp",
+      "/catalog/adidas/adi-ir3519-5.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30257,
+    "sku": "ADI-IG6176",
+    "brand": "Adidas",
+    "title": "Adidas Samba Shoes - Lilac",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Footwear",
+    "subcategory": "Casual Shoes",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Samba Shoes in Lilac. Contact us for available sizes. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Lilac"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IG6176",
+      "Color": "Lilac"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Lilac",
+        "hex": "#c4b6cf"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ig6176.webp",
+    "img": "/catalog/adidas/adi-ig6176.webp",
+    "images": [
+      "/catalog/adidas/adi-ig6176.webp",
+      "/catalog/adidas/adi-ig6176-2.webp",
+      "/catalog/adidas/adi-ig6176-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30258,
+    "sku": "ADI-IG6177",
+    "brand": "Adidas",
+    "title": "Adidas Samba Shoes - Light Grey Green",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Footwear",
+    "subcategory": "Casual Shoes",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Samba Shoes in Light Grey Green. Contact us for available sizes. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Light Grey Green"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IG6177",
+      "Color": "Light Grey Green"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Light Grey Green",
+        "hex": "#a9bab7"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ig6177.webp",
+    "img": "/catalog/adidas/adi-ig6177.webp",
+    "images": [
+      "/catalog/adidas/adi-ig6177.webp",
+      "/catalog/adidas/adi-ig6177-2.webp",
+      "/catalog/adidas/adi-ig6177-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30259,
+    "sku": "ADI-JH6831",
+    "brand": "Adidas",
+    "title": "Adidas Cloudfoam Comfy Shoes - Peach",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Footwear",
+    "subcategory": "Sports Shoes",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Cloudfoam Comfy Shoes in Peach. Contact us for available sizes. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Peach"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JH6831",
+      "Color": "Peach"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Peach",
+        "hex": "#ecd3c6"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jh6831.webp",
+    "img": "/catalog/adidas/adi-jh6831.webp",
+    "images": [
+      "/catalog/adidas/adi-jh6831.webp",
+      "/catalog/adidas/adi-jh6831-2.webp",
+      "/catalog/adidas/adi-jh6831-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30260,
+    "sku": "ADI-IG9031",
+    "brand": "Adidas",
+    "title": "Adidas Samba OG Shoes - Black/White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Footwear",
+    "subcategory": "Casual Shoes",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Samba OG Shoes in Black/White. Contact us for available sizes. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Black/White"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IG9031",
+      "Color": "Black/White"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black/White",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ig9031.webp",
+    "img": "/catalog/adidas/adi-ig9031.webp",
+    "images": [
+      "/catalog/adidas/adi-ig9031.webp",
+      "/catalog/adidas/adi-ig9031-2.webp",
+      "/catalog/adidas/adi-ig9031-3.webp",
+      "/catalog/adidas/adi-ig9031-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30261,
+    "sku": "ADI-JJ5328",
+    "brand": "Adidas",
+    "title": "Adidas Shoes - Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Footwear",
+    "subcategory": "Sports Shoes",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Shoes in Grey. Contact us for available sizes. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Grey"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JJ5328",
+      "Color": "Grey"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Grey",
+        "hex": "#8b8d90"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jj5328.webp",
+    "img": "/catalog/adidas/adi-jj5328.webp",
+    "images": [
+      "/catalog/adidas/adi-jj5328.webp",
+      "/catalog/adidas/adi-jj5328-2.webp",
+      "/catalog/adidas/adi-jj5328-3.webp",
+      "/catalog/adidas/adi-jj5328-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30262,
+    "sku": "ADI-JJ5329",
+    "brand": "Adidas",
+    "title": "Adidas Shoes - White/Green",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Footwear",
+    "subcategory": "Sports Shoes",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Shoes in White/Green. Contact us for available sizes. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: White/Green"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JJ5329",
+      "Color": "White/Green"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "White/Green",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jj5329.webp",
+    "img": "/catalog/adidas/adi-jj5329.webp",
+    "images": [
+      "/catalog/adidas/adi-jj5329.webp",
+      "/catalog/adidas/adi-jj5329-2.webp",
+      "/catalog/adidas/adi-jj5329-3.webp",
+      "/catalog/adidas/adi-jj5329-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30263,
+    "sku": "ADI-JJ5330",
+    "brand": "Adidas",
+    "title": "Adidas Shoes - Black/Red",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Footwear",
+    "subcategory": "Sports Shoes",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Shoes in Black/Red. Contact us for available sizes. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Black/Red"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JJ5330",
+      "Color": "Black/Red"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black/Red",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jj5330.webp",
+    "img": "/catalog/adidas/adi-jj5330.webp",
+    "images": [
+      "/catalog/adidas/adi-jj5330.webp",
+      "/catalog/adidas/adi-jj5330-2.webp",
+      "/catalog/adidas/adi-jj5330-3.webp",
+      "/catalog/adidas/adi-jj5330-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30264,
+    "sku": "ADI-JJ5331",
+    "brand": "Adidas",
+    "title": "Adidas Shoes - Beige",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Footwear",
+    "subcategory": "Sports Shoes",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Shoes in Beige. Contact us for available sizes. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Beige"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JJ5331",
+      "Color": "Beige"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Beige",
+        "hex": "#c2a176"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jj5331.webp",
+    "img": "/catalog/adidas/adi-jj5331.webp",
+    "images": [
+      "/catalog/adidas/adi-jj5331.webp",
+      "/catalog/adidas/adi-jj5331-2.webp",
+      "/catalog/adidas/adi-jj5331-3.webp",
+      "/catalog/adidas/adi-jj5331-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30265,
+    "sku": "ADI-JL4516",
+    "brand": "Adidas",
+    "title": "Adidas Shoes - White/Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Footwear",
+    "subcategory": "Sports Shoes",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Shoes in White/Black. Contact us for available sizes. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: White/Black"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JL4516",
+      "Color": "White/Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "White/Black",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jl4516.webp",
+    "img": "/catalog/adidas/adi-jl4516.webp",
+    "images": [
+      "/catalog/adidas/adi-jl4516.webp",
+      "/catalog/adidas/adi-jl4516-2.webp",
+      "/catalog/adidas/adi-jl4516-3.webp",
+      "/catalog/adidas/adi-jl4516-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30266,
+    "sku": "ADI-JL4517",
+    "brand": "Adidas",
+    "title": "Adidas Shoes - Black/White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Footwear",
+    "subcategory": "Sports Shoes",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Shoes in Black/White. Contact us for available sizes. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Black/White"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JL4517",
+      "Color": "Black/White"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black/White",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jl4517.webp",
+    "img": "/catalog/adidas/adi-jl4517.webp",
+    "images": [
+      "/catalog/adidas/adi-jl4517.webp",
+      "/catalog/adidas/adi-jl4517-2.webp",
+      "/catalog/adidas/adi-jl4517-3.webp",
+      "/catalog/adidas/adi-jl4517-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30267,
+    "sku": "ADI-JL4518",
+    "brand": "Adidas",
+    "title": "Adidas Shoes - Purple",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Footwear",
+    "subcategory": "Sports Shoes",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Shoes in Purple. Contact us for available sizes. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Purple"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JL4518",
+      "Color": "Purple"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Purple",
+        "hex": "#4b0a8c"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jl4518.webp",
+    "img": "/catalog/adidas/adi-jl4518.webp",
+    "images": [
+      "/catalog/adidas/adi-jl4518.webp",
+      "/catalog/adidas/adi-jl4518-2.webp",
+      "/catalog/adidas/adi-jl4518-3.webp",
+      "/catalog/adidas/adi-jl4518-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30268,
+    "sku": "ADI-JL4519",
+    "brand": "Adidas",
+    "title": "Adidas Shoes - White/Red",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Footwear",
+    "subcategory": "Sports Shoes",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Shoes in White/Red. Contact us for available sizes. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: White/Red"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JL4519",
+      "Color": "White/Red"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "White/Red",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jl4519.webp",
+    "img": "/catalog/adidas/adi-jl4519.webp",
+    "images": [
+      "/catalog/adidas/adi-jl4519.webp",
+      "/catalog/adidas/adi-jl4519-2.webp",
+      "/catalog/adidas/adi-jl4519-3.webp",
+      "/catalog/adidas/adi-jl4519-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30269,
+    "sku": "ADI-JK9968",
+    "brand": "Adidas",
+    "title": "Adidas Cloudfoam Shoes - White/Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Footwear",
+    "subcategory": "Sports Shoes",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Cloudfoam Shoes in White/Grey. Contact us for available sizes. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: White/Grey"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JK9968",
+      "Color": "White/Grey"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "White/Grey",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jk9968.webp",
+    "img": "/catalog/adidas/adi-jk9968.webp",
+    "images": [
+      "/catalog/adidas/adi-jk9968.webp",
+      "/catalog/adidas/adi-jk9968-2.webp",
+      "/catalog/adidas/adi-jk9968-3.webp",
+      "/catalog/adidas/adi-jk9968-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30270,
+    "sku": "ADI-KK6667",
+    "brand": "Adidas",
+    "title": "Adidas Adispree 6.0 Shoes - Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Footwear",
+    "subcategory": "Sports Shoes",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "pair",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Adispree 6.0 Shoes in Blue. Contact us for available sizes. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Blue"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "KK6667",
+      "Color": "Blue"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#2a6fc4"
+      }
+    ],
+    "image": "/catalog/adidas/adi-kk6667.webp",
+    "img": "/catalog/adidas/adi-kk6667.webp",
+    "images": [
+      "/catalog/adidas/adi-kk6667.webp",
+      "/catalog/adidas/adi-kk6667-2.webp",
+      "/catalog/adidas/adi-kk6667-3.webp",
+      "/catalog/adidas/adi-kk6667-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30271,
+    "sku": "ADI-IP1630",
+    "brand": "Adidas",
+    "title": "Adidas Shorts - Dark Navy",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Shorts",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Shorts in Dark Navy. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Dark Navy",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IP1630",
+      "Color": "Dark Navy",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Dark Navy",
+        "hex": "#161d2e"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ip1630.webp",
+    "img": "/catalog/adidas/adi-ip1630.webp",
+    "images": [
+      "/catalog/adidas/adi-ip1630.webp",
+      "/catalog/adidas/adi-ip1630-2.webp",
+      "/catalog/adidas/adi-ip1630-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30272,
+    "sku": "ADI-IP1631",
+    "brand": "Adidas",
+    "title": "Adidas Shorts - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Shorts",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Shorts in Black. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IP1631",
+      "Color": "Black",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ip1631.webp",
+    "img": "/catalog/adidas/adi-ip1631.webp",
+    "images": [
+      "/catalog/adidas/adi-ip1631.webp",
+      "/catalog/adidas/adi-ip1631-2.webp",
+      "/catalog/adidas/adi-ip1631-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30273,
+    "sku": "ADI-HG0257",
+    "brand": "Adidas",
+    "title": "Adidas Shorts - Royal Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Shorts",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Shorts in Royal Blue. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Royal Blue",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "HG0257",
+      "Color": "Royal Blue",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Royal Blue",
+        "hex": "#1f45a8"
+      }
+    ],
+    "image": "/catalog/adidas/adi-hg0257.webp",
+    "img": "/catalog/adidas/adi-hg0257.webp",
+    "images": [
+      "/catalog/adidas/adi-hg0257.webp",
+      "/catalog/adidas/adi-hg0257-2.webp",
+      "/catalog/adidas/adi-hg0257-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30274,
+    "sku": "ADI-HC1836",
+    "brand": "Adidas",
+    "title": "Adidas Shorts - Black/White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Shorts",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Shorts in Black/White. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Black/White",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "HC1836",
+      "Color": "Black/White",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black/White",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-hc1836.webp",
+    "img": "/catalog/adidas/adi-hc1836.webp",
+    "images": [
+      "/catalog/adidas/adi-hc1836.webp",
+      "/catalog/adidas/adi-hc1836-2.webp",
+      "/catalog/adidas/adi-hc1836-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30275,
+    "sku": "ADI-HC1837",
+    "brand": "Adidas",
+    "title": "Adidas Shorts - Navy",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Shorts",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Shorts in Navy. Material: 100% Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Polyester",
+      "Colour: Navy",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "HC1837",
+      "Color": "Navy",
+      "Material": "100% Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#1b2440"
+      }
+    ],
+    "image": "/catalog/adidas/adi-hc1837.webp",
+    "img": "/catalog/adidas/adi-hc1837.webp",
+    "images": [
+      "/catalog/adidas/adi-hc1837.webp",
+      "/catalog/adidas/adi-hc1837-2.webp",
+      "/catalog/adidas/adi-hc1837-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30276,
+    "sku": "ADI-IS2282",
+    "brand": "Adidas",
+    "title": "Adidas Shorts - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Shorts",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Shorts in White. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: White",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IS2282",
+      "Color": "White",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/adidas/adi-is2282.webp",
+    "img": "/catalog/adidas/adi-is2282.webp",
+    "images": [
+      "/catalog/adidas/adi-is2282.webp",
+      "/catalog/adidas/adi-is2282-2.webp",
+      "/catalog/adidas/adi-is2282-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30277,
+    "sku": "ADI-IP1632",
+    "brand": "Adidas",
+    "title": "Adidas Track Pants - Navy",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Track Pants",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Track Pants in Navy. Material: 100% Recycled Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Recycled Polyester",
+      "Colour: Navy",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IP1632",
+      "Color": "Navy",
+      "Material": "100% Recycled Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#1b2440"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ip1632.webp",
+    "img": "/catalog/adidas/adi-ip1632.webp",
+    "images": [
+      "/catalog/adidas/adi-ip1632.webp",
+      "/catalog/adidas/adi-ip1632-2.webp",
+      "/catalog/adidas/adi-ip1632-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30278,
+    "sku": "ADI-IP1633",
+    "brand": "Adidas",
+    "title": "Adidas Track Pants - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Track Pants",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas Track Pants in Black. Material: 100% Recycled Polyester. Available in sizes S to XXL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Recycled Polyester",
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "IP1633",
+      "Color": "Black",
+      "Material": "100% Recycled Polyester",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#000000"
+      }
+    ],
+    "image": "/catalog/adidas/adi-ip1633.webp",
+    "img": "/catalog/adidas/adi-ip1633.webp",
+    "images": [
+      "/catalog/adidas/adi-ip1633.webp",
+      "/catalog/adidas/adi-ip1633-2.webp",
+      "/catalog/adidas/adi-ip1633-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30279,
+    "sku": "ADI-JD8045",
+    "brand": "Adidas",
+    "title": "Adidas FIFA World Cup 2026 Football - Multicolour",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Sports Gifts",
+    "subcategory": "Football",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Adidas FIFA World Cup 2026 Football in Multicolour. Material: 100% Recycled TPU. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: 100% Recycled TPU",
+      "Colour: Multicolour"
+    ],
+    "specs": {
+      "Brand": "Adidas",
+      "Article No": "JD8045",
+      "Color": "Multicolour",
+      "Material": "100% Recycled TPU"
+    },
+    "sizes": [
+      "Size 5"
+    ],
+    "colors": [
+      {
+        "name": "Multicolour",
+        "hex": "#1f7fc0"
+      }
+    ],
+    "image": "/catalog/adidas/adi-jd8045.webp",
+    "img": "/catalog/adidas/adi-jd8045.webp",
+    "images": [
+      "/catalog/adidas/adi-jd8045.webp",
+      "/catalog/adidas/adi-jd8045-2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
     "id": 30001,
     "sku": "PUMA-69044002",
     "brand": "PUMA",
