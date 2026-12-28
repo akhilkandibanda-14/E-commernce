@@ -1,6 +1,3676 @@
 // Auto-generated production catalog containing all products from corporate PDF catalogues
 export const PRODUCTS_DATA = [
   {
+    "id": 30601,
+    "sku": "BOAT-AIRDOPES-138",
+    "brand": "boAt",
+    "title": "boAt Airdopes 138 True Wireless Earbuds",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Earbuds",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Airdopes 138 True Wireless Earbuds. Up to 60 hours playback. IWP technology. 13mm drivers, immersive sound. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Up to 60 hours playback",
+      "IWP technology",
+      "13mm drivers, immersive sound",
+      "Colour: White"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "White"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#f4f4f4"
+      }
+    ],
+    "image": "/catalog/boat/boat-airdopes-138.webp",
+    "img": "/catalog/boat/boat-airdopes-138.webp",
+    "images": [
+      "/catalog/boat/boat-airdopes-138.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30602,
+    "sku": "BOAT-AIRDOPES-138-PRO",
+    "brand": "boAt",
+    "title": "boAt Airdopes 138 Pro True Wireless Earbuds",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Earbuds",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Airdopes 138 Pro True Wireless Earbuds. Total playtime 55 hours. 11mm drivers, boAt Signature Sound. One touch voice assistant. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Total playtime 55 hours",
+      "11mm drivers, boAt Signature Sound",
+      "One touch voice assistant",
+      "Colour: Blue"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Blue"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#24407a"
+      }
+    ],
+    "image": "/catalog/boat/boat-airdopes-138-pro.webp",
+    "img": "/catalog/boat/boat-airdopes-138-pro.webp",
+    "images": [
+      "/catalog/boat/boat-airdopes-138-pro.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30603,
+    "sku": "BOAT-AIRDOPES-213",
+    "brand": "boAt",
+    "title": "boAt Airdopes 213 True Wireless Earbuds",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Earbuds",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Airdopes 213 True Wireless Earbuds. Up to 60 hours playback. IWP technology. 13mm drivers, immersive sound. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Up to 60 hours playback",
+      "IWP technology",
+      "13mm drivers, immersive sound",
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/boat/boat-airdopes-213.webp",
+    "img": "/catalog/boat/boat-airdopes-213.webp",
+    "images": [
+      "/catalog/boat/boat-airdopes-213.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30604,
+    "sku": "BOAT-AIRDOPES-PRIMO",
+    "brand": "boAt",
+    "title": "boAt Airdopes Primo True Wireless Earbuds",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Earbuds",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Airdopes Primo True Wireless Earbuds. 45 hours playback. Dual mic with ENx technology. ASAP Charge: 10 mins = 120 mins. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "45 hours playback",
+      "Dual mic with ENx technology",
+      "ASAP Charge: 10 mins = 120 mins",
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/boat/boat-airdopes-primo.webp",
+    "img": "/catalog/boat/boat-airdopes-primo.webp",
+    "images": [
+      "/catalog/boat/boat-airdopes-primo.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30605,
+    "sku": "BOAT-AIRDOPES-148",
+    "brand": "boAt",
+    "title": "boAt Airdopes 148 True Wireless Earbuds",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Earbuds",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Airdopes 148 True Wireless Earbuds. Total playtime 45 hours. ENx tech for clearer calls. Beast Mode for low latency. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Total playtime 45 hours",
+      "ENx tech for clearer calls",
+      "Beast Mode for low latency",
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/boat/boat-airdopes-148.webp",
+    "img": "/catalog/boat/boat-airdopes-148.webp",
+    "images": [
+      "/catalog/boat/boat-airdopes-148.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30606,
+    "sku": "BOAT-AIRDOPES-JOY",
+    "brand": "boAt",
+    "title": "boAt Airdopes Joy True Wireless Earbuds",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Earbuds",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Airdopes Joy True Wireless Earbuds. One touch voice assistant. IPX5 sweat and splash resistance. IWP technology. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "One touch voice assistant",
+      "IPX5 sweat and splash resistance",
+      "IWP technology",
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/boat/boat-airdopes-joy.webp",
+    "img": "/catalog/boat/boat-airdopes-joy.webp",
+    "images": [
+      "/catalog/boat/boat-airdopes-joy.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30607,
+    "sku": "BOAT-AIRDOPES-141-ANC",
+    "brand": "boAt",
+    "title": "boAt Airdopes 141 ANC True Wireless Earbuds",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Earbuds",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Airdopes 141 ANC True Wireless Earbuds. Total playtime 42 hours. Beast Mode with 50ms latency. ANC up to 32 dB. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Total playtime 42 hours",
+      "Beast Mode with 50ms latency",
+      "ANC up to 32 dB",
+      "Colour: Green"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Green"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Green",
+        "hex": "#2e6a5c"
+      }
+    ],
+    "image": "/catalog/boat/boat-airdopes-141-anc.webp",
+    "img": "/catalog/boat/boat-airdopes-141-anc.webp",
+    "images": [
+      "/catalog/boat/boat-airdopes-141-anc.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30608,
+    "sku": "BOAT-AIRDOPES-161-ANC",
+    "brand": "boAt",
+    "title": "boAt Airdopes 161 ANC True Wireless Earbuds",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Earbuds",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Airdopes 161 ANC True Wireless Earbuds. ANC up to 32 dB. 4 mics with ENx technology. Up to 50 hours of music. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "ANC up to 32 dB",
+      "4 mics with ENx technology",
+      "Up to 50 hours of music",
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/boat/boat-airdopes-161-anc.webp",
+    "img": "/catalog/boat/boat-airdopes-161-anc.webp",
+    "images": [
+      "/catalog/boat/boat-airdopes-161-anc.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30609,
+    "sku": "BOAT-AIRDOPES-800",
+    "brand": "boAt",
+    "title": "boAt Airdopes 800 True Wireless Earbuds",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Earbuds",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Airdopes 800 True Wireless Earbuds. Total playtime 40 hours. IPX4 sweat and water resistance. 50ms latency. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Total playtime 40 hours",
+      "IPX4 sweat and water resistance",
+      "50ms latency",
+      "Colour: Green"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Green"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Green",
+        "hex": "#2e6a5c"
+      }
+    ],
+    "image": "/catalog/boat/boat-airdopes-800.webp",
+    "img": "/catalog/boat/boat-airdopes-800.webp",
+    "images": [
+      "/catalog/boat/boat-airdopes-800.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30610,
+    "sku": "BOAT-AIRDOPES-191-ANC",
+    "brand": "boAt",
+    "title": "boAt Airdopes 191 ANC True Wireless Earbuds",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Earbuds",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Airdopes 191 ANC True Wireless Earbuds. ANC up to 32 dB. 4 mics with ENx technology. IPX5 sweat proof. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "ANC up to 32 dB",
+      "4 mics with ENx technology",
+      "IPX5 sweat proof",
+      "Colour: Mint"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Mint"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Mint",
+        "hex": "#6fcfae"
+      }
+    ],
+    "image": "/catalog/boat/boat-airdopes-191-anc.webp",
+    "img": "/catalog/boat/boat-airdopes-191-anc.webp",
+    "images": [
+      "/catalog/boat/boat-airdopes-191-anc.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30611,
+    "sku": "BOAT-AIRDOPES-LOOP",
+    "brand": "boAt",
+    "title": "boAt Airdopes Loop True Wireless Earbuds",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Earbuds",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Airdopes Loop True Wireless Earbuds. Air conducting technology. Ambient sound awareness. Total playtime 50 hours. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Air conducting technology",
+      "Ambient sound awareness",
+      "Total playtime 50 hours",
+      "Colour: Blue"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Blue"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#24407a"
+      }
+    ],
+    "image": "/catalog/boat/boat-airdopes-loop.webp",
+    "img": "/catalog/boat/boat-airdopes-loop.webp",
+    "images": [
+      "/catalog/boat/boat-airdopes-loop.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30612,
+    "sku": "BOAT-NIRVANA-ION",
+    "brand": "boAt",
+    "title": "boAt Nirvana Ion True Wireless Earbuds",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Earbuds",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Nirvana Ion True Wireless Earbuds. IPX4 sweat and water resistance. Crystal Bionic Sound by HiFi DSP. Dual EQ mode. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "IPX4 sweat and water resistance",
+      "Crystal Bionic Sound by HiFi DSP",
+      "Dual EQ mode",
+      "Colour: White"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "White"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#f4f4f4"
+      }
+    ],
+    "image": "/catalog/boat/boat-nirvana-ion.webp",
+    "img": "/catalog/boat/boat-nirvana-ion.webp",
+    "images": [
+      "/catalog/boat/boat-nirvana-ion.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30613,
+    "sku": "BOAT-NIRVANA-ION-ANC",
+    "brand": "boAt",
+    "title": "boAt Nirvana Ion ANC True Wireless Earbuds",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Earbuds",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Nirvana Ion ANC True Wireless Earbuds. Total playtime 120 hours. ANC up to 32 dB. IPX4 sweat and water resistance. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Total playtime 120 hours",
+      "ANC up to 32 dB",
+      "IPX4 sweat and water resistance",
+      "Colour: Steel Blue, Black"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Steel Blue, Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Steel Blue",
+        "hex": "#6f8fa3"
+      },
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/boat/boat-nirvana-ion-anc.webp",
+    "img": "/catalog/boat/boat-nirvana-ion-anc.webp",
+    "images": [
+      "/catalog/boat/boat-nirvana-ion-anc.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30614,
+    "sku": "BOAT-NIRVANA-CRYSTL",
+    "brand": "boAt",
+    "title": "boAt Nirvana Crystl True Wireless Earbuds",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Earbuds",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Nirvana Crystl True Wireless Earbuds. boAt Spatial Audio. 100 hours of playtime. 32 dB ANC. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "boAt Spatial Audio",
+      "100 hours of playtime",
+      "32 dB ANC",
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/boat/boat-nirvana-crystl.webp",
+    "img": "/catalog/boat/boat-nirvana-crystl.webp",
+    "images": [
+      "/catalog/boat/boat-nirvana-crystl.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30615,
+    "sku": "BOAT-NIRVANA-ION-ANC-PRO",
+    "brand": "boAt",
+    "title": "boAt Nirvana Ion ANC Pro True Wireless Earbuds",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Earbuds",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Nirvana Ion ANC Pro True Wireless Earbuds. 120 hours playback. ANC up to 32 dB. Dual EQ modes. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "120 hours playback",
+      "ANC up to 32 dB",
+      "Dual EQ modes",
+      "Colour: Steel Blue"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Steel Blue"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Steel Blue",
+        "hex": "#6f8fa3"
+      }
+    ],
+    "image": "/catalog/boat/boat-nirvana-ion-anc-pro.webp",
+    "img": "/catalog/boat/boat-nirvana-ion-anc-pro.webp",
+    "images": [
+      "/catalog/boat/boat-nirvana-ion-anc-pro.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30616,
+    "sku": "BOAT-NIRVANA-IVY",
+    "brand": "boAt",
+    "title": "boAt Nirvana Ivy True Wireless Earbuds",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Earbuds",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Nirvana Ivy True Wireless Earbuds. boAt 360° Spatial Audio. ANC up to 50 dB. Dynamic head tracking. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "boAt 360° Spatial Audio",
+      "ANC up to 50 dB",
+      "Dynamic head tracking",
+      "Colour: Silver"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Silver"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Silver",
+        "hex": "#b9c0c6"
+      }
+    ],
+    "image": "/catalog/boat/boat-nirvana-ivy.webp",
+    "img": "/catalog/boat/boat-nirvana-ivy.webp",
+    "images": [
+      "/catalog/boat/boat-nirvana-ivy.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30617,
+    "sku": "BOAT-ROCKERZ-109",
+    "brand": "boAt",
+    "title": "boAt Rockerz 109 Wireless Neckband",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Neckbands",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Rockerz 109 Wireless Neckband. 40 hours of total playtime. ENx technology. BEAST Mode. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "40 hours of total playtime",
+      "ENx technology",
+      "BEAST Mode",
+      "Colour: Olive"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Olive"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Olive",
+        "hex": "#4b5230"
+      }
+    ],
+    "image": "/catalog/boat/boat-rockerz-109.webp",
+    "img": "/catalog/boat/boat-rockerz-109.webp",
+    "images": [
+      "/catalog/boat/boat-rockerz-109.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30618,
+    "sku": "BOAT-ROCKERZ-258-PRO",
+    "brand": "boAt",
+    "title": "boAt Rockerz 258 Pro Wireless Neckband",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Neckbands",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Rockerz 258 Pro Wireless Neckband. 40mm speaker driver. IPX7 water and sweat resistance. boAt Signature Sound with Super Extra Bass. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "40mm speaker driver",
+      "IPX7 water and sweat resistance",
+      "boAt Signature Sound with Super Extra Bass",
+      "Colour: Teal"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Teal"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Teal",
+        "hex": "#1f6f80"
+      }
+    ],
+    "image": "/catalog/boat/boat-rockerz-258-pro.webp",
+    "img": "/catalog/boat/boat-rockerz-258-pro.webp",
+    "images": [
+      "/catalog/boat/boat-rockerz-258-pro.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30619,
+    "sku": "BOAT-ROCKERZ-SUMMIT",
+    "brand": "boAt",
+    "title": "boAt Rockerz Summit Wireless Neckband",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Neckbands",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Rockerz Summit Wireless Neckband. 30 hours of total playtime. IPX5 sweat and water resistance. ENx technology. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "30 hours of total playtime",
+      "IPX5 sweat and water resistance",
+      "ENx technology",
+      "Colour: Blue"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Blue"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#24407a"
+      }
+    ],
+    "image": "/catalog/boat/boat-rockerz-summit.webp",
+    "img": "/catalog/boat/boat-rockerz-summit.webp",
+    "images": [
+      "/catalog/boat/boat-rockerz-summit.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30620,
+    "sku": "BOAT-ROCKERZ-255-ANC",
+    "brand": "boAt",
+    "title": "boAt Rockerz 255 ANC Wireless Neckband",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Neckbands",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Rockerz 255 ANC Wireless Neckband. 100 hours of total playtime. Google Fast Pair. boAt Spatial Audio. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "100 hours of total playtime",
+      "Google Fast Pair",
+      "boAt Spatial Audio",
+      "Colour: Blue"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Blue"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#24407a"
+      }
+    ],
+    "image": "/catalog/boat/boat-rockerz-255-anc.webp",
+    "img": "/catalog/boat/boat-rockerz-255-anc.webp",
+    "images": [
+      "/catalog/boat/boat-rockerz-255-anc.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30621,
+    "sku": "BOAT-ROCKERZ-425",
+    "brand": "boAt",
+    "title": "boAt Rockerz 425 Wireless Headphones",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Headphone/Headset",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Rockerz 425 Wireless Headphones. 40mm speaker driver. ENx technology. Up to 25 hours playback. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "40mm speaker driver",
+      "ENx technology",
+      "Up to 25 hours playback",
+      "Colour: Blue"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Blue"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#24407a"
+      }
+    ],
+    "image": "/catalog/boat/boat-rockerz-425.webp",
+    "img": "/catalog/boat/boat-rockerz-425.webp",
+    "images": [
+      "/catalog/boat/boat-rockerz-425.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30622,
+    "sku": "BOAT-ROCKERZ-450",
+    "brand": "boAt",
+    "title": "boAt Rockerz 450 Wireless Headphones",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Headphone/Headset",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Rockerz 450 Wireless Headphones. Adaptive ear cups. Up to 15 hours playback. 40mm speaker driver. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Adaptive ear cups",
+      "Up to 15 hours playback",
+      "40mm speaker driver",
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/boat/boat-rockerz-450.webp",
+    "img": "/catalog/boat/boat-rockerz-450.webp",
+    "images": [
+      "/catalog/boat/boat-rockerz-450.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30623,
+    "sku": "BOAT-ROCKERZ-550",
+    "brand": "boAt",
+    "title": "boAt Rockerz 550 Wireless Headphones",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Headphone/Headset",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Rockerz 550 Wireless Headphones. 50mm speaker driver. Ergonomic design. Up to 20 hours playback. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "50mm speaker driver",
+      "Ergonomic design",
+      "Up to 20 hours playback",
+      "Colour: Red"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Red"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#d3202b"
+      }
+    ],
+    "image": "/catalog/boat/boat-rockerz-550.webp",
+    "img": "/catalog/boat/boat-rockerz-550.webp",
+    "images": [
+      "/catalog/boat/boat-rockerz-550.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30624,
+    "sku": "BOAT-ROCKERZ-551-ANC-PRO",
+    "brand": "boAt",
+    "title": "boAt Rockerz 551 ANC Pro Wireless Headphones",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Headphone/Headset",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Rockerz 551 ANC Pro Wireless Headphones. 42 dB hybrid ANC. Up to 72 hours playback. ENx technology. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "42 dB hybrid ANC",
+      "Up to 72 hours playback",
+      "ENx technology",
+      "Colour: Black, Navy, Beige"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Black, Navy, Beige"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      },
+      {
+        "name": "Navy",
+        "hex": "#1f2a55"
+      },
+      {
+        "name": "Beige",
+        "hex": "#d9cfbd"
+      }
+    ],
+    "image": "/catalog/boat/boat-rockerz-551-anc-pro.webp",
+    "img": "/catalog/boat/boat-rockerz-551-anc-pro.webp",
+    "images": [
+      "/catalog/boat/boat-rockerz-551-anc-pro.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30625,
+    "sku": "BOAT-NIRVANA-EUTOPIA",
+    "brand": "boAt",
+    "title": "boAt Nirvana Eutopia Wireless Headphones",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Headphone/Headset",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Nirvana Eutopia Wireless Headphones. Adaptive ear cups. boAt Immersive Audio. ENx technology. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Adaptive ear cups",
+      "boAt Immersive Audio",
+      "ENx technology",
+      "Colour: White"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "White"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#f4f4f4"
+      }
+    ],
+    "image": "/catalog/boat/boat-nirvana-eutopia.webp",
+    "img": "/catalog/boat/boat-nirvana-eutopia.webp",
+    "images": [
+      "/catalog/boat/boat-nirvana-eutopia.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30626,
+    "sku": "BOAT-STONE-UNO",
+    "brand": "boAt",
+    "title": "boAt Stone Uno Bluetooth Speaker",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Bluetooth Speakers",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Stone Uno Bluetooth Speaker. 3W boAt Signature Sound. IPX7 water resistance. Up to 6 hours playback. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "3W boAt Signature Sound",
+      "IPX7 water resistance",
+      "Up to 6 hours playback",
+      "Colour: Teal, Black, Light Green"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Teal, Black, Light Green"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Teal",
+        "hex": "#1f6f80"
+      },
+      {
+        "name": "Black",
+        "hex": "#151515"
+      },
+      {
+        "name": "Light Green",
+        "hex": "#8fc79f"
+      }
+    ],
+    "image": "/catalog/boat/boat-stone-uno.webp",
+    "img": "/catalog/boat/boat-stone-uno.webp",
+    "images": [
+      "/catalog/boat/boat-stone-uno.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30627,
+    "sku": "BOAT-STONE-190-PRO",
+    "brand": "boAt",
+    "title": "boAt Stone 190 Pro Bluetooth Speaker",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Bluetooth Speakers",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Stone 190 Pro Bluetooth Speaker. Up to 12 hours playback. 5W boAt Signature Sound. IPX6 splash and water resistance. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Up to 12 hours playback",
+      "5W boAt Signature Sound",
+      "IPX6 splash and water resistance",
+      "Colour: Black, Navy"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Black, Navy"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      },
+      {
+        "name": "Navy",
+        "hex": "#1f2a55"
+      }
+    ],
+    "image": "/catalog/boat/boat-stone-190-pro.webp",
+    "img": "/catalog/boat/boat-stone-190-pro.webp",
+    "images": [
+      "/catalog/boat/boat-stone-190-pro.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30628,
+    "sku": "BOAT-STONE-358",
+    "brand": "boAt",
+    "title": "boAt Stone 358 Bluetooth Speaker",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Bluetooth Speakers",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Stone 358 Bluetooth Speaker. TWS mode for 2X power. Up to 12 hours playback. 10W RMS boAt Signature Sound. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "TWS mode for 2X power",
+      "Up to 12 hours playback",
+      "10W RMS boAt Signature Sound",
+      "Colour: Black, Red"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Black, Red"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      },
+      {
+        "name": "Red",
+        "hex": "#d3202b"
+      }
+    ],
+    "image": "/catalog/boat/boat-stone-358.webp",
+    "img": "/catalog/boat/boat-stone-358.webp",
+    "images": [
+      "/catalog/boat/boat-stone-358.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30629,
+    "sku": "BOAT-STONE-108",
+    "brand": "boAt",
+    "title": "boAt Stone 108 Bluetooth Speaker",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Bluetooth Speakers",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Stone 108 Bluetooth Speaker. 3W boAt Signature Sound. IPX7 water resistance. Up to 6 hours playback. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "3W boAt Signature Sound",
+      "IPX7 water resistance",
+      "Up to 6 hours playback",
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/boat/boat-stone-108.webp",
+    "img": "/catalog/boat/boat-stone-108.webp",
+    "images": [
+      "/catalog/boat/boat-stone-108.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30630,
+    "sku": "BOAT-STONE-208",
+    "brand": "boAt",
+    "title": "boAt Stone 208 Bluetooth Speaker",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Bluetooth Speakers",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Stone 208 Bluetooth Speaker. 9 hours non-stop playback. True wireless stereo. 7 dynamic projection modes. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "9 hours non-stop playback",
+      "True wireless stereo",
+      "7 dynamic projection modes",
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/boat/boat-stone-208.webp",
+    "img": "/catalog/boat/boat-stone-208.webp",
+    "images": [
+      "/catalog/boat/boat-stone-208.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30631,
+    "sku": "BOAT-STONE-358-PRO",
+    "brand": "boAt",
+    "title": "boAt Stone 358 Pro Bluetooth Speaker",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Bluetooth Speakers",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Stone 358 Pro Bluetooth Speaker. Dynamic RGB LEDs. 14W boAt Signature Sound. Up to 12 hours playback. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Dynamic RGB LEDs",
+      "14W boAt Signature Sound",
+      "Up to 12 hours playback",
+      "Colour: Navy, Grey, Black"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Navy, Grey, Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Navy",
+        "hex": "#1f2a55"
+      },
+      {
+        "name": "Grey",
+        "hex": "#7d8085"
+      },
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/boat/boat-stone-358-pro.webp",
+    "img": "/catalog/boat/boat-stone-358-pro.webp",
+    "images": [
+      "/catalog/boat/boat-stone-358-pro.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30632,
+    "sku": "BOAT-STONE-LUMOS",
+    "brand": "boAt",
+    "title": "boAt Stone Lumos Bluetooth Speaker",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Bluetooth Speakers",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Stone Lumos Bluetooth Speaker. 9 hours non-stop playback. 60W boAt Signature Sound. 7 dynamic LED projection modes. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "9 hours non-stop playback",
+      "60W boAt Signature Sound",
+      "7 dynamic LED projection modes",
+      "Colour: Teal"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Teal"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Teal",
+        "hex": "#1f6f80"
+      }
+    ],
+    "image": "/catalog/boat/boat-stone-lumos.webp",
+    "img": "/catalog/boat/boat-stone-lumos.webp",
+    "images": [
+      "/catalog/boat/boat-stone-lumos.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30633,
+    "sku": "BOAT-STONE-BEAM",
+    "brand": "boAt",
+    "title": "boAt Stone Beam Bluetooth Speaker",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Bluetooth Speakers",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Stone Beam Bluetooth Speaker. Dynamic RGB LEDs. Up to 7 hours playback. 12W boAt Signature Sound. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Dynamic RGB LEDs",
+      "Up to 7 hours playback",
+      "12W boAt Signature Sound",
+      "Colour: Olive"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Olive"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Olive",
+        "hex": "#4b5230"
+      }
+    ],
+    "image": "/catalog/boat/boat-stone-beam.webp",
+    "img": "/catalog/boat/boat-stone-beam.webp",
+    "images": [
+      "/catalog/boat/boat-stone-beam.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30634,
+    "sku": "BOAT-AAVANTE-BAR-ASPIRE",
+    "brand": "boAt",
+    "title": "boAt Aavante Bar Aspire Soundbar",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Soundbars",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Aavante Bar Aspire Soundbar. 10W RMS sound. Up to 7 hours playtime. TWS for dual power. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "10W RMS sound",
+      "Up to 7 hours playtime",
+      "TWS for dual power",
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/boat/boat-aavante-bar-aspire.webp",
+    "img": "/catalog/boat/boat-aavante-bar-aspire.webp",
+    "images": [
+      "/catalog/boat/boat-aavante-bar-aspire.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30635,
+    "sku": "BOAT-AAVANTE-BAR-GROOVE",
+    "brand": "boAt",
+    "title": "boAt Aavante Bar Groove Soundbar",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Soundbars",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Aavante Bar Groove Soundbar. 16W RMS sound. Up to 6 hours playback. 2.0 channel sound. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "16W RMS sound",
+      "Up to 6 hours playback",
+      "2.0 channel sound",
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/boat/boat-aavante-bar-groove.webp",
+    "img": "/catalog/boat/boat-aavante-bar-groove.webp",
+    "images": [
+      "/catalog/boat/boat-aavante-bar-groove.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30636,
+    "sku": "BOAT-AAVANTE-BAR-600",
+    "brand": "boAt",
+    "title": "boAt Aavante Bar 600 Soundbar",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Soundbars",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Aavante Bar 600 Soundbar. 25W RMS sound. Up to 6 hours playback. 2.0 channel stereo sound. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "25W RMS sound",
+      "Up to 6 hours playback",
+      "2.0 channel stereo sound",
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/boat/boat-aavante-bar-600.webp",
+    "img": "/catalog/boat/boat-aavante-bar-600.webp",
+    "images": [
+      "/catalog/boat/boat-aavante-bar-600.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30637,
+    "sku": "BOAT-AAVANTE-BAR-JOY",
+    "brand": "boAt",
+    "title": "boAt Aavante Bar Joy Soundbar",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Soundbars",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Aavante Bar Joy Soundbar. 10W portable soundbar with TWS. Built-in mic. Multi-connectivity. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "10W portable soundbar with TWS",
+      "Built-in mic",
+      "Multi-connectivity",
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/boat/boat-aavante-bar-joy.webp",
+    "img": "/catalog/boat/boat-aavante-bar-joy.webp",
+    "images": [
+      "/catalog/boat/boat-aavante-bar-joy.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30638,
+    "sku": "BOAT-AAVANTE-BAR-2400-PRO",
+    "brand": "boAt",
+    "title": "boAt Aavante Bar 2400 Pro Soundbar",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Soundbars",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Aavante Bar 2400 Pro Soundbar. Master remote control. 5.1 channel sound system. 220W boAt Signature Sound. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Master remote control",
+      "5.1 channel sound system",
+      "220W boAt Signature Sound",
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/boat/boat-aavante-bar-2400-pro.webp",
+    "img": "/catalog/boat/boat-aavante-bar-2400-pro.webp",
+    "images": [
+      "/catalog/boat/boat-aavante-bar-2400-pro.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30639,
+    "sku": "BOAT-PARTY-PAL-63-PRO",
+    "brand": "boAt",
+    "title": "boAt Party Pal 63 Pro Party Speaker",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Party Speakers",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Party Pal 63 Pro Party Speaker. 30W boAt Signature Sound. Up to 8 hours playtime. Wireless mic for karaoke. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "30W boAt Signature Sound",
+      "Up to 8 hours playtime",
+      "Wireless mic for karaoke",
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/boat/boat-party-pal-63-pro.webp",
+    "img": "/catalog/boat/boat-party-pal-63-pro.webp",
+    "images": [
+      "/catalog/boat/boat-party-pal-63-pro.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30640,
+    "sku": "BOAT-PARTY-PAL-390",
+    "brand": "boAt",
+    "title": "boAt Party Pal 390 Party Speaker",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Party Speakers",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Party Pal 390 Party Speaker. 6 hours non-stop playback. RMS stereo sound. Mic input for karaoke. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "6 hours non-stop playback",
+      "RMS stereo sound",
+      "Mic input for karaoke",
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/boat/boat-party-pal-390.webp",
+    "img": "/catalog/boat/boat-party-pal-390.webp",
+    "images": [
+      "/catalog/boat/boat-party-pal-390.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30641,
+    "sku": "BOAT-PARTY-PAL-600",
+    "brand": "boAt",
+    "title": "boAt Party Pal 600 Party Speaker",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Party Speakers",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Party Pal 600 Party Speaker. 220W boAt Signature Sound. Animated text display. Up to 7 hours of playtime. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "220W boAt Signature Sound",
+      "Animated text display",
+      "Up to 7 hours of playtime",
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/boat/boat-party-pal-600.webp",
+    "img": "/catalog/boat/boat-party-pal-600.webp",
+    "images": [
+      "/catalog/boat/boat-party-pal-600.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30642,
+    "sku": "BOAT-WAVE-MAGMA",
+    "brand": "boAt",
+    "title": "boAt Wave Magma Smartwatch",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Smart watches",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Wave Magma Smartwatch. 1.96 inch HD display. 100+ sports modes. Animated watch faces. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "1.96 inch HD display",
+      "100+ sports modes",
+      "Animated watch faces",
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/boat/boat-wave-magma.webp",
+    "img": "/catalog/boat/boat-wave-magma.webp",
+    "images": [
+      "/catalog/boat/boat-wave-magma.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30643,
+    "sku": "BOAT-WAVE-ASTRA-3",
+    "brand": "boAt",
+    "title": "boAt Wave Astra 3 Smartwatch",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Smart watches",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Wave Astra 3 Smartwatch. 1.83 inch HD display. DIY Watch Face Studio. QR code tray. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "1.83 inch HD display",
+      "DIY Watch Face Studio",
+      "QR code tray",
+      "Colour: Olive"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Olive"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Olive",
+        "hex": "#4b5230"
+      }
+    ],
+    "image": "/catalog/boat/boat-wave-astra-3.webp",
+    "img": "/catalog/boat/boat-wave-astra-3.webp",
+    "images": [
+      "/catalog/boat/boat-wave-astra-3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30644,
+    "sku": "BOAT-ENIGMA-GEM",
+    "brand": "boAt",
+    "title": "boAt Enigma Gem Smartwatch",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Smart watches",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Enigma Gem Smartwatch. 1.19 inch AMOLED display. Discrete SOS and live tracking. Female wellness tracking. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "1.19 inch AMOLED display",
+      "Discrete SOS and live tracking",
+      "Female wellness tracking",
+      "Colour: Gold"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Gold"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Gold",
+        "hex": "#c9a36a"
+      }
+    ],
+    "image": "/catalog/boat/boat-enigma-gem.webp",
+    "img": "/catalog/boat/boat-enigma-gem.webp",
+    "images": [
+      "/catalog/boat/boat-enigma-gem.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30645,
+    "sku": "BOAT-ULTIMA-EMBER",
+    "brand": "boAt",
+    "title": "boAt Ultima Ember Smartwatch",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Smart watches",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Ultima Ember Smartwatch. 1.96 inch AMOLED display. 100+ sports modes. Functional crown. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "1.96 inch AMOLED display",
+      "100+ sports modes",
+      "Functional crown",
+      "Colour: Silver"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Silver"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Silver",
+        "hex": "#b9c0c6"
+      }
+    ],
+    "image": "/catalog/boat/boat-ultima-ember.webp",
+    "img": "/catalog/boat/boat-ultima-ember.webp",
+    "images": [
+      "/catalog/boat/boat-ultima-ember.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30646,
+    "sku": "BOAT-ULTIMA-PRIME",
+    "brand": "boAt",
+    "title": "boAt Ultima Prime Smartwatch",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Smart watches",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Ultima Prime Smartwatch. 1.43 inch AMOLED display. Health and fitness monitoring. Advanced Bluetooth calling. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "1.43 inch AMOLED display",
+      "Health and fitness monitoring",
+      "Advanced Bluetooth calling",
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/boat/boat-ultima-prime.webp",
+    "img": "/catalog/boat/boat-ultima-prime.webp",
+    "images": [
+      "/catalog/boat/boat-ultima-prime.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30647,
+    "sku": "BOAT-ULTIMA-REGAL",
+    "brand": "boAt",
+    "title": "boAt Ultima Regal Smartwatch",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Smart watches",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Ultima Regal Smartwatch. 2.01 inch AMOLED display. 1000 nits brightness. Functional crown. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "2.01 inch AMOLED display",
+      "1000 nits brightness",
+      "Functional crown",
+      "Colour: Beige"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Beige"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Beige",
+        "hex": "#d9cfbd"
+      }
+    ],
+    "image": "/catalog/boat/boat-ultima-regal.webp",
+    "img": "/catalog/boat/boat-ultima-regal.webp",
+    "images": [
+      "/catalog/boat/boat-ultima-regal.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30648,
+    "sku": "BOAT-SMART-TAG",
+    "brand": "boAt",
+    "title": "boAt Smart Tag",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Smart Rings & Trackers",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Smart Tag. In-built 80 dB alarm. BLE location tracking. Unknown tracker alert. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "In-built 80 dB alarm",
+      "BLE location tracking",
+      "Unknown tracker alert",
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/boat/boat-smart-tag.webp",
+    "img": "/catalog/boat/boat-smart-tag.webp",
+    "images": [
+      "/catalog/boat/boat-smart-tag.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30649,
+    "sku": "BOAT-SMART-RING-ACTIVE-PLUS",
+    "brand": "boAt",
+    "title": "boAt Smart Ring Active Plus",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Smart Rings & Trackers",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Smart Ring Active Plus. Sleep tracking. Health and fitness monitoring. 5 days battery life with case. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Sleep tracking",
+      "Health and fitness monitoring",
+      "5 days battery life with case",
+      "Colour: Gold, Silver"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Gold, Silver"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Gold",
+        "hex": "#c9a36a"
+      },
+      {
+        "name": "Silver",
+        "hex": "#b9c0c6"
+      }
+    ],
+    "image": "/catalog/boat/boat-smart-ring-active-plus.webp",
+    "img": "/catalog/boat/boat-smart-ring-active-plus.webp",
+    "images": [
+      "/catalog/boat/boat-smart-ring-active-plus.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30650,
+    "sku": "BOAT-POWER-BANK-300",
+    "brand": "boAt",
+    "title": "boAt Power Bank 300",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Power Banks",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Power Bank 300. 10000mAh high capacity. 3 output ports for multiple devices. Durable aluminium casing. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "10000mAh high capacity",
+      "3 output ports for multiple devices",
+      "Durable aluminium casing",
+      "Colour: Turquoise"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Turquoise"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Turquoise",
+        "hex": "#12a9bd"
+      }
+    ],
+    "image": "/catalog/boat/boat-power-bank-300.webp",
+    "img": "/catalog/boat/boat-power-bank-300.webp",
+    "images": [
+      "/catalog/boat/boat-power-bank-300.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30651,
+    "sku": "BOAT-POWER-BANK-300-LITE",
+    "brand": "boAt",
+    "title": "boAt Power Bank 300 Lite",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Power Banks",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Power Bank 300 Lite. 10000mAh high capacity. 12-layer smart IC protection. 2-way 22.5W fast charging. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "10000mAh high capacity",
+      "12-layer smart IC protection",
+      "2-way 22.5W fast charging",
+      "Colour: Black"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/boat/boat-power-bank-300-lite.webp",
+    "img": "/catalog/boat/boat-power-bank-300-lite.webp",
+    "images": [
+      "/catalog/boat/boat-power-bank-300-lite.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30652,
+    "sku": "BOAT-POWER-BANK-400",
+    "brand": "boAt",
+    "title": "boAt Power Bank 400",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Power Banks",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Power Bank 400. 20000mAh high capacity. 12-layer smart IC protection and smart power management. Highly durable with aluminium casing. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "20000mAh high capacity",
+      "12-layer smart IC protection and smart power management",
+      "Highly durable with aluminium casing",
+      "Colour: Wine, Grey, Blue, Red"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Wine, Grey, Blue, Red"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Wine",
+        "hex": "#6b3342"
+      },
+      {
+        "name": "Grey",
+        "hex": "#7d8085"
+      },
+      {
+        "name": "Blue",
+        "hex": "#24407a"
+      },
+      {
+        "name": "Red",
+        "hex": "#d3202b"
+      }
+    ],
+    "image": "/catalog/boat/boat-power-bank-400.webp",
+    "img": "/catalog/boat/boat-power-bank-400.webp",
+    "images": [
+      "/catalog/boat/boat-power-bank-400.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30653,
+    "sku": "BOAT-POWER-BANK-330-MAGNA",
+    "brand": "boAt",
+    "title": "boAt Power Bank 330 Magna",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Power Banks",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Power Bank 330 Magna. 20000mAh high capacity. 12-layer smart IC protection. Compact and lightweight. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "20000mAh high capacity",
+      "12-layer smart IC protection",
+      "Compact and lightweight",
+      "Colour: Peach"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Peach"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Peach",
+        "hex": "#f0b48c"
+      }
+    ],
+    "image": "/catalog/boat/boat-power-bank-330-magna.webp",
+    "img": "/catalog/boat/boat-power-bank-330-magna.webp",
+    "images": [
+      "/catalog/boat/boat-power-bank-330-magna.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30654,
+    "sku": "BOAT-POWER-BANK-400-PRO",
+    "brand": "boAt",
+    "title": "boAt Power Bank 400 Pro",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Electrical Gadgets",
+    "subcategory": "Power Banks",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "boAt Power Bank 400 Pro. 20000mAh high capacity. 12-layer smart IC protection. Highly durable with aluminium casing. A Diwali gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "20000mAh high capacity",
+      "12-layer smart IC protection",
+      "Highly durable with aluminium casing",
+      "Colour: Dark Green"
+    ],
+    "specs": {
+      "Brand": "boAt",
+      "Color": "Dark Green"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Dark Green",
+        "hex": "#1e5a48"
+      }
+    ],
+    "image": "/catalog/boat/boat-power-bank-400-pro.webp",
+    "img": "/catalog/boat/boat-power-bank-400-pro.webp",
+    "images": [
+      "/catalog/boat/boat-power-bank-400-pro.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30655,
+    "sku": "SCT-SSL2",
+    "brand": "Scott",
+    "title": "Scott Hooded Sweatshirt 300 GSM - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Scott Hooded Sweatshirt 300 GSM in Black. Material: Premium Cotton, 300 GSM. 2 kangaroo front pockets. Pullover style without zip. Available in sizes S, M, L, XL, XXL, 3XL, 4XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Premium Cotton, 300 GSM",
+      "2 kangaroo front pockets",
+      "Pullover style without zip",
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL, 3XL, 4XL"
+    ],
+    "specs": {
+      "Brand": "Scott",
+      "Color": "Black",
+      "Material": "Premium Cotton, 300 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL, 4XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/scott/sct-ssl2.webp",
+    "img": "/catalog/scott/sct-ssl2.webp",
+    "images": [
+      "/catalog/scott/sct-ssl2.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30656,
+    "sku": "SCT-SSHZ1-BLACK",
+    "brand": "Scott",
+    "title": "Scott Zip Hooded Sweatshirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Scott Zip Hooded Sweatshirt in Black. Material: Premium Cotton. 2 kangaroo front pockets. Durable front zip. Available in sizes S, M, L, XL, XXL, 3XL, 4XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Premium Cotton",
+      "2 kangaroo front pockets",
+      "Durable front zip",
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL, 3XL, 4XL"
+    ],
+    "specs": {
+      "Brand": "Scott",
+      "Color": "Black",
+      "Material": "Premium Cotton",
+      "Sizes": "S, M, L, XL, XXL, 3XL, 4XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/scott/sct-sshz1-black.webp",
+    "img": "/catalog/scott/sct-sshz1-black.webp",
+    "images": [
+      "/catalog/scott/sct-sshz1-black.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30657,
+    "sku": "SCT-SSL4",
+    "brand": "Scott",
+    "title": "Scott Hooded Sweatshirt 300 GSM - Charcoal Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Scott Hooded Sweatshirt 300 GSM in Charcoal Grey. Material: Premium Cotton, 300 GSM. 2 kangaroo front pockets. Pullover style without zip. Available in sizes S, M, L, XL, XXL, 3XL, 4XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Premium Cotton, 300 GSM",
+      "2 kangaroo front pockets",
+      "Pullover style without zip",
+      "Colour: Charcoal Grey",
+      "Sizes: S, M, L, XL, XXL, 3XL, 4XL"
+    ],
+    "specs": {
+      "Brand": "Scott",
+      "Color": "Charcoal Grey",
+      "Material": "Premium Cotton, 300 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL, 4XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal Grey",
+        "hex": "#3f3c3e"
+      }
+    ],
+    "image": "/catalog/scott/sct-ssl4.webp",
+    "img": "/catalog/scott/sct-ssl4.webp",
+    "images": [
+      "/catalog/scott/sct-ssl4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30658,
+    "sku": "SCT-SSLZ1",
+    "brand": "Scott",
+    "title": "Scott Zip Hooded Sweatshirt 300 GSM - Charcoal Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Scott Zip Hooded Sweatshirt 300 GSM in Charcoal Grey. Material: Premium Cotton, 300 GSM. 2 kangaroo front pockets. Durable front zip. Available in sizes S, M, L, XL, XXL, 3XL, 4XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Premium Cotton, 300 GSM",
+      "2 kangaroo front pockets",
+      "Durable front zip",
+      "Colour: Charcoal Grey",
+      "Sizes: S, M, L, XL, XXL, 3XL, 4XL"
+    ],
+    "specs": {
+      "Brand": "Scott",
+      "Color": "Charcoal Grey",
+      "Material": "Premium Cotton, 300 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL, 4XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal Grey",
+        "hex": "#3f3c3e"
+      }
+    ],
+    "image": "/catalog/scott/sct-sslz1.webp",
+    "img": "/catalog/scott/sct-sslz1.webp",
+    "images": [
+      "/catalog/scott/sct-sslz1.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30659,
+    "sku": "SCT-SSL5",
+    "brand": "Scott",
+    "title": "Scott Hooded Sweatshirt 300 GSM - Grey Melange",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Scott Hooded Sweatshirt 300 GSM in Grey Melange. Material: Premium Cotton, 300 GSM. 2 kangaroo front pockets. Pullover style without zip. Available in sizes S, M, L, XL, XXL, 3XL, 4XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Premium Cotton, 300 GSM",
+      "2 kangaroo front pockets",
+      "Pullover style without zip",
+      "Colour: Grey Melange",
+      "Sizes: S, M, L, XL, XXL, 3XL, 4XL"
+    ],
+    "specs": {
+      "Brand": "Scott",
+      "Color": "Grey Melange",
+      "Material": "Premium Cotton, 300 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL, 4XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "colors": [
+      {
+        "name": "Grey Melange",
+        "hex": "#b9babd"
+      }
+    ],
+    "image": "/catalog/scott/sct-ssl5.webp",
+    "img": "/catalog/scott/sct-ssl5.webp",
+    "images": [
+      "/catalog/scott/sct-ssl5.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30660,
+    "sku": "SCT-SSLZ3",
+    "brand": "Scott",
+    "title": "Scott Zip Hooded Sweatshirt 300 GSM - Grey Melange",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Scott Zip Hooded Sweatshirt 300 GSM in Grey Melange. Material: Premium Cotton, 300 GSM. 2 kangaroo front pockets. Durable front zip. Available in sizes S, M, L, XL, XXL, 3XL, 4XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Premium Cotton, 300 GSM",
+      "2 kangaroo front pockets",
+      "Durable front zip",
+      "Colour: Grey Melange",
+      "Sizes: S, M, L, XL, XXL, 3XL, 4XL"
+    ],
+    "specs": {
+      "Brand": "Scott",
+      "Color": "Grey Melange",
+      "Material": "Premium Cotton, 300 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL, 4XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "colors": [
+      {
+        "name": "Grey Melange",
+        "hex": "#b9babd"
+      }
+    ],
+    "image": "/catalog/scott/sct-sslz3.webp",
+    "img": "/catalog/scott/sct-sslz3.webp",
+    "images": [
+      "/catalog/scott/sct-sslz3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30661,
+    "sku": "SCT-SSL6",
+    "brand": "Scott",
+    "title": "Scott Hooded Sweatshirt 300 GSM - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Scott Hooded Sweatshirt 300 GSM in Navy Blue. Material: Premium Cotton, 300 GSM. 2 kangaroo front pockets. Pullover style without zip. Available in sizes S, M, L, XL, XXL, 3XL, 4XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Premium Cotton, 300 GSM",
+      "2 kangaroo front pockets",
+      "Pullover style without zip",
+      "Colour: Navy Blue",
+      "Sizes: S, M, L, XL, XXL, 3XL, 4XL"
+    ],
+    "specs": {
+      "Brand": "Scott",
+      "Color": "Navy Blue",
+      "Material": "Premium Cotton, 300 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL, 4XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1c2238"
+      }
+    ],
+    "image": "/catalog/scott/sct-ssl6.webp",
+    "img": "/catalog/scott/sct-ssl6.webp",
+    "images": [
+      "/catalog/scott/sct-ssl6.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30662,
+    "sku": "SCT-SSLZ9",
+    "brand": "Scott",
+    "title": "Scott Zip Hooded Sweatshirt 300 GSM - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Scott Zip Hooded Sweatshirt 300 GSM in Navy Blue. Material: Premium Cotton, 300 GSM. 2 kangaroo front pockets. Durable front zip. Available in sizes S, M, L, XL, XXL, 3XL, 4XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Premium Cotton, 300 GSM",
+      "2 kangaroo front pockets",
+      "Durable front zip",
+      "Colour: Navy Blue",
+      "Sizes: S, M, L, XL, XXL, 3XL, 4XL"
+    ],
+    "specs": {
+      "Brand": "Scott",
+      "Color": "Navy Blue",
+      "Material": "Premium Cotton, 300 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL, 4XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1c2238"
+      }
+    ],
+    "image": "/catalog/scott/sct-sslz9.webp",
+    "img": "/catalog/scott/sct-sslz9.webp",
+    "images": [
+      "/catalog/scott/sct-sslz9.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30663,
+    "sku": "SCT-SSH3",
+    "brand": "Scott",
+    "title": "Scott Hooded Sweatshirt 400 GSM - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Scott Hooded Sweatshirt 400 GSM in Black. Material: Premium Cotton, 400 GSM. 2 kangaroo front pockets. Pullover style without zip. Available in sizes S, M, L, XL, XXL, 3XL, 4XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Premium Cotton, 400 GSM",
+      "2 kangaroo front pockets",
+      "Pullover style without zip",
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL, 3XL, 4XL"
+    ],
+    "specs": {
+      "Brand": "Scott",
+      "Color": "Black",
+      "Material": "Premium Cotton, 400 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL, 4XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/scott/sct-ssh3.webp",
+    "img": "/catalog/scott/sct-ssh3.webp",
+    "images": [
+      "/catalog/scott/sct-ssh3.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30664,
+    "sku": "SCT-SSHZ8",
+    "brand": "Scott",
+    "title": "Scott Zip Hooded Sweatshirt 400 GSM - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Scott Zip Hooded Sweatshirt 400 GSM in Black. Material: Premium Cotton, 400 GSM. 2 kangaroo front pockets. Durable front zip. Available in sizes S, M, L, XL, XXL, 3XL, 4XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Premium Cotton, 400 GSM",
+      "2 kangaroo front pockets",
+      "Durable front zip",
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL, 3XL, 4XL"
+    ],
+    "specs": {
+      "Brand": "Scott",
+      "Color": "Black",
+      "Material": "Premium Cotton, 400 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL, 4XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#151515"
+      }
+    ],
+    "image": "/catalog/scott/sct-sshz8.webp",
+    "img": "/catalog/scott/sct-sshz8.webp",
+    "images": [
+      "/catalog/scott/sct-sshz8.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30665,
+    "sku": "SCT-SSH4",
+    "brand": "Scott",
+    "title": "Scott Hooded Sweatshirt 400 GSM - Charcoal Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Scott Hooded Sweatshirt 400 GSM in Charcoal Grey. Material: Premium Cotton, 400 GSM. 2 kangaroo front pockets. Pullover style without zip. Available in sizes S, M, L, XL, XXL, 3XL, 4XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Premium Cotton, 400 GSM",
+      "2 kangaroo front pockets",
+      "Pullover style without zip",
+      "Colour: Charcoal Grey",
+      "Sizes: S, M, L, XL, XXL, 3XL, 4XL"
+    ],
+    "specs": {
+      "Brand": "Scott",
+      "Color": "Charcoal Grey",
+      "Material": "Premium Cotton, 400 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL, 4XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal Grey",
+        "hex": "#3f3c3e"
+      }
+    ],
+    "image": "/catalog/scott/sct-ssh4.webp",
+    "img": "/catalog/scott/sct-ssh4.webp",
+    "images": [
+      "/catalog/scott/sct-ssh4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30666,
+    "sku": "SCT-SSHZ1-CHARCOAL",
+    "brand": "Scott",
+    "title": "Scott Zip Hooded Sweatshirt 400 GSM - Charcoal Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Scott Zip Hooded Sweatshirt 400 GSM in Charcoal Grey. Material: Premium Cotton, 400 GSM. 2 kangaroo front pockets. Durable front zip. Available in sizes S, M, L, XL, XXL, 3XL, 4XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Premium Cotton, 400 GSM",
+      "2 kangaroo front pockets",
+      "Durable front zip",
+      "Colour: Charcoal Grey",
+      "Sizes: S, M, L, XL, XXL, 3XL, 4XL"
+    ],
+    "specs": {
+      "Brand": "Scott",
+      "Color": "Charcoal Grey",
+      "Material": "Premium Cotton, 400 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL, 4XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal Grey",
+        "hex": "#3f3c3e"
+      }
+    ],
+    "image": "/catalog/scott/sct-sshz1-charcoal.webp",
+    "img": "/catalog/scott/sct-sshz1-charcoal.webp",
+    "images": [
+      "/catalog/scott/sct-sshz1-charcoal.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30667,
+    "sku": "SCT-SSH5",
+    "brand": "Scott",
+    "title": "Scott Hooded Sweatshirt 400 GSM - Grey Melange",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Scott Hooded Sweatshirt 400 GSM in Grey Melange. Material: Premium Cotton, 400 GSM. 2 kangaroo front pockets. Pullover style without zip. Available in sizes S, M, L, XL, XXL, 3XL, 4XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Premium Cotton, 400 GSM",
+      "2 kangaroo front pockets",
+      "Pullover style without zip",
+      "Colour: Grey Melange",
+      "Sizes: S, M, L, XL, XXL, 3XL, 4XL"
+    ],
+    "specs": {
+      "Brand": "Scott",
+      "Color": "Grey Melange",
+      "Material": "Premium Cotton, 400 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL, 4XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "colors": [
+      {
+        "name": "Grey Melange",
+        "hex": "#b9babd"
+      }
+    ],
+    "image": "/catalog/scott/sct-ssh5.webp",
+    "img": "/catalog/scott/sct-ssh5.webp",
+    "images": [
+      "/catalog/scott/sct-ssh5.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30668,
+    "sku": "SCT-SSHZ10",
+    "brand": "Scott",
+    "title": "Scott Zip Hooded Sweatshirt 400 GSM - Grey Melange",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Scott Zip Hooded Sweatshirt 400 GSM in Grey Melange. Material: Premium Cotton, 400 GSM. 2 kangaroo front pockets. Durable front zip. Available in sizes S, M, L, XL, XXL, 3XL, 4XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Premium Cotton, 400 GSM",
+      "2 kangaroo front pockets",
+      "Durable front zip",
+      "Colour: Grey Melange",
+      "Sizes: S, M, L, XL, XXL, 3XL, 4XL"
+    ],
+    "specs": {
+      "Brand": "Scott",
+      "Color": "Grey Melange",
+      "Material": "Premium Cotton, 400 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL, 4XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "colors": [
+      {
+        "name": "Grey Melange",
+        "hex": "#b9babd"
+      }
+    ],
+    "image": "/catalog/scott/sct-sshz10.webp",
+    "img": "/catalog/scott/sct-sshz10.webp",
+    "images": [
+      "/catalog/scott/sct-sshz10.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30669,
+    "sku": "SCT-SSH6",
+    "brand": "Scott",
+    "title": "Scott Hooded Sweatshirt 400 GSM - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Scott Hooded Sweatshirt 400 GSM in Navy Blue. Material: Premium Cotton, 400 GSM. 2 kangaroo front pockets. Pullover style without zip. Available in sizes S, M, L, XL, XXL, 3XL, 4XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Premium Cotton, 400 GSM",
+      "2 kangaroo front pockets",
+      "Pullover style without zip",
+      "Colour: Navy Blue",
+      "Sizes: S, M, L, XL, XXL, 3XL, 4XL"
+    ],
+    "specs": {
+      "Brand": "Scott",
+      "Color": "Navy Blue",
+      "Material": "Premium Cotton, 400 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL, 4XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1c2238"
+      }
+    ],
+    "image": "/catalog/scott/sct-ssh6.webp",
+    "img": "/catalog/scott/sct-ssh6.webp",
+    "images": [
+      "/catalog/scott/sct-ssh6.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30670,
+    "sku": "SCT-SSHZ11",
+    "brand": "Scott",
+    "title": "Scott Zip Hooded Sweatshirt 400 GSM - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Scott Zip Hooded Sweatshirt 400 GSM in Navy Blue. Material: Premium Cotton, 400 GSM. 2 kangaroo front pockets. Durable front zip. Available in sizes S, M, L, XL, XXL, 3XL, 4XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Premium Cotton, 400 GSM",
+      "2 kangaroo front pockets",
+      "Durable front zip",
+      "Colour: Navy Blue",
+      "Sizes: S, M, L, XL, XXL, 3XL, 4XL"
+    ],
+    "specs": {
+      "Brand": "Scott",
+      "Color": "Navy Blue",
+      "Material": "Premium Cotton, 400 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL, 4XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1c2238"
+      }
+    ],
+    "image": "/catalog/scott/sct-sshz11.webp",
+    "img": "/catalog/scott/sct-sshz11.webp",
+    "images": [
+      "/catalog/scott/sct-sshz11.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30671,
+    "sku": "SCT-SSHZ9",
+    "brand": "Scott",
+    "title": "Scott Zip Hooded Sweatshirt 400 GSM - Bottle Green",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Scott Zip Hooded Sweatshirt 400 GSM in Bottle Green. Material: Premium Cotton, 400 GSM. 2 kangaroo front pockets. Durable front zip. Available in sizes S, M, L, XL, XXL, 3XL, 4XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Premium Cotton, 400 GSM",
+      "2 kangaroo front pockets",
+      "Durable front zip",
+      "Colour: Bottle Green",
+      "Sizes: S, M, L, XL, XXL, 3XL, 4XL"
+    ],
+    "specs": {
+      "Brand": "Scott",
+      "Color": "Bottle Green",
+      "Material": "Premium Cotton, 400 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL, 4XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "colors": [
+      {
+        "name": "Bottle Green",
+        "hex": "#1d3527"
+      }
+    ],
+    "image": "/catalog/scott/sct-sshz9.webp",
+    "img": "/catalog/scott/sct-sshz9.webp",
+    "images": [
+      "/catalog/scott/sct-sshz9.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30672,
+    "sku": "SCT-SSHZ12",
+    "brand": "Scott",
+    "title": "Scott Zip Hooded Sweatshirt 400 GSM - Maroon",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Scott Zip Hooded Sweatshirt 400 GSM in Maroon. Material: Premium Cotton, 400 GSM. 2 kangaroo front pockets. Durable front zip. Available in sizes S, M, L, XL, XXL, 3XL, 4XL. Contact us for pricing on bulk orders.",
+    "features": [
+      "Material: Premium Cotton, 400 GSM",
+      "2 kangaroo front pockets",
+      "Durable front zip",
+      "Colour: Maroon",
+      "Sizes: S, M, L, XL, XXL, 3XL, 4XL"
+    ],
+    "specs": {
+      "Brand": "Scott",
+      "Color": "Maroon",
+      "Material": "Premium Cotton, 400 GSM",
+      "Sizes": "S, M, L, XL, XXL, 3XL, 4XL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL",
+      "4XL"
+    ],
+    "colors": [
+      {
+        "name": "Maroon",
+        "hex": "#8c1f36"
+      }
+    ],
+    "image": "/catalog/scott/sct-sshz12.webp",
+    "img": "/catalog/scott/sct-sshz12.webp",
+    "images": [
+      "/catalog/scott/sct-sshz12.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
     "id": 30501,
     "sku": "MS-TIPPED-POLO-WHITE",
     "brand": "Marks & Spencer",

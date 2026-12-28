@@ -330,6 +330,11 @@ export const DEFAULT_SITE_CONTENT = {
         { id: "sub-tech-6", name: "Cleaning Kits", query: "Cleaning Kits", icon: "fa-solid fa-broom" },
         { id: "sub-tech-7", name: "Humidifiers", query: "Humidifiers", icon: "fa-solid fa-droplet" },
         { id: "sub-tech-8", name: "Digital Clocks", query: "Digital Clocks", icon: "fa-regular fa-clock" },
+        { id: "sub-tech-9", name: "Earbuds", query: "Earbuds", icon: "fa-solid fa-ear-listen" },
+        { id: "sub-tech-10", name: "Neckbands", query: "Neckbands", icon: "fa-solid fa-music" },
+        { id: "sub-tech-11", name: "Soundbars", query: "Soundbars", icon: "fa-solid fa-sliders" },
+        { id: "sub-tech-12", name: "Party Speakers", query: "Party Speakers", icon: "fa-solid fa-champagne-glasses" },
+        { id: "sub-tech-13", name: "Smart Rings & Trackers", query: "Smart Rings & Trackers", icon: "fa-solid fa-ring" },
       ],
     },
     {

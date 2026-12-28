@@ -39,6 +39,12 @@ const ADDITIONS = [
     subcategories: { "diary-notebooks": ["Power Bank Diaries"] },
     categories: [],
   },
+  {
+    name: "boat-scott-2026",
+    products: (p) => p.id >= 30601 && p.id <= 30672,
+    subcategories: { "electrical-gadgets": ["Earbuds", "Neckbands", "Soundbars", "Party Speakers", "Smart Rings & Trackers"] },
+    categories: [],
+  },
 ];
 
 const CATALOG_FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), "catalog.json");
