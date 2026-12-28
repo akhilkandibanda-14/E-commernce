@@ -25,6 +25,7 @@ import {
   setImportLock,
   resetStoreForTesting,
 } from "../data/catalogStore.js";
+import { matchesCategoryGroup } from "../data/categoryGroups.js";
 import { registerStore } from "../data/persistence.js";
 
 export const STANDARDIZED_SIZES = [
@@ -178,6 +179,7 @@ router.get("/", validateCatalogQueryParams, (req, res) => {
       result = result.filter(
         (p) =>
           p.category?.toLowerCase() === cat ||
+          matchesCategoryGroup(p, cat) ||
           p.style?.toLowerCase() === cat ||
           (cat === "bottles" && (p.category?.toLowerCase().includes("bottle") || (titleCounts(p) && p.title?.toLowerCase().includes("bottle")))) ||
           (cat === "mugs" && (p.category?.toLowerCase().includes("mug") || (titleCounts(p) && p.title?.toLowerCase().includes("mug")))) ||

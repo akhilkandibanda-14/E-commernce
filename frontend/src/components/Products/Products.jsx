@@ -1,11 +1,12 @@
 import { useEffect, useRef, useState, useMemo } from "react";
-import { useLocation, useParams, useSearchParams } from "react-router-dom";
+import { useLocation, useNavigate, useParams, useSearchParams } from "react-router-dom";
 import CategoryProduct from "../Home/HomeCategory/CategoryProduct";
 import FiltersSidebar from "./FiltersSidebar";
 import LoadMoreProducts from "./LoadMoreProducts";
 import Path from "./Path";
 import { capitalize } from "../Helpers/Helpers";
 import { fetchProductsSafe, getAllProducts, searchProducts } from "../../data/products";
+import { matchesCategoryGroup } from "../../data/categoryGroups";
 import { fetchAllProducts } from "../../utils/fetchAllProducts";
 import { STANDARDIZED_SIZES, normalizeSize } from "./SizeSelector";
 
@@ -19,6 +20,7 @@ const savedViews = new Map();
 const Products = () => {
   const location = useLocation();
   const params = useParams();
+  const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
   const searchQuery = searchParams.get("search") || "";
   const categoryQuery = searchParams.get("category") || params.category || "";
@@ -177,6 +179,9 @@ const Products = () => {
     showFirstBatch();
   };
 
+  // The category can be part of the address (/products/bottles), so clearing it needs the plain list page.
+  const openList = (next = new URLSearchParams()) => navigate({ pathname: "/products", search: next.toString() });
+
   const clearAllFilters = () => {
     setPrice({ min: 0, max: catalogMaxPrice });
     setAppliedPrice({ min: 0, max: catalogMaxPrice });
@@ -227,6 +232,7 @@ const Products = () => {
       result = result.filter(
         (p) =>
           p.category?.toLowerCase() === cat ||
+          matchesCategoryGroup(p, cat) ||
           p.style?.toLowerCase() === cat ||
           (cat === "bottles" && (p.category?.toLowerCase().includes("bottle") || (titleCounts(p) && p.title?.toLowerCase().includes("bottle")))) ||
           (cat === "mugs" && (p.category?.toLowerCase().includes("mug") || (titleCounts(p) && p.title?.toLowerCase().includes("mug"))))
@@ -334,7 +340,7 @@ const Products = () => {
                       onClick={() => {
                         const next = new URLSearchParams(searchParams);
                         next.delete("category");
-                        setSearchParams(next);
+                        openList(next);
                       }}
                       style={{ background: "none", border: "none", cursor: "pointer", color: "var(--forest)", padding: "0 2px", fontWeight: "700" }}
                       title="Clear category filter"
@@ -362,7 +368,7 @@ const Products = () => {
                 )}
                 {(searchQuery || (categoryQuery && categoryQuery !== "all") || subcategoryQuery) && (
                   <button
-                    onClick={() => setSearchParams({})}
+                    onClick={() => openList()}
                     className="btn-clear-search"
                     style={{ fontSize: "12px", color: "var(--ribbon)", background: "none", border: "none", cursor: "pointer", fontWeight: "600", textDecoration: "underline" }}
                   >
@@ -492,10 +498,13 @@ const Products = () => {
           ) : (
             <div className="products-empty-state">
               <i className="fa-solid fa-shirt" style={{ fontSize: "3rem", color: "var(--line-strong)", marginBottom: "1rem" }}></i>
-              <h2>No clothing items matched your filter</h2>
+              <h2>No products matched your filter</h2>
               <p className="text--gray">Try clearing some filters or searching for something else.</p>
               <button
-                onClick={clearAllFilters}
+                onClick={() => {
+                  clearAllFilters();
+                  openList();
+                }}
                 className="btn-pill btn-black"
                 style={{ marginTop: "1rem" }}
               >

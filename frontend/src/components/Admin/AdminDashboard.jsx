@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { useAuth } from "../../context/AuthContext";
 import AdminHeader from "./AdminHeader";
+import { matchesCategoryGroup } from "../../data/categoryGroups";
 import AdminRoute from "./AdminRoute";
 import { getAdminApiUrl } from "../../utils/apiConfig";
 import { fetchAllProducts } from "../../utils/fetchAllProducts";
@@ -230,7 +231,7 @@ const AdminDashboard = () => {
               <div className="kpi-content">
                 <span className="kpi-label">Drinkware & Gifts</span>
                 <span className="kpi-number">
-                  {products.filter((p) => p.category === "drinkware").length}
+                  {products.filter((p) => matchesCategoryGroup(p, "drinkware & gifts")).length}
                 </span>
               </div>
             </div>

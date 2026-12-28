@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { normalizeSize, STANDARDIZED_SIZES } from "../src/routes/products.js";
 import { PRODUCTS } from "../src/data/products.js";
+import { matchesCategoryGroup } from "../src/data/categoryGroups.js";
 
 test("normalizeSize standardizes uppercase and lowercase size notations", () => {
   // Standard symbols
@@ -207,4 +208,23 @@ test("Seed products in backend PRODUCTS catalog have standardized apparel sizes 
       }
     }
   });
+});
+
+test("sidebar groups find products saved under the shop's own categories", () => {
+  const items = [
+    { id: 1, title: "Adidas Polo T-Shirt", category: "Apparels" },
+    { id: 2, title: "UCB Women's Polo T-Shirt", category: "Apparels" },
+    { id: 3, title: "Rare Rabbit Jacket", category: "Apparels", features: ["Unisex sizes"] },
+    { id: 4, title: "Steel Bottle", category: "Bottles" },
+    { id: 5, title: "Ceramic Mug", category: "Mugs" },
+    { id: 6, title: "Pen & Diary Set", category: "Gift Sets" },
+    { id: 7, title: "Unisex Toiletry Kit", category: "Bags" },
+  ];
+  const ids = (group) => items.filter((p) => matchesCategoryGroup(p, group)).map((p) => p.id);
+  assert.deepEqual(ids("Men's Clothing"), [1, 3]);
+  assert.deepEqual(ids("women's clothing"), [2, 3]);
+  assert.deepEqual(ids("drinkware"), [4, 5]);
+  assert.deepEqual(ids("Drinkware & Gifts"), [4, 5, 6]);
+  assert.deepEqual(ids("Bags"), []);
+  assert.deepEqual(ids("constructor"), []);
 });

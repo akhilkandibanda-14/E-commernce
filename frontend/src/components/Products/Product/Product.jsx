@@ -130,7 +130,7 @@ const Product = ({ addToCart }) => {
         <ProductInfoTabs details={productDetails} />
         <HomeCategory
           title="You might also like"
-          category={params.category || "men's clothing"}
+          category={params.category}
         />
       </main>
     </>

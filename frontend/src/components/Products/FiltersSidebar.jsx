@@ -57,17 +57,17 @@ const FiltersSidebar = ({
               </Link>
             </li>
             <li>
-              <Link to="/products/drinkware" onClick={() => setIsFilterOpen(false)}>
+              <Link to="/products?category=Drinkware%20%26%20Gifts" onClick={() => setIsFilterOpen(false)}>
                 Drinkware & Gifts
               </Link>
             </li>
             <li>
-              <Link to="/products/men's clothing" onClick={() => setIsFilterOpen(false)}>
+              <Link to="/products?category=Men's%20Clothing" onClick={() => setIsFilterOpen(false)}>
                 Men's Clothing
               </Link>
             </li>
             <li>
-              <Link to="/products/women's clothing" onClick={() => setIsFilterOpen(false)}>
+              <Link to="/products?category=Women's%20Clothing" onClick={() => setIsFilterOpen(false)}>
                 Women's Clothing
               </Link>
             </li>

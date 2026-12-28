@@ -1,4 +1,6 @@
 // Auto-generated production catalog containing all products from corporate PDF catalogues
+import { matchesCategoryGroup } from "./categoryGroups";
+
 export const PRODUCTS_DATA = [
   {
     "id": 30701,
@@ -51387,6 +51389,7 @@ export const getProductsByCategory = (category) => {
   return PRODUCTS_DATA.filter((p) => {
     return (
       p.category?.toLowerCase() === decoded ||
+      matchesCategoryGroup(p, decoded) ||
       p.style?.toLowerCase() === decoded ||
       p.subcategory?.toLowerCase() === decoded ||
       p.brand?.toLowerCase() === decoded
