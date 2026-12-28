@@ -7,6 +7,7 @@ export const STANDARDIZED_SIZES = [
   "L",
   "XL",
   "XXL",
+  "3XL",
   "Free Size",
 ];
 
@@ -38,6 +39,11 @@ export const normalizeSize = (size) => {
     case "xx-large":
     case "xxlarge":
       return "XXL";
+    case "xxxl":
+    case "3xl":
+    case "xxx-large":
+    case "xxxlarge":
+      return "3XL";
     case "free size":
     case "freesize":
     case "free":

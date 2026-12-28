@@ -1,6 +1,7 @@
 import dotenv from "dotenv";
 dotenv.config();
 import { connectDB, getDb } from "../db.js";
+import { applyCatalogueAdditions } from "./catalogueAdditions.js";
 
 /**
  * Durable storage for every store in this folder.
@@ -259,7 +260,15 @@ const refreshNow = async (needed) => {
   await connect();
   await ensureSeeded();
   await writePending();
-  const metas = await getDb().collection(META).find({}).toArray();
+  const meta = getDb().collection(META);
+  let metas = await meta.find({}).toArray();
+  try {
+    const added = await applyCatalogueAdditions(new Set(metas.map((m) => m._id)), { collection, meta });
+    if (added) metas = await meta.find({}).toArray();
+  } catch (err) {
+    // The shop keeps working with what it has; the next request tries again.
+    console.error("[Persistence] Could not add the new products:", err.message);
+  }
   const versions = new Map(metas.map((m) => [m._id, m.version || 0]));
   await Promise.all(
     needed.map((store) => {

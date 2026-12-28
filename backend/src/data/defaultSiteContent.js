@@ -295,6 +295,9 @@ export const DEFAULT_SITE_CONTENT = {
         { id: "sub-apparel-3", name: "Jackets", query: "Corporate Jacket", icon: "fa-solid fa-vest-patches" },
         { id: "sub-apparel-4", name: "Hoodies", query: "Warm Hoodie", icon: "fa-solid fa-mitten" },
         { id: "sub-apparel-5", name: "Rain Coats", query: "Rain Coat", icon: "fa-solid fa-cloud-showers-heavy" },
+        { id: "sub-apparel-6", name: "Sweatshirts", query: "Sweatshirt", icon: "fa-solid fa-shirt" },
+        { id: "sub-apparel-7", name: "Track Pants", query: "Track Pants", icon: "fa-solid fa-person-running" },
+        { id: "sub-apparel-8", name: "Caps", query: "Cap", icon: "fa-solid fa-hat-cowboy" },
       ],
     },
     {
@@ -575,6 +578,28 @@ export const DEFAULT_SITE_CONTENT = {
           name: "Wooden",
           query: "Wooden",
           icon: "fa-solid fa-tree"
+        }
+      ]
+    },
+    {
+      id: "sports-gifts",
+      name: "Sports Gifts",
+      icon: "fa-solid fa-baseball-bat-ball",
+      badge: "New",
+      description: "Miniature bats, balls and sports keepsakes for fans and teams.",
+      leadTime: "Bulk Orders Welcome",
+      highlightImg: "/catalog/puma/puma-05398501.webp",
+      brandingPromo: {
+        title: "Sports Gifts for Teams and Events",
+        text: "Share your quantity and our team will confirm availability and pricing.",
+        buttonText: "Get Bulk Quotation"
+      },
+      subcategories: [
+        {
+          id: "sub-sports-gifts-1",
+          name: "Cricket",
+          query: "Cricket",
+          icon: "fa-solid fa-baseball-bat-ball"
         }
       ]
     },

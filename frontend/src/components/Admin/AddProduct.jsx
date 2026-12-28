@@ -956,7 +956,7 @@ const AddProduct = () => {
                   <div className="form-group">
                     <label>Available Sizes</label>
                     <div className="sizes-checkbox-row">
-                      {["XS", "S", "M", "L", "XL", "XXL", "Free Size"].map((sz) => (
+                      {["XS", "S", "M", "L", "XL", "XXL", "3XL", "Free Size"].map((sz) => (
                         <button
                           key={sz}
                           type="button"

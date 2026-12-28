@@ -34,6 +34,7 @@ export const STANDARDIZED_SIZES = [
   "L",
   "XL",
   "XXL",
+  "3XL",
   "Free Size",
 ];
 
@@ -65,6 +66,11 @@ export const normalizeSize = (size) => {
     case "xx-large":
     case "xxlarge":
       return "XXL";
+    case "xxxl":
+    case "3xl":
+    case "xxx-large":
+    case "xxxlarge":
+      return "3XL";
     case "free size":
     case "freesize":
     case "free":
@@ -165,9 +171,10 @@ router.get("/", validateCatalogQueryParams, (req, res) => {
     // Category filter
     if (category && category !== "all") {
       const cat = safeDecode(category).toLowerCase();
-      // Gift sets name their contents ("Diary, Pen & Bottle") and pendrives come in key shapes,
+      // Gift sets name their contents ("Diary, Pen & Bottle"), pendrives come in key shapes,
+      // and "Bottle Green" is a shirt colour,
       // so titles in those categories must not pull them into Bottles, Mugs or Key Chains.
-      const titleCounts = (p) => !["gift sets", "usb pendrives"].includes(p.category?.toLowerCase());
+      const titleCounts = (p) => !["gift sets", "usb pendrives", "apparels"].includes(p.category?.toLowerCase());
       result = result.filter(
         (p) =>
           p.category?.toLowerCase() === cat ||

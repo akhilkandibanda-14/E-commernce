@@ -221,8 +221,9 @@ const Products = () => {
     // Apply category & subcategory filters locally as safety net
     if (categoryQuery && categoryQuery !== "all") {
       const cat = categoryQuery.toLowerCase();
-      // Gift sets name their contents ("Diary, Pen & Bottle"), so they only belong to their own category.
-      const titleCounts = (p) => p.category?.toLowerCase() !== "gift sets";
+      // Gift sets name their contents ("Diary, Pen & Bottle"), and "Bottle Green" is a shirt colour,
+      // so these only belong to their own category.
+      const titleCounts = (p) => !["gift sets", "apparels"].includes(p.category?.toLowerCase());
       result = result.filter(
         (p) =>
           p.category?.toLowerCase() === cat ||

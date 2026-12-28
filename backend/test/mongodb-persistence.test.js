@@ -200,3 +200,40 @@ test("everything is still there after a restart, and the project files are untou
   assert.equal(seed("users").some((u) => u.email === "same@example.com"), false);
   assert.notEqual(seed("site_content").contactInfo.phonePrimary, "+91 11111 22222");
 });
+
+test("a shop that is already live gets newly shipped products once, and keeps the admin's changes", { skip }, async () => {
+  const isNew = { "data.id": { $gte: 30001, $lte: 30081 } };
+  const site = () => db.collection("gw_site_content").findOne({ _id: "site" });
+  const restart = async () => {
+    servers.forEach((s) => s.kill());
+    await new Promise((r) => setTimeout(r, 500));
+    PORTS.forEach(start);
+    await Promise.all([ready(A), ready(B)]);
+    const lists = await Promise.all([A, B].map((s) => call(s, "GET", "/api/products?limit=1")));
+    return lists.map((l) => l.body.total);
+  };
+
+  // The shop as it was before the products were shipped.
+  await db.collection("gw_catalog").deleteMany(isNew);
+  await db.collection("gw_meta").deleteOne({ _id: "_added:puma-reebok-2026" });
+  await db.collection("gw_site_content").updateOne({ _id: "site" }, { $pull: { "data.giftingCategories": { id: "sports-gifts" } } });
+  await db.collection("gw_site_content").updateOne(
+    { _id: "site", "data.giftingCategories.id": "apparels" },
+    { $pull: { "data.giftingCategories.$.subcategories": { name: { $in: ["Sweatshirts", "Track Pants", "Caps"] } } } }
+  );
+  const before = await db.collection("gw_catalog").countDocuments();
+
+  assert.deepEqual(await restart(), [before + 81, before + 81]);
+  assert.equal(await db.collection("gw_catalog").countDocuments(), before + 81);
+  const categories = (await site()).data.giftingCategories;
+  assert.equal(categories.filter((c) => c.id === "sports-gifts").length, 1);
+  const names = categories.find((c) => c.id === "apparels").subcategories.map((s) => s.name);
+  for (const name of ["Sweatshirts", "Track Pants", "Caps"]) assert.equal(names.filter((n) => n === name).length, 1, name);
+  assert.equal((await site()).data.contactInfo.phonePrimary, "+91 11111 22222");
+
+  assert.equal((await call(A, "DELETE", "/api/products/30001", null, admin)).status, 200);
+  assert.equal((await call(B, "PUT", "/api/products/30002", { price: 999 }, admin)).status, 200);
+  assert.deepEqual(await restart(), [before + 80, before + 80]);
+  assert.equal((await call(A, "GET", "/api/products/30001")).status, 404);
+  assert.equal((await call(B, "GET", "/api/products/30002")).body.product.price, 999);
+});

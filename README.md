@@ -125,7 +125,8 @@ The one-click demo sign-in buttons appear only in local development.
 
 - **Add one:** open **Add Product** in the admin portal, fill in the form, check the preview and publish.
 - **Add many:** use **Import** with a CSV or JSON file. An import can be rolled back.
-- **Set a price later:** the products from the Jay Ambe Gifts catalogue (SKUs `JA-001` to `JA-263`) are priced at 0 and show "Contact us for pricing". Search `JA-` in the admin product list to set real prices.
+- **Set a price later:** the products from the Jay Ambe Gifts catalogue (SKUs `JA-001` to `JA-263`) are priced at 0 and show "Contact us for pricing". Search `JA-` in the admin product list to set real prices. The PUMA (`PUMA-…`) and Reebok (`RBK-…`) catalogue products work the same way.
+- **Products shipped with an update:** products added to `catalog.json` reach a live database only when they are listed in `backend/src/data/catalogueAdditions.js`. They are copied once, so later price changes and removals are kept.
 - **No brand entered:** the product is saved with the brand "Giftingwellness".
 
 Changes are saved to MongoDB when `MONGODB_URI` is set, otherwise to `backend/src/data/catalog.json`.
