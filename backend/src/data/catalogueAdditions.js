@@ -33,6 +33,12 @@ const ADDITIONS = [
     subcategories: { apparels: ["Formal Shirts", "Blazers", "Neck Ties"] },
     categories: [],
   },
+  {
+    name: "marks-spencer-new-year-2026",
+    products: (p) => p.id >= 30501 && p.id <= 30545,
+    subcategories: { "diary-notebooks": ["Power Bank Diaries"] },
+    categories: [],
+  },
 ];
 
 const CATALOG_FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), "catalog.json");

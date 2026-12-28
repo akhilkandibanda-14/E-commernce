@@ -141,6 +141,7 @@ export const GIFTING_CATEGORIES = [
       { name: "Spiral", query: "Spiral Notebook", icon: "fa-solid fa-bars-staggered" },
       { name: "Diaries", query: "Executive Diary", icon: "fa-solid fa-book" },
       { name: "Notebooks", query: "Leather Notebook", icon: "fa-solid fa-book-open" },
+      { name: "Power Bank Diaries", query: "Power Bank Diaries", icon: "fa-solid fa-battery-full" },
     ],
     highlightImg: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=600&auto=format&fit=crop&q=80",
     leadTime: "Custom Debossed Logo",

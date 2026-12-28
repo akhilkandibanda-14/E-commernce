@@ -275,6 +275,7 @@ export const DEFAULT_SITE_CONTENT = {
         { id: "sub-diary-1", name: "Spiral", query: "Spiral Notebook", icon: "fa-solid fa-bars-staggered" },
         { id: "sub-diary-2", name: "Diaries", query: "Executive Diary", icon: "fa-solid fa-book" },
         { id: "sub-diary-3", name: "Notebooks", query: "Leather Notebook", icon: "fa-solid fa-book-open" },
+        { id: "sub-diary-4", name: "Power Bank Diaries", query: "Power Bank Diaries", icon: "fa-solid fa-battery-full" },
       ],
     },
     {

@@ -640,6 +640,12 @@
           "name": "Notebooks",
           "query": "Leather Notebook",
           "icon": "fa-solid fa-book-open"
+        },
+        {
+          "id": "sub-diary-4",
+          "name": "Power Bank Diaries",
+          "query": "Power Bank Diaries",
+          "icon": "fa-solid fa-battery-full"
         }
       ]
     },

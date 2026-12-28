@@ -1,6 +1,2529 @@
 // Auto-generated production catalog containing all products from corporate PDF catalogues
 export const PRODUCTS_DATA = [
   {
+    "id": 30501,
+    "sku": "MS-TIPPED-POLO-WHITE",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Tipped Polo T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Tipped Polo T-Shirt in White. Fabric: 100% Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: 100% Cotton",
+      "Colour: White",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit",
+      "Contrast tipping on collar and sleeves"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "White",
+      "Material": "100% Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-tipped-polo-white.webp",
+    "img": "/catalog/marks-spencer/ms-tipped-polo-white.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-tipped-polo-white.webp",
+      "/catalog/marks-spencer/ms-tipped-polo-white-2.webp",
+      "/catalog/marks-spencer/ms-tipped-polo-white-3.webp",
+      "/catalog/marks-spencer/ms-tipped-polo-white-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30502,
+    "sku": "MS-TIPPED-POLO-ROYAL-BLUE",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Tipped Polo T-Shirt - Royal Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Tipped Polo T-Shirt in Royal Blue. Fabric: 100% Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: 100% Cotton",
+      "Colour: Royal Blue",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit",
+      "Contrast tipping on collar and sleeves"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "Royal Blue",
+      "Material": "100% Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Royal Blue",
+        "hex": "#1a56b0"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-tipped-polo-royal-blue.webp",
+    "img": "/catalog/marks-spencer/ms-tipped-polo-royal-blue.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-tipped-polo-royal-blue.webp",
+      "/catalog/marks-spencer/ms-tipped-polo-royal-blue-2.webp",
+      "/catalog/marks-spencer/ms-tipped-polo-royal-blue-3.webp",
+      "/catalog/marks-spencer/ms-tipped-polo-royal-blue-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30503,
+    "sku": "MS-TIPPED-POLO-RED",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Tipped Polo T-Shirt - Red",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Tipped Polo T-Shirt in Red. Fabric: 100% Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: 100% Cotton",
+      "Colour: Red",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit",
+      "Contrast tipping on collar and sleeves"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "Red",
+      "Material": "100% Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Red",
+        "hex": "#d01525"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-tipped-polo-red.webp",
+    "img": "/catalog/marks-spencer/ms-tipped-polo-red.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-tipped-polo-red.webp",
+      "/catalog/marks-spencer/ms-tipped-polo-red-2.webp",
+      "/catalog/marks-spencer/ms-tipped-polo-red-3.webp",
+      "/catalog/marks-spencer/ms-tipped-polo-red-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30504,
+    "sku": "MS-TIPPED-POLO-NAVY-BLUE",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Tipped Polo T-Shirt - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Tipped Polo T-Shirt in Navy Blue. Fabric: 100% Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: 100% Cotton",
+      "Colour: Navy Blue",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit",
+      "Contrast tipping on collar and sleeves"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "Navy Blue",
+      "Material": "100% Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1a2036"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-tipped-polo-navy-blue.webp",
+    "img": "/catalog/marks-spencer/ms-tipped-polo-navy-blue.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-tipped-polo-navy-blue.webp",
+      "/catalog/marks-spencer/ms-tipped-polo-navy-blue-2.webp",
+      "/catalog/marks-spencer/ms-tipped-polo-navy-blue-3.webp",
+      "/catalog/marks-spencer/ms-tipped-polo-navy-blue-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30505,
+    "sku": "MS-TIPPED-POLO-BLACK",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Tipped Polo T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Tipped Polo T-Shirt in Black. Fabric: 100% Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: 100% Cotton",
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit",
+      "Contrast tipping on collar and sleeves"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "Black",
+      "Material": "100% Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-tipped-polo-black.webp",
+    "img": "/catalog/marks-spencer/ms-tipped-polo-black.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-tipped-polo-black.webp",
+      "/catalog/marks-spencer/ms-tipped-polo-black-2.webp",
+      "/catalog/marks-spencer/ms-tipped-polo-black-3.webp",
+      "/catalog/marks-spencer/ms-tipped-polo-black-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30506,
+    "sku": "MS-TIPPED-POLO-AQUA-BLUE",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Tipped Polo T-Shirt - Aqua Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Tipped Polo T-Shirt in Aqua Blue. Fabric: 100% Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: 100% Cotton",
+      "Colour: Aqua Blue",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit",
+      "Contrast tipping on collar and sleeves"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "Aqua Blue",
+      "Material": "100% Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Aqua Blue",
+        "hex": "#187a78"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-tipped-polo-aqua-blue.webp",
+    "img": "/catalog/marks-spencer/ms-tipped-polo-aqua-blue.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-tipped-polo-aqua-blue.webp",
+      "/catalog/marks-spencer/ms-tipped-polo-aqua-blue-2.webp",
+      "/catalog/marks-spencer/ms-tipped-polo-aqua-blue-3.webp",
+      "/catalog/marks-spencer/ms-tipped-polo-aqua-blue-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30507,
+    "sku": "MS-TIPPED-POLO-PLUM",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Tipped Polo T-Shirt - Plum",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Tipped Polo T-Shirt in Plum. Fabric: 100% Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: 100% Cotton",
+      "Colour: Plum",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit",
+      "Contrast tipping on collar and sleeves"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "Plum",
+      "Material": "100% Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Plum",
+        "hex": "#b4566c"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-tipped-polo-plum.webp",
+    "img": "/catalog/marks-spencer/ms-tipped-polo-plum.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-tipped-polo-plum.webp",
+      "/catalog/marks-spencer/ms-tipped-polo-plum-2.webp",
+      "/catalog/marks-spencer/ms-tipped-polo-plum-3.webp",
+      "/catalog/marks-spencer/ms-tipped-polo-plum-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30508,
+    "sku": "MS-TIPPED-POLO-SKY-BLUE",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Tipped Polo T-Shirt - Sky Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Tipped Polo T-Shirt in Sky Blue. Fabric: 100% Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: 100% Cotton",
+      "Colour: Sky Blue",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit",
+      "Contrast tipping on collar and sleeves"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "Sky Blue",
+      "Material": "100% Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Sky Blue",
+        "hex": "#86c4ec"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-tipped-polo-sky-blue.webp",
+    "img": "/catalog/marks-spencer/ms-tipped-polo-sky-blue.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-tipped-polo-sky-blue.webp",
+      "/catalog/marks-spencer/ms-tipped-polo-sky-blue-2.webp",
+      "/catalog/marks-spencer/ms-tipped-polo-sky-blue-3.webp",
+      "/catalog/marks-spencer/ms-tipped-polo-sky-blue-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30509,
+    "sku": "MS-JACQUARD-POLO-NAVY-BLUE",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Jacquard Polo T-Shirt - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Jacquard Polo T-Shirt in Navy Blue. Fabric: 100% Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: 100% Cotton",
+      "Colour: Navy Blue",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit",
+      "Jacquard knit collar and sleeve"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "Navy Blue",
+      "Material": "100% Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1a2036"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-jacquard-polo-navy-blue.webp",
+    "img": "/catalog/marks-spencer/ms-jacquard-polo-navy-blue.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-jacquard-polo-navy-blue.webp",
+      "/catalog/marks-spencer/ms-jacquard-polo-navy-blue-2.webp",
+      "/catalog/marks-spencer/ms-jacquard-polo-navy-blue-3.webp",
+      "/catalog/marks-spencer/ms-jacquard-polo-navy-blue-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30510,
+    "sku": "MS-JACQUARD-POLO-WHITE",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Jacquard Polo T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Jacquard Polo T-Shirt in White. Fabric: 100% Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: 100% Cotton",
+      "Colour: White",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit",
+      "Jacquard knit collar and sleeve"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "White",
+      "Material": "100% Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-jacquard-polo-white.webp",
+    "img": "/catalog/marks-spencer/ms-jacquard-polo-white.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-jacquard-polo-white.webp",
+      "/catalog/marks-spencer/ms-jacquard-polo-white-2.webp",
+      "/catalog/marks-spencer/ms-jacquard-polo-white-3.webp",
+      "/catalog/marks-spencer/ms-jacquard-polo-white-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30511,
+    "sku": "MS-JACQUARD-POLO-BLACK",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Jacquard Polo T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Jacquard Polo T-Shirt in Black. Fabric: 100% Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: 100% Cotton",
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit",
+      "Jacquard knit collar and sleeve"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "Black",
+      "Material": "100% Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-jacquard-polo-black.webp",
+    "img": "/catalog/marks-spencer/ms-jacquard-polo-black.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-jacquard-polo-black.webp",
+      "/catalog/marks-spencer/ms-jacquard-polo-black-2.webp",
+      "/catalog/marks-spencer/ms-jacquard-polo-black-3.webp",
+      "/catalog/marks-spencer/ms-jacquard-polo-black-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30512,
+    "sku": "MS-POLO-WHITE",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Polo T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Polo T-Shirt in White. Fabric: Rich Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: Rich Cotton",
+      "Colour: White",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "White",
+      "Material": "Rich Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-polo-white.webp",
+    "img": "/catalog/marks-spencer/ms-polo-white.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-polo-white.webp",
+      "/catalog/marks-spencer/ms-polo-white-2.webp",
+      "/catalog/marks-spencer/ms-polo-white-3.webp",
+      "/catalog/marks-spencer/ms-polo-white-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30513,
+    "sku": "MS-POLO-SEA-BLUE",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Polo T-Shirt - Sea Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Polo T-Shirt in Sea Blue. Fabric: Rich Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: Rich Cotton",
+      "Colour: Sea Blue",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "Sea Blue",
+      "Material": "Rich Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Sea Blue",
+        "hex": "#2f97dc"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-polo-sea-blue.webp",
+    "img": "/catalog/marks-spencer/ms-polo-sea-blue.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-polo-sea-blue.webp",
+      "/catalog/marks-spencer/ms-polo-sea-blue-2.webp",
+      "/catalog/marks-spencer/ms-polo-sea-blue-3.webp",
+      "/catalog/marks-spencer/ms-polo-sea-blue-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30514,
+    "sku": "MS-POLO-BLACK",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Polo T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Polo T-Shirt in Black. Fabric: Rich Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: Rich Cotton",
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "Black",
+      "Material": "Rich Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-polo-black.webp",
+    "img": "/catalog/marks-spencer/ms-polo-black.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-polo-black.webp",
+      "/catalog/marks-spencer/ms-polo-black-2.webp",
+      "/catalog/marks-spencer/ms-polo-black-3.webp",
+      "/catalog/marks-spencer/ms-polo-black-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30515,
+    "sku": "MS-POLO-NAVY-BLUE",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Polo T-Shirt - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Polo T-Shirt in Navy Blue. Fabric: Rich Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: Rich Cotton",
+      "Colour: Navy Blue",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "Navy Blue",
+      "Material": "Rich Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1a2036"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-polo-navy-blue.webp",
+    "img": "/catalog/marks-spencer/ms-polo-navy-blue.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-polo-navy-blue.webp",
+      "/catalog/marks-spencer/ms-polo-navy-blue-2.webp",
+      "/catalog/marks-spencer/ms-polo-navy-blue-3.webp",
+      "/catalog/marks-spencer/ms-polo-navy-blue-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30516,
+    "sku": "MS-POLO-PETROL",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Polo T-Shirt - Petrol",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Polo T-Shirt in Petrol. Fabric: Rich Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: Rich Cotton",
+      "Colour: Petrol",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "Petrol",
+      "Material": "Rich Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Petrol",
+        "hex": "#2b6284"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-polo-petrol.webp",
+    "img": "/catalog/marks-spencer/ms-polo-petrol.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-polo-petrol.webp",
+      "/catalog/marks-spencer/ms-polo-petrol-2.webp",
+      "/catalog/marks-spencer/ms-polo-petrol-3.webp",
+      "/catalog/marks-spencer/ms-polo-petrol-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30517,
+    "sku": "MS-POLO-BERRY",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Polo T-Shirt - Berry",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Polo T-Shirt in Berry. Fabric: 100% Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: 100% Cotton",
+      "Colour: Berry",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "Berry",
+      "Material": "100% Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Berry",
+        "hex": "#cf2f35"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-polo-berry.webp",
+    "img": "/catalog/marks-spencer/ms-polo-berry.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-polo-berry.webp",
+      "/catalog/marks-spencer/ms-polo-berry-2.webp",
+      "/catalog/marks-spencer/ms-polo-berry-3.webp",
+      "/catalog/marks-spencer/ms-polo-berry-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30518,
+    "sku": "MS-POLO-GREY",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Polo T-Shirt - Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "POLO T-Shirt",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Polo T-Shirt in Grey. Fabric: Rich Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: Rich Cotton",
+      "Colour: Grey",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "Grey",
+      "Material": "Rich Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Grey",
+        "hex": "#66686b"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-polo-grey.webp",
+    "img": "/catalog/marks-spencer/ms-polo-grey.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-polo-grey.webp",
+      "/catalog/marks-spencer/ms-polo-grey-2.webp",
+      "/catalog/marks-spencer/ms-polo-grey-3.webp",
+      "/catalog/marks-spencer/ms-polo-grey-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30519,
+    "sku": "MS-ROUND-NECK-DARK-KHAKI",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Round Neck T-Shirt - Dark Khaki",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Round Neck T-Shirt in Dark Khaki. Fabric: 100% Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: 100% Cotton",
+      "Colour: Dark Khaki",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "Dark Khaki",
+      "Material": "100% Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Dark Khaki",
+        "hex": "#4d6350"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-round-neck-dark-khaki.webp",
+    "img": "/catalog/marks-spencer/ms-round-neck-dark-khaki.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-round-neck-dark-khaki.webp",
+      "/catalog/marks-spencer/ms-round-neck-dark-khaki-2.webp",
+      "/catalog/marks-spencer/ms-round-neck-dark-khaki-3.webp",
+      "/catalog/marks-spencer/ms-round-neck-dark-khaki-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30520,
+    "sku": "MS-ROUND-NECK-TEAL",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Round Neck T-Shirt - Teal",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Round Neck T-Shirt in Teal. Fabric: 100% Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: 100% Cotton",
+      "Colour: Teal",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "Teal",
+      "Material": "100% Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Teal",
+        "hex": "#115a68"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-round-neck-teal.webp",
+    "img": "/catalog/marks-spencer/ms-round-neck-teal.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-round-neck-teal.webp",
+      "/catalog/marks-spencer/ms-round-neck-teal-2.webp",
+      "/catalog/marks-spencer/ms-round-neck-teal-3.webp",
+      "/catalog/marks-spencer/ms-round-neck-teal-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30521,
+    "sku": "MS-ROUND-NECK-BLACK",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Round Neck T-Shirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Round Neck T-Shirt in Black. Fabric: 100% Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: 100% Cotton",
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "Black",
+      "Material": "100% Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-round-neck-black.webp",
+    "img": "/catalog/marks-spencer/ms-round-neck-black.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-round-neck-black.webp",
+      "/catalog/marks-spencer/ms-round-neck-black-2.webp",
+      "/catalog/marks-spencer/ms-round-neck-black-3.webp",
+      "/catalog/marks-spencer/ms-round-neck-black-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30522,
+    "sku": "MS-ROUND-NECK-CHARCOAL-GREY",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Round Neck T-Shirt - Charcoal Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Round Neck T-Shirt in Charcoal Grey. Fabric: Rich Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: Rich Cotton",
+      "Colour: Charcoal Grey",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "Charcoal Grey",
+      "Material": "Rich Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal Grey",
+        "hex": "#3d393a"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-round-neck-charcoal-grey.webp",
+    "img": "/catalog/marks-spencer/ms-round-neck-charcoal-grey.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-round-neck-charcoal-grey.webp",
+      "/catalog/marks-spencer/ms-round-neck-charcoal-grey-2.webp",
+      "/catalog/marks-spencer/ms-round-neck-charcoal-grey-3.webp",
+      "/catalog/marks-spencer/ms-round-neck-charcoal-grey-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30523,
+    "sku": "MS-ROUND-NECK-NAVY-BLUE",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Round Neck T-Shirt - Navy Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Round Neck T-Shirt in Navy Blue. Fabric: 100% Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: 100% Cotton",
+      "Colour: Navy Blue",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "Navy Blue",
+      "Material": "100% Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Navy Blue",
+        "hex": "#1a2036"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-round-neck-navy-blue.webp",
+    "img": "/catalog/marks-spencer/ms-round-neck-navy-blue.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-round-neck-navy-blue.webp",
+      "/catalog/marks-spencer/ms-round-neck-navy-blue-2.webp",
+      "/catalog/marks-spencer/ms-round-neck-navy-blue-3.webp",
+      "/catalog/marks-spencer/ms-round-neck-navy-blue-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30524,
+    "sku": "MS-ROUND-NECK-WHITE",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Round Neck T-Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Round Neck",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Round Neck T-Shirt in White. Fabric: 100% Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: 100% Cotton",
+      "Colour: White",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "White",
+      "Material": "100% Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-round-neck-white.webp",
+    "img": "/catalog/marks-spencer/ms-round-neck-white.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-round-neck-white.webp",
+      "/catalog/marks-spencer/ms-round-neck-white-2.webp",
+      "/catalog/marks-spencer/ms-round-neck-white-3.webp",
+      "/catalog/marks-spencer/ms-round-neck-white-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30525,
+    "sku": "MS-ZIP-SWEATSHIRT-DENIM-BLUE",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Zip Sweatshirt - Denim Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Sweatshirts",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Zip Sweatshirt in Denim Blue. Fabric: Rich Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: Rich Cotton",
+      "Colour: Denim Blue",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit",
+      "Full front zipper"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "Denim Blue",
+      "Material": "Rich Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Denim Blue",
+        "hex": "#3f4662"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-zip-sweatshirt-denim-blue.webp",
+    "img": "/catalog/marks-spencer/ms-zip-sweatshirt-denim-blue.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-zip-sweatshirt-denim-blue.webp",
+      "/catalog/marks-spencer/ms-zip-sweatshirt-denim-blue-2.webp",
+      "/catalog/marks-spencer/ms-zip-sweatshirt-denim-blue-3.webp",
+      "/catalog/marks-spencer/ms-zip-sweatshirt-denim-blue-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30526,
+    "sku": "MS-ZIP-SWEATSHIRT-CHARCOAL-GREY",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Zip Sweatshirt - Charcoal Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Sweatshirts",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Zip Sweatshirt in Charcoal Grey. Fabric: Rich Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: Rich Cotton",
+      "Colour: Charcoal Grey",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit",
+      "Full front zipper"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "Charcoal Grey",
+      "Material": "Rich Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal Grey",
+        "hex": "#3d393a"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-zip-sweatshirt-charcoal-grey.webp",
+    "img": "/catalog/marks-spencer/ms-zip-sweatshirt-charcoal-grey.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-zip-sweatshirt-charcoal-grey.webp",
+      "/catalog/marks-spencer/ms-zip-sweatshirt-charcoal-grey-2.webp",
+      "/catalog/marks-spencer/ms-zip-sweatshirt-charcoal-grey-3.webp",
+      "/catalog/marks-spencer/ms-zip-sweatshirt-charcoal-grey-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30527,
+    "sku": "MS-HOODIE-JACKET-CHARCOAL-GREY",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Hoodie Jacket - Charcoal Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Hoodies",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Hoodie Jacket in Charcoal Grey. Fabric: Rich Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: Rich Cotton",
+      "Colour: Charcoal Grey",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit",
+      "Hooded",
+      "Full front zipper"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "Charcoal Grey",
+      "Material": "Rich Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Charcoal Grey",
+        "hex": "#3d393a"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-hoodie-jacket-charcoal-grey.webp",
+    "img": "/catalog/marks-spencer/ms-hoodie-jacket-charcoal-grey.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-hoodie-jacket-charcoal-grey.webp",
+      "/catalog/marks-spencer/ms-hoodie-jacket-charcoal-grey-2.webp",
+      "/catalog/marks-spencer/ms-hoodie-jacket-charcoal-grey-3.webp",
+      "/catalog/marks-spencer/ms-hoodie-jacket-charcoal-grey-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30528,
+    "sku": "MS-HIGH-NECK-SWEATSHIRT-BLACK",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer High Neck Sweatshirt - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Sweatshirts",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer High Neck Sweatshirt in Black. Fabric: Rich Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: Rich Cotton",
+      "Colour: Black",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit",
+      "High neck",
+      "Full front zipper"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "Black",
+      "Material": "Rich Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-high-neck-sweatshirt-black.webp",
+    "img": "/catalog/marks-spencer/ms-high-neck-sweatshirt-black.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-high-neck-sweatshirt-black.webp",
+      "/catalog/marks-spencer/ms-high-neck-sweatshirt-black-2.webp",
+      "/catalog/marks-spencer/ms-high-neck-sweatshirt-black-3.webp",
+      "/catalog/marks-spencer/ms-high-neck-sweatshirt-black-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30529,
+    "sku": "MS-FORMAL-SHIRT-WHITE",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Formal Shirt - White",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Formal Shirts",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Formal Shirt in White. Fabric: Rich Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: Rich Cotton",
+      "Colour: White",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "White",
+      "Material": "Rich Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "White",
+        "hex": "#ffffff"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-formal-shirt-white.webp",
+    "img": "/catalog/marks-spencer/ms-formal-shirt-white.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-formal-shirt-white.webp",
+      "/catalog/marks-spencer/ms-formal-shirt-white-2.webp",
+      "/catalog/marks-spencer/ms-formal-shirt-white-3.webp",
+      "/catalog/marks-spencer/ms-formal-shirt-white-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30530,
+    "sku": "MS-FORMAL-SHIRT-LIGHT-BLUE",
+    "brand": "Marks & Spencer",
+    "title": "Marks & Spencer Formal Shirt - Light Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Apparels",
+    "subcategory": "Formal Shirts",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Marks & Spencer Formal Shirt in Light Blue. Fabric: Rich Cotton. Regular fit. Available in sizes S, M, L, XL, XXL. From the Marks & Spencer’s (M&S) corporate range. Contact us for pricing on bulk orders.",
+    "features": [
+      "Fabric: Rich Cotton",
+      "Colour: Light Blue",
+      "Sizes: S, M, L, XL, XXL",
+      "Regular fit"
+    ],
+    "specs": {
+      "Brand": "Marks & Spencer",
+      "Color": "Light Blue",
+      "Material": "Rich Cotton",
+      "Fit": "Regular",
+      "Sizes": "S, M, L, XL, XXL"
+    },
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name": "Light Blue",
+        "hex": "#b3d0f2"
+      }
+    ],
+    "image": "/catalog/marks-spencer/ms-formal-shirt-light-blue.webp",
+    "img": "/catalog/marks-spencer/ms-formal-shirt-light-blue.webp",
+    "images": [
+      "/catalog/marks-spencer/ms-formal-shirt-light-blue.webp",
+      "/catalog/marks-spencer/ms-formal-shirt-light-blue-2.webp",
+      "/catalog/marks-spencer/ms-formal-shirt-light-blue-3.webp",
+      "/catalog/marks-spencer/ms-formal-shirt-light-blue-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30531,
+    "sku": "SHF-WP33929",
+    "brand": "Sheaffer",
+    "title": "Sheaffer VFM Ballpoint Pen & Small Notebook Gift Set - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Gift Sets",
+    "subcategory": "2 in 1 Gift Sets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Sheaffer VFM Ballpoint Pen & Small Notebook Gift Set in Black. VFM ballpoint pen, matte black with chrome trims. Small notebook, 14.5 x 9.5 cm. Comes in a Sheaffer gift box. A New Year gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Black",
+      "VFM ballpoint pen, matte black with chrome trims",
+      "Small notebook, 14.5 x 9.5 cm",
+      "Comes in a Sheaffer gift box"
+    ],
+    "specs": {
+      "Brand": "Sheaffer",
+      "Color": "Black",
+      "Notebook Size": "14.5 x 9.5 cm"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/sheaffer/shf-wp33929.webp",
+    "img": "/catalog/sheaffer/shf-wp33929.webp",
+    "images": [
+      "/catalog/sheaffer/shf-wp33929.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30532,
+    "sku": "SHF-WP34086",
+    "brand": "Sheaffer",
+    "title": "Sheaffer 100 9317 Ballpoint Pen & Medium Notebook Gift Set - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Gift Sets",
+    "subcategory": "2 in 1 Gift Sets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Sheaffer 100 9317 Ballpoint Pen & Medium Notebook Gift Set in Black. Sheaffer 100 9317 ballpoint pen, matte black with chrome trims. Medium ruled notebook, 90 GSM. Comes in a Sheaffer gift box. A New Year gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Black",
+      "Sheaffer 100 9317 ballpoint pen, matte black with chrome trims",
+      "Medium ruled notebook, 90 GSM",
+      "Comes in a Sheaffer gift box"
+    ],
+    "specs": {
+      "Brand": "Sheaffer",
+      "Color": "Black"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/sheaffer/shf-wp34086.webp",
+    "img": "/catalog/sheaffer/shf-wp34086.webp",
+    "images": [
+      "/catalog/sheaffer/shf-wp34086.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30533,
+    "sku": "SHF-VFM-9428-COFFEE",
+    "brand": "Sheaffer",
+    "title": "Sheaffer VFM 9428 Coffee Edition Pen & Small Notebook Gift Set - Coffee Brown",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Gift Sets",
+    "subcategory": "2 in 1 Gift Sets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Sheaffer VFM 9428 Coffee Edition Pen & Small Notebook Gift Set in Coffee Brown. Coffee Edition ballpoint pen with regal brown PVD trims. Small notebook, matt brown. Comes in a Sheaffer gift box. A New Year gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Coffee Brown",
+      "Coffee Edition ballpoint pen with regal brown PVD trims",
+      "Small notebook, matt brown",
+      "Comes in a Sheaffer gift box"
+    ],
+    "specs": {
+      "Brand": "Sheaffer",
+      "Color": "Coffee Brown"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Coffee Brown",
+        "hex": "#4a3b2e"
+      }
+    ],
+    "image": "/catalog/sheaffer/shf-vfm-9428-coffee.webp",
+    "img": "/catalog/sheaffer/shf-vfm-9428-coffee.webp",
+    "images": [
+      "/catalog/sheaffer/shf-vfm-9428-coffee.webp",
+      "/catalog/sheaffer/shf-vfm-9428-coffee-2.webp",
+      "/catalog/sheaffer/shf-vfm-9428-coffee-3.webp",
+      "/catalog/sheaffer/shf-vfm-9428-coffee-4.webp",
+      "/catalog/sheaffer/shf-vfm-9428-coffee-5.webp",
+      "/catalog/sheaffer/shf-vfm-9428-coffee-6.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30534,
+    "sku": "SHF-WP36093",
+    "brand": "Sheaffer",
+    "title": "Sheaffer Expressions 100 9376 Pen & Small Notebook Gift Set - Blue & Pink",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Gift Sets",
+    "subcategory": "2 in 1 Gift Sets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Sheaffer Expressions 100 9376 Pen & Small Notebook Gift Set in Blue & Pink. Blue and pink pearlised gradient ballpoint pen with chrome-plated trims. Small notebook with elastic closure. Comes in a Sheaffer gift box. A New Year gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Blue & Pink",
+      "Blue and pink pearlised gradient ballpoint pen with chrome-plated trims",
+      "Small notebook with elastic closure",
+      "Comes in a Sheaffer gift box"
+    ],
+    "specs": {
+      "Brand": "Sheaffer",
+      "Color": "Blue & Pink"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Blue & Pink",
+        "hex": "#a9cbe2"
+      }
+    ],
+    "image": "/catalog/sheaffer/shf-wp36093.webp",
+    "img": "/catalog/sheaffer/shf-wp36093.webp",
+    "images": [
+      "/catalog/sheaffer/shf-wp36093.webp",
+      "/catalog/sheaffer/shf-wp36093-2.webp",
+      "/catalog/sheaffer/shf-wp36093-3.webp",
+      "/catalog/sheaffer/shf-wp36093-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30535,
+    "sku": "SHF-WP35299",
+    "brand": "Sheaffer",
+    "title": "Sheaffer Quikrite Journal - Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Diary/Note Books",
+    "subcategory": "Notebooks",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Sheaffer Quikrite Journal in Grey. Cover with elastic band closure. Ruled and plain notebook inserts. Card and pocket slots inside. Comes in a Sheaffer gift box. A New Year gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Grey",
+      "Cover with elastic band closure",
+      "Ruled and plain notebook inserts",
+      "Card and pocket slots inside",
+      "Comes in a Sheaffer gift box"
+    ],
+    "specs": {
+      "Brand": "Sheaffer",
+      "Color": "Grey"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Grey",
+        "hex": "#66686b"
+      }
+    ],
+    "image": "/catalog/sheaffer/shf-wp35299.webp",
+    "img": "/catalog/sheaffer/shf-wp35299.webp",
+    "images": [
+      "/catalog/sheaffer/shf-wp35299.webp",
+      "/catalog/sheaffer/shf-wp35299-2.webp",
+      "/catalog/sheaffer/shf-wp35299-3.webp",
+      "/catalog/sheaffer/shf-wp35299-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30536,
+    "sku": "SHF-WP35300",
+    "brand": "Sheaffer",
+    "title": "Sheaffer Quikrite Journal - Brown",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Diary/Note Books",
+    "subcategory": "Notebooks",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Sheaffer Quikrite Journal in Brown. Cover with elastic band closure. Ruled and plain notebook inserts. Card and pocket slots inside. Comes in a Sheaffer gift box. A New Year gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Brown",
+      "Cover with elastic band closure",
+      "Ruled and plain notebook inserts",
+      "Card and pocket slots inside",
+      "Comes in a Sheaffer gift box"
+    ],
+    "specs": {
+      "Brand": "Sheaffer",
+      "Color": "Brown"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Brown",
+        "hex": "#5a2a2c"
+      }
+    ],
+    "image": "/catalog/sheaffer/shf-wp35300.webp",
+    "img": "/catalog/sheaffer/shf-wp35300.webp",
+    "images": [
+      "/catalog/sheaffer/shf-wp35300.webp",
+      "/catalog/sheaffer/shf-wp35300-2.webp",
+      "/catalog/sheaffer/shf-wp35300-3.webp",
+      "/catalog/sheaffer/shf-wp35300-4.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30537,
+    "sku": "CRS-SKYLARK-A5-ROLLER",
+    "brand": "Cross",
+    "title": "Cross Skylark A5 Diary with Luxury Roller Agenda Pen - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Gift Sets",
+    "subcategory": "2 in 1 Gift Sets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Cross Skylark A5 Diary with Luxury Roller Agenda Pen in Black. A5 diary. Luxury roller agenda pen. Comes in a gift box. A New Year gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Black",
+      "A5 diary",
+      "Luxury roller agenda pen",
+      "Comes in a gift box"
+    ],
+    "specs": {
+      "Brand": "Cross",
+      "Color": "Black",
+      "Diary Size": "A5"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/cross/crs-skylark-a5-roller.webp",
+    "img": "/catalog/cross/crs-skylark-a5-roller.webp",
+    "images": [
+      "/catalog/cross/crs-skylark-a5-roller.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30538,
+    "sku": "CRS-ACP125810802-1",
+    "brand": "Cross",
+    "title": "Cross Skylark A5 Diary with Agenda Pen - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Gift Sets",
+    "subcategory": "2 in 1 Gift Sets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Cross Skylark A5 Diary with Agenda Pen in Black. A5 diary. Agenda pen. Product codes: ACP125810802-1 and AC990001-1. Comes in a gift box. A New Year gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Black",
+      "A5 diary",
+      "Agenda pen",
+      "Product codes: ACP125810802-1 and AC990001-1",
+      "Comes in a gift box"
+    ],
+    "specs": {
+      "Brand": "Cross",
+      "Color": "Black",
+      "Diary Size": "A5"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/cross/crs-acp125810802-1.webp",
+    "img": "/catalog/cross/crs-acp125810802-1.webp",
+    "images": [
+      "/catalog/cross/crs-acp125810802-1.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30539,
+    "sku": "WTM-PHILEAS-BLACK-GT",
+    "brand": "Waterman",
+    "title": "Waterman Phileas Laque Black Gold Trim Rollerball Pen with Blue Notebook - Black & Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Gift Sets",
+    "subcategory": "2 in 1 Gift Sets",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Waterman Phileas Laque Black Gold Trim Rollerball Pen with Blue Notebook in Black & Blue. Phileas Laque Black rollerball pen with gold trim. Waterman blue notebook. Comes in a Waterman gift box. A New Year gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Black & Blue",
+      "Phileas Laque Black rollerball pen with gold trim",
+      "Waterman blue notebook",
+      "Comes in a Waterman gift box"
+    ],
+    "specs": {
+      "Brand": "Waterman",
+      "Color": "Black & Blue"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black & Blue",
+        "hex": "#24357f"
+      }
+    ],
+    "image": "/catalog/waterman/wtm-phileas-black-gt.webp",
+    "img": "/catalog/waterman/wtm-phileas-black-gt.webp",
+    "images": [
+      "/catalog/waterman/wtm-phileas-black-gt.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30540,
+    "sku": "SHF-WP35313",
+    "brand": "Sheaffer",
+    "title": "Sheaffer Superbook Mini 8000mAh Power Bank Organizer - Grey",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Diary/Note Books",
+    "subcategory": "Power Bank Diaries",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Sheaffer Superbook Mini 8000mAh Power Bank Organizer in Grey. 8,000 mAh built-in power bank. Organizer with notebook inserts and card slots. Comes in a Sheaffer gift box. A New Year gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Grey",
+      "8,000 mAh built-in power bank",
+      "Organizer with notebook inserts and card slots",
+      "Comes in a Sheaffer gift box"
+    ],
+    "specs": {
+      "Brand": "Sheaffer",
+      "Color": "Grey",
+      "Power Bank": "8,000 mAh"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Grey",
+        "hex": "#66686b"
+      }
+    ],
+    "image": "/catalog/sheaffer/shf-wp35313.webp",
+    "img": "/catalog/sheaffer/shf-wp35313.webp",
+    "images": [
+      "/catalog/sheaffer/shf-wp35313.webp",
+      "/catalog/sheaffer/shf-wp35313-2.webp",
+      "/catalog/sheaffer/shf-wp35313-3.webp",
+      "/catalog/sheaffer/shf-wp35313-4.webp",
+      "/catalog/sheaffer/shf-wp35313-5.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30541,
+    "sku": "SHF-WP35314",
+    "brand": "Sheaffer",
+    "title": "Sheaffer Superbook Mini 8000mAh Power Bank Organizer - Blue",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Diary/Note Books",
+    "subcategory": "Power Bank Diaries",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Sheaffer Superbook Mini 8000mAh Power Bank Organizer in Blue. 8,000 mAh built-in power bank. Organizer with notebook inserts and card slots. Comes in a Sheaffer gift box. A New Year gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Blue",
+      "8,000 mAh built-in power bank",
+      "Organizer with notebook inserts and card slots",
+      "Comes in a Sheaffer gift box"
+    ],
+    "specs": {
+      "Brand": "Sheaffer",
+      "Color": "Blue",
+      "Power Bank": "8,000 mAh"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#1f3a72"
+      }
+    ],
+    "image": "/catalog/sheaffer/shf-wp35314.webp",
+    "img": "/catalog/sheaffer/shf-wp35314.webp",
+    "images": [
+      "/catalog/sheaffer/shf-wp35314.webp",
+      "/catalog/sheaffer/shf-wp35314-2.webp",
+      "/catalog/sheaffer/shf-wp35314-3.webp",
+      "/catalog/sheaffer/shf-wp35314-4.webp",
+      "/catalog/sheaffer/shf-wp35314-5.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30542,
+    "sku": "PBD-05",
+    "brand": "Giftingwellness",
+    "title": "Power Bank Diary 05 - Black & Tan",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Diary/Note Books",
+    "subcategory": "Power Bank Diaries",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Power Bank Diary 05 in Black & Tan. 8,000 mAh built-in power bank. Premium metal pen. Refillable diary. Wireless charging. Charging cable. Magnetic closure. A New Year gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Black & Tan",
+      "8,000 mAh built-in power bank",
+      "Premium metal pen",
+      "Refillable diary",
+      "Wireless charging",
+      "Charging cable",
+      "Magnetic closure"
+    ],
+    "specs": {
+      "Brand": "Giftingwellness",
+      "Color": "Black & Tan",
+      "Power Bank": "8,000 mAh"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black & Tan",
+        "hex": "#d79a5c"
+      }
+    ],
+    "image": "/catalog/power-bank-diaries/pbd-05.webp",
+    "img": "/catalog/power-bank-diaries/pbd-05.webp",
+    "images": [
+      "/catalog/power-bank-diaries/pbd-05.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30543,
+    "sku": "PBD-06",
+    "brand": "Giftingwellness",
+    "title": "Power Bank Diary 06 - Brown",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Diary/Note Books",
+    "subcategory": "Power Bank Diaries",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Power Bank Diary 06 in Brown. 8,000 mAh built-in power bank. Premium metal pen. Refillable diary. 16 GB USB pendrive. Charging cable. Magnetic closure. A New Year gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Brown",
+      "8,000 mAh built-in power bank",
+      "Premium metal pen",
+      "Refillable diary",
+      "16 GB USB pendrive",
+      "Charging cable",
+      "Magnetic closure"
+    ],
+    "specs": {
+      "Brand": "Giftingwellness",
+      "Color": "Brown",
+      "Power Bank": "8,000 mAh"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Brown",
+        "hex": "#5a2a2c"
+      }
+    ],
+    "image": "/catalog/power-bank-diaries/pbd-06.webp",
+    "img": "/catalog/power-bank-diaries/pbd-06.webp",
+    "images": [
+      "/catalog/power-bank-diaries/pbd-06.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30544,
+    "sku": "PBD-08",
+    "brand": "Giftingwellness",
+    "title": "Power Bank Diary 08 - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Diary/Note Books",
+    "subcategory": "Power Bank Diaries",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Power Bank Diary 08 in Black. 10,000 mAh built-in power bank. LED display for logo. Lamp and mobile stand. 16 GB USB pendrive. Charging cable. Pen loop and magnetic closure. A New Year gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Black",
+      "10,000 mAh built-in power bank",
+      "LED display for logo",
+      "Lamp and mobile stand",
+      "16 GB USB pendrive",
+      "Charging cable",
+      "Pen loop and magnetic closure"
+    ],
+    "specs": {
+      "Brand": "Giftingwellness",
+      "Color": "Black",
+      "Power Bank": "10,000 mAh"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/power-bank-diaries/pbd-08.webp",
+    "img": "/catalog/power-bank-diaries/pbd-08.webp",
+    "images": [
+      "/catalog/power-bank-diaries/pbd-08.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+    "id": 30545,
+    "sku": "PBD-09",
+    "brand": "Giftingwellness",
+    "title": "Power Bank Diary 09 - Black",
+    "price": 0,
+    "originalPrice": 0,
+    "discountPercent": 0,
+    "category": "Diary/Note Books",
+    "subcategory": "Power Bank Diaries",
+    "style": "corporate",
+    "rating": {
+      "rate": 0,
+      "count": 0
+    },
+    "isNew": true,
+    "isBestSeller": false,
+    "deliveryDays": "On request",
+    "unitLabel": "piece",
+    "priceNote": "Contact us for pricing",
+    "description": "Power Bank Diary 09 in Black. 10,000 mAh built-in power bank. Premium metal pen. Lamp and mobile stand. MagSafe wireless charging. Charging cable. Magnetic closure. A New Year gifting pick. Contact us for pricing on bulk orders.",
+    "features": [
+      "Colour: Black",
+      "10,000 mAh built-in power bank",
+      "Premium metal pen",
+      "Lamp and mobile stand",
+      "MagSafe wireless charging",
+      "Charging cable",
+      "Magnetic closure"
+    ],
+    "specs": {
+      "Brand": "Giftingwellness",
+      "Color": "Black",
+      "Power Bank": "10,000 mAh"
+    },
+    "sizes": [
+      "Standard"
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111111"
+      }
+    ],
+    "image": "/catalog/power-bank-diaries/pbd-09.webp",
+    "img": "/catalog/power-bank-diaries/pbd-09.webp",
+    "images": [
+      "/catalog/power-bank-diaries/pbd-09.webp"
+    ],
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
     "id": 30301,
     "sku": "JJ-JOREN-WHITE",
     "brand": "Jack & Jones",
